@@ -197,7 +197,7 @@ footer a:hover{color:var(--acc)}
         <a class="btn btn--fantasma" href="#prova">os números</a>
       </div>
       <div class="prova" aria-label="Números medidos">
-        <div><p class="num"><span data-count="1.91" data-dec="2">0</span> MB</p><p class="rot">de código publicado, 5 linguagens</p></div>
+        <div><p class="num"><span id="totalCodigo" data-count="2.12" data-dec="2">0</span> MB</p><p class="rot" id="totalCodigoRot">de código público em 5 repos, 10 linguagens</p></div>
         <div><p class="num"><span data-count="2085" data-dec="0">0</span></p><p class="rot">APIs sondadas por semana</p></div>
         <div><p class="num"><span data-count="19" data-dec="0">0</span>+</p><p class="rot">detectores no AntiXray</p></div>
       </div>
@@ -215,7 +215,7 @@ footer a:hover{color:var(--acc)}
 
   <section class="sec" id="projetos">
     <div class="sec__hd rv"><span class="n mono">índice</span><h2>Projetos</h2></div>
-    <p class="sec__sub rv">Busca e filtro de verdade, do mesmo jeito que o catálogo faz. Clica num projeto pra abrir a ficha: o que é, a medida e o link do código.</p>
+    <p class="sec__sub rv">Seleção curada dos meus repos. Busca e filtro funcionam na hora; data, descrição e link dos projetos públicos são conferidos no GitHub ao abrir a página — a ficha e a medida são as de cada projeto.</p>
 
     <div class="ferramentas rv">
       <label class="busca">
@@ -233,7 +233,7 @@ footer a:hover{color:var(--acc)}
 
   <section class="sec" id="prova">
     <div class="sec__hd rv"><span class="n mono">evidência</span><h2>Os números</h2></div>
-    <p class="sec__sub rv">Quanto de código publicado tem em cada linguagem. Sai da API do GitHub (`dados/evidencia.json`) — quando um repo novo entra, a barra muda sozinha.</p>
+    <p class="sec__sub rv">Quanto de código público tem em cada linguagem, nos 5 repos dos projetos desta página. Sai da API do GitHub para `dados/evidencia.json`, regerado todo dia por um job agendado.</p>
     <div class="barras rv" id="barras"></div>
   </section>
 
@@ -258,7 +258,7 @@ footer a:hover{color:var(--acc)}
       <h2>Me conta o problema</h2>
       <p>Plugin travando, servidor caindo, tarefa manual que já devia estar automatizada. Abre um ticket no Discord e descreve em duas linhas — respondo com o que dá pra fazer e o que não dá.</p>
       <div class="hero__cta" style="margin-top:0">
-        <a class="btn btn--solo" href="https://discord.com/channels/@me" target="_blank" rel="noopener">Entrar no Discord
+        <a class="btn btn--solo" href="https://discord.com/channels/@me" target="_blank" rel="noopener">Entrar no Discord · @nz12two
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg>
         </a>
         <a class="btn btn--fantasma" href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>
@@ -270,7 +270,7 @@ footer a:hover{color:var(--acc)}
 <footer>
   <span class="mono">NZ — código aberto, número na página</span>
   <span>
-    <a class="mono" href="https://discord.com/channels/@me" target="_blank" rel="noopener">discord</a> ·
+    <a class="mono" href="https://discord.com/channels/@me" target="_blank" rel="noopener">discord @nz12two</a> ·
     <a class="mono" href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>
   </span>
 </footer>
@@ -295,12 +295,12 @@ document.querySelectorAll('[data-count]').forEach(count);
 
 /* ===== projetos: dados de hoje (gh repo list, 2026-12-16) ===== */
 const PROJ=[
- {n:'opencode-agent-memory',d:'Memória persistente pra agente OpenCode: blocos que o dono edita, journal datado e recall por busca',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'agentes',stack:'TypeScript · plugin OpenCode',medida:'publicado <b>hoje</b>',link:'https://github.com/nz12two/opencode-agent-memory',det:'Plugin de memória que eu mesmo uso nesta máquina. Os blocos são editáveis pelo dono (nada de memória que o agente escreve escondido), o journal guarda episódio com data e o recall busca no histórico. Fork publicado hoje, 16/12.'},
+ {n:'opencode-agent-memory',repo:'opencode-agent-memory',d:'Memória persistente pra agente OpenCode: blocos que o dono edita, journal datado e recall por busca',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'agentes',stack:'TypeScript · plugin OpenCode',medida:'publicado <b>hoje</b>',link:'https://github.com/nz12two/opencode-agent-memory',det:'Plugin de memória que eu mesmo uso nesta máquina. Os blocos são editáveis pelo dono (nada de memória que o agente escreve escondido), o journal guarda episódio com data e o recall busca no histórico. Fork publicado hoje, 16/12.'},
  {n:'Banzinho',d:'O agente que opera esta máquina — runtime, memória, canais, recuperação de falha',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'agentes',stack:'Python · 28 subsistemas',medida:'uso interno',tag:'interno',det:'Não tem repo público: é o sistema que mantém este portfólio no ar, lê o Discord/Telegram e executa tarefa de engenharia sozinho. 28 subsistemas e 38 verificadores de regra medidos em produção. A página dele no catálogo conta o resto.'},
- {n:'OpenDex',d:'Catálogo do ecossistema OpenCode: repo, pacote e doc indexados',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'dados',stack:'Astro · React · TypeScript',medida:'<b>122</b> repos · 247 pacotes',link:'https://github.com/nz12two/opendex',det:'Indexa repositório e pacote do ecossistema OpenCode e gera a documentação. São 380 páginas num build, zero erros — o tempo e a contagem ficam na página do projeto.'},
- {n:'API Directory',d:'Catálogo de API pública gratuita que se atualiza sozinho',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'dados',stack:'Python · JavaScript · vanilla, sem build',medida:'<b>2.085</b> APIs sondadas',link:'https://github.com/nz12two/api-directory',det:'Sonda cada API de fora toda semana e publica a latência que mediu, não a que a documentação prometeu. Busca, filtro e favorito no navegador, sem framework.'},
- {n:'AntiXray',d:'Plugin anti-xray pra servidor Paper, com a prova guardada em cada flag',data:'2026-12-03',dataFmt:'3 dez 2026',cat:'minecraft',stack:'Java · Paper 1.21.4 · SQLite/MySQL',medida:'<b>19+</b> detectores',link:'https://github.com/nz12two/antixray',det:'19+ detectores independentes e um motor de risco temporal em cima dos 18 módulos. Quando ele flagra alguém, guarda a evidência junto — dá pra auditar a decisão em vez de confiar no plugin.'},
- {n:'EmpresasMundo',d:'Empresas de entrega disputando fitness no grafo real de São Paulo',data:'2026-10-11',dataFmt:'11 out 2026',cat:'simulacao',stack:'Python · OSMnx · FastAPI',medida:'1 rede neural por empresa',link:'https://github.com/nz12two/empresas-mundo',det:'Cada empresa é um agente com rede neural recorrente própria, competindo por fitness no grafo real da cidade. '},
+ {n:'OpenDex',repo:'opendex',d:'Catálogo do ecossistema OpenCode: repo, pacote e doc indexados',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'dados',stack:'Astro · React · TypeScript',medida:'<b>122</b> repos · 247 pacotes',link:'https://github.com/nz12two/opendex',det:'Indexa repositório e pacote do ecossistema OpenCode e gera a documentação. São 380 páginas num build, zero erros — o tempo e a contagem ficam na página do projeto.'},
+ {n:'API Directory',repo:'api-directory',d:'Catálogo de API pública gratuita que se atualiza sozinho',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'dados',stack:'Python · JavaScript · vanilla, sem build',medida:'<b>2.085</b> APIs sondadas',link:'https://github.com/nz12two/api-directory',det:'Sonda cada API de fora toda semana e publica a latência que mediu, não a que a documentação prometeu. Busca, filtro e favorito no navegador, sem framework.'},
+ {n:'AntiXray',repo:'antixray',d:'Plugin anti-xray pra servidor Paper, com a prova guardada em cada flag',data:'2026-12-03',dataFmt:'3 dez 2026',cat:'minecraft',stack:'Java · Paper 1.21.4 · SQLite/MySQL',medida:'<b>19+</b> detectores',link:'https://github.com/nz12two/antixray',det:'19+ detectores independentes e um motor de risco temporal em cima dos 18 módulos. Quando ele flagra alguém, guarda a evidência junto — dá pra auditar a decisão em vez de confiar no plugin.'},
+ {n:'EmpresasMundo',repo:'empresas-mundo',d:'Empresas de entrega disputando fitness no grafo real de São Paulo',data:'2026-10-11',dataFmt:'11 out 2026',cat:'simulacao',stack:'Python · OSMnx · FastAPI',medida:'1 rede neural por empresa',link:'https://github.com/nz12two/empresas-mundo',det:'Cada empresa é um agente com rede neural recorrente própria, competindo por fitness no grafo real da cidade. '},
 ];
 const CATS=[['todos','tudo'],['agentes','agentes'],['dados','dados'],['minecraft','minecraft'],['simulacao','simulação']];
 
@@ -353,12 +353,37 @@ function render(){
   $('#conta').textContent=lista.length+' de '+PROJ.length+' projetos';
 }
 render();
+/* refresh dos repos publicos: data/descricao/link vem do GitHub ao abrir (fallback = lista acima) */
+const MESES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+function fmtDataBR(iso){const p=iso.slice(0,10).split('-').map(Number);return p[2]+' '+MESES[p[1]-1]+' '+p[0]}
+function escTxt(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+fetch('https://api.github.com/users/nz12two/repos?per_page=100&sort=updated&direction=desc',{headers:{Accept:'application/vnd.github+json'}})
+ .then(r=>r.ok?r.json():Promise.reject(new Error('github '+r.status)))
+ .then(repos=>{const porSlug=new Map(repos.map(r=>[r.name.toLowerCase(),r]));let mudou=false;
+  PROJ.forEach(p=>{if(!p.repo)return;const r=porSlug.get(p.repo);if(!r)return;
+   if(r.description)p.d=escTxt(r.description);
+   if(r.pushed_at){p.data=r.pushed_at.slice(0,10);p.dataFmt=fmtDataBR(r.pushed_at)}
+   if(r.html_url)p.link=r.html_url;mudou=true});
+  if(mudou)render()}).catch(()=>{});
 
-/* prova */
-const BARS=[['Java','567 KB',29],['TypeScript','535 KB',27],['Astro','372 KB',19],['Python','196 KB',10],['outros','281 KB',14]];
-$('#barras').innerHTML=BARS.map(b=>`<div class="barra" title="${b[0]}: ${b[1]}"><div class="top"><b>${b[0]}</b><span class="mono">${b[1]}</span></div><div class="trilho"><div class="fill" data-w="${b[2]}"></div></div></div>`).join('');
-const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');io2.unobserve(e.target)}}),{threshold:.3});
-io2.observe($('#barras'));
+/* prova: numeros de dados/evidencia.json (gerado da API do GitHub, job diario) */
+let EV=null;
+const BARS_FALLBACK=[["TypeScript", "700 KB", 32], ["Java", "602 KB", 28], ["Astro", "380 KB", 18], ["Python", "196 KB", 9], ["outros", "296 KB", 14]];
+function fonteBarras(){return EV?EV.barras.map(b=>[b.nome,b.valor,Math.round(b.pct*100)]):BARS_FALLBACK}
+function nLinguas(k){const s=new Set();Object.values(k.porRepo||{}).forEach(r=>Object.keys(r.langs||{}).forEach(l=>s.add(l)));return s.size||BARS_FALLBACK.length}
+function desenharBarras(){
+  $('#barras').innerHTML=fonteBarras().map(b=>`<div class="barra" title="${b[0]}: ${b[1]}"><div class="top"><b>${b[0]}</b><span class="mono">${b[1]}</span></div><div class="trilho"><div class="fill" data-w="${b[2]}"></div></div></div>`).join('');
+  const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');io2.unobserve(e.target)}}),{threshold:.3});
+  io2.observe($('#barras'));
+}
+desenharBarras();
+fetch('dados/evidencia.json',{cache:'no-store'})
+ .then(r=>r.ok?r.json():Promise.reject(new Error('evidencia '+r.status)))
+ .then(k=>{EV=k;
+   const el=$('#totalCodigo');if(el){el.dataset.count=(k.totalBytes/1048576).toFixed(2);count(el)}
+   const rot=$('#totalCodigoRot');if(rot)rot.textContent='de código público em '+k.repos+' repos, '+nLinguas(k)+' linguagens';
+   desenharBarras();})
+ .catch(()=>{});
 
 /* ===== terminal linux (de verdade: historico, tab, ctrl+l/c) ===== */
 const termBody=$('#termBody'), termInput=$('#termInput'), termEl=$('#term');
@@ -367,7 +392,7 @@ const PROMPT='<span class="t-g"><b>nz@linux</b></span>:<span class="t-b">~</span
 function tLine(html){const p=document.createElement('p');p.innerHTML=html;termBody.appendChild(p);termBody.scrollTop=termBody.scrollHeight}
 function tCmd(txt){tLine(PROMPT+' '+txt.replace(/</g,'&lt;'))}
 function porNome(q){return PROJ.find(p=>p.n===q||p.n.startsWith(q))}
-function barra(nivel){const cheio=Math.round(nivel/3);return '█'.repeat(cheio)+'░'.repeat(10-cheio)}
+function barra(nivel){const cheio=Math.max(0,Math.min(10,Math.round(nivel/3)));return '█'.repeat(cheio)+'░'.repeat(10-cheio)}
 function uptime(){
   const s=((Date.now()-inicioSessao)/1000)|0;
   return s<60?s+' seg':((s/60)|0)+' min';
@@ -411,21 +436,21 @@ const COMANDOS={
     const linhas=[
       ['███╗   ██╗███████╗','nz@linux'],
       ['████╗  ██║╚══███╔╝','--------------'],
-      ['██╔██╗ ██║  ███╔╝ ','codigo: 1,91 MB publicados'],
-      ['██║╚██╗██║ ███╔╝  ','linguagens: 5'],
+      ['██╔██╗ ██║  ███╔╝ ','codigo: '+(EV?EV.totalFormatado:'2.12 MB')+' públicos'],
+      ['██║╚██╗██║ ███╔╝  ','linguagens: '+(EV?nLinguas(EV):10)],
       ['██║ ╚████║███████╗','APIs sondadas: 2.085/semana'],
       ['╚═╝  ╚═══╝╚══════╝','AntiXray: 19+ detectores'],
-      ['                    ','projetos ativos: 6'],
+      ['                    ','projetos na lista: '+PROJ.length],
       ['                    ','sessao aberta ha '+uptime()],
     ];
     linhas.forEach(l=>tLine('<span class="t-o">'+l[0]+'</span>  <span class="t-d">'+l[1]+'</span>'));
   },
   prova(){
     tLine('<span class="t-d">codigo publicado por linguagem (API do GitHub, dados/evidencia.json)</span>');
-    BARS.forEach(b=>tLine('  '+b[0].padEnd(12,' ')+' <span class="t-o">'+barra(b[2])+'</span> <span class="t-d">'+b[1]+'</span>'));
+    fonteBarras().forEach(b=>tLine('  '+b[0].padEnd(12,' ')+' <span class="t-o">'+barra(b[2])+'</span> <span class="t-d">'+b[1]+'</span>'));
   },
   contato(){
-    tLine('<span class="t-d">discord (DM):</span> <a href="https://discord.com/channels/@me" target="_blank" rel="noopener">discord.com/channels/@me</a>');
+    tLine('<span class="t-d">discord (DM):</span> <a href="https://discord.com/channels/@me" target="_blank" rel="noopener">@nz12two (DM)</a>');
     tLine('<span class="t-d">github:</span>  <a href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>');
     tLine('<span class="t-d">descreve o problema em duas linhas num ticket. respondo com o que da e o que nao da.</span>');
   },

@@ -16,7 +16,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-const REPOS = ["antixray", "empresas-mundo", "api-directory", "opendex"];
+const REPOS = ["antixray", "empresas-mundo", "api-directory", "opendex", "opencode-agent-memory"];
 const SAIDA = path.join(__dirname, "..", "dados", "evidencia.json");
 const UA = { "User-Agent": "nz12two-portfolio", Accept: "application/vnd.github+json" };
 

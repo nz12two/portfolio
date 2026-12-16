@@ -1,55 +1,55 @@
 {
-  "gerado_em": "2026-10-12T03:53:14.656Z",
-  "totalBytes": 1997996,
-  "totalFormatado": "1.91 MB",
-  "repos": 4,
+  "gerado_em": "2026-12-16T17:39:20.465Z",
+  "totalBytes": 2225844,
+  "totalFormatado": "2.12 MB",
+  "repos": 5,
   "barras": [
-    {
-      "nome": "Java",
-      "nomeCompleto": "Java",
-      "bytes": 580447,
-      "pct": 0.291,
-      "valor": "567 KB"
-    },
     {
       "nome": "TypeScript",
       "nomeCompleto": "TypeScript",
-      "bytes": 548186,
-      "pct": 0.274,
-      "valor": "535 KB"
+      "bytes": 716368,
+      "pct": 0.322,
+      "valor": "700 KB"
+    },
+    {
+      "nome": "Java",
+      "nomeCompleto": "Java",
+      "bytes": 616934,
+      "pct": 0.277,
+      "valor": "602 KB"
     },
     {
       "nome": "Astro",
       "nomeCompleto": "Astro",
-      "bytes": 381107,
-      "pct": 0.191,
-      "valor": "372 KB"
+      "bytes": 388862,
+      "pct": 0.175,
+      "valor": "380 KB"
     },
     {
       "nome": "Python",
       "nomeCompleto": "Python",
       "bytes": 200477,
-      "pct": 0.1,
+      "pct": 0.09,
       "valor": "196 KB"
     },
     {
       "nome": "outros",
-      "nomeCompleto": "5 linguagens",
-      "bytes": 287779,
-      "pct": 0.144,
-      "valor": "281 KB"
+      "nomeCompleto": "6 linguagens",
+      "bytes": 303203,
+      "pct": 0.136,
+      "valor": "296 KB"
     }
   ],
   "porRepo": {
     "antixray": {
       "nome": "antixray",
       "desc": "AntiXray v2: deteccao de x-ray modular para Paper 1.21.4 - 19+ detectores, engine de risco temporal, 18 modulos (Java 21, Folia-ready)",
-      "bytes": 229376,
+      "bytes": 268288,
       "langs": {
-        "Java": 580447
+        "Java": 616934
       },
-      "soma": 580447,
-      "push": "2026-10-11T18:40:16Z"
+      "soma": 616934,
+      "push": "2026-12-03T22:15:49Z"
     },
     "empresas-mundo": {
       "nome": "empresas-mundo",
@@ -68,7 +68,7 @@
     "api-directory": {
       "nome": "api-directory",
       "desc": "Catalogo de APIs publicas gratuitas com auto-atualizacao, busca, filtros e favoritos. Vanilla JS, sem build step",
-      "bytes": 381952,
+      "bytes": 2910208,
       "langs": {
         "JavaScript": 48074,
         "CSS": 39450,
@@ -76,21 +76,32 @@
         "HTML": 13178
       },
       "soma": 124939,
-      "push": "2026-10-12T01:46:08Z"
+      "push": "2026-12-16T16:03:28Z"
     },
     "opendex": {
       "nome": "opendex",
       "desc": "Catálogo e documentação do ecossistema OpenCode — 122 repos reais, feed, ranking e docs (Astro 7 + React 19)",
-      "bytes": 3849216,
+      "bytes": 6491136,
       "langs": {
-        "TypeScript": 548186,
-        "Astro": 381107,
-        "JavaScript": 50825,
-        "MDX": 46669,
-        "CSS": 8271
+        "TypeScript": 549819,
+        "Astro": 388862,
+        "JavaScript": 55055,
+        "MDX": 48094,
+        "CSS": 13570
       },
-      "soma": 1035058,
-      "push": "2026-10-11T21:31:28Z"
+      "soma": 1055400,
+      "push": "2026-12-16T16:43:49Z"
+    },
+    "opencode-agent-memory": {
+      "nome": "opencode-agent-memory",
+      "desc": null,
+      "bytes": 110592,
+      "langs": {
+        "TypeScript": 166549,
+        "Shell": 4470
+      },
+      "soma": 171019,
+      "push": "2026-12-16T13:34:40Z"
     }
   }
 }
