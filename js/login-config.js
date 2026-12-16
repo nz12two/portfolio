@@ -14,5 +14,5 @@ window.NZ_LOGIN = {
   ativo: false,
   // texto que aparece na página de conta enquanto estiver desligado
   motivo: "A conta vai guardar o material pago do catálogo. Enquanto não existe material pago, ela fica fechada — o catálogo é aberto e o contato é o Discord.",
-  discord: "https://discord.gg/ZNchMjhZQK"
+  discord: "https://discord.com/channels/@me"
 };

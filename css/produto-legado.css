@@ -1,4 +1,4 @@
-/* NZ Studios — páginas de detalhe do catálogo (catalogo/<slug>.html).
+/* NZ — páginas de detalhe do catálogo (catalogo/<slug>.html).
    Reconstrução do CSS que faltava: o shell antigo referencia main.css e
    vip.css, que não existem mais no repo desde a reforma visual. Este arquivo
    cobre exatamente as classes usadas nessas páginas, na identidade atual

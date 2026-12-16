@@ -3,234 +3,475 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NZ Studios — software com número medido</title>
-<meta name="description" content="Do plugin que vigia x-ray ao catálogo de 2.085 APIs: todo produto do NZ Studios tem código aberto, medida real e a página que outra pessoa repete. Você confere antes de instalar.">
+<title>NZ — portfólio</title>
+<meta name="description" content="Portfólio do NZ: plugin anti-xray, catálogo de APIs, OpenDex, simulação de entregas e o agente que opera esta máquina. Código aberto, número medido na página de cada projeto.">
 <link rel="canonical" href="https://nz12two.github.io/portfolio/">
-<!-- OG: o preview que circula em WhatsApp/Telegram. Mesma identidade, cara nova. -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="NZ Studios">
-<meta property="og:title" content="NZ Studios — software com número medido">
-<meta property="og:description" content="Do plugin que vigia x-ray ao catálogo de 2.085 APIs. Código aberto, número medido, passo a passo repetível.">
+<meta property="og:site_name" content="NZ">
+<meta property="og:title" content="NZ — portfólio">
+<meta property="og:description" content="Plugin anti-xray, catálogo de 2.085 APIs, OpenDex, simulação de entregas e o agente que opera esta máquina. Código aberto, número medido na página de cada projeto.">
 <meta property="og:url" content="https://nz12two.github.io/portfolio/">
 <meta property="og:image" content="https://nz12two.github.io/portfolio/assets/social-preview.png">
 <meta property="og:image:width" content="1890">
 <meta property="og:image:height" content="910">
-<meta property="og:image:alt" content="NZ Studios — portfólio de software com código aberto e números medidos">
+<meta property="og:image:alt" content="NZ — portfólio de software com código aberto e números medidos">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="site.webmanifest">
 <meta name="theme-color" content="#0d0e13">
-<link rel="stylesheet" href="css/studio.css?v=8">
 <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="assets/brand/favicon-16.png" sizes="16x16" type="image/png">
 <link rel="apple-touch-icon" href="assets/brand/app-icon-512.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://nz12two.github.io/portfolio/#nz","name":"NZ","url":"https://nz12two.github.io/portfolio/","logo":"https://nz12two.github.io/portfolio/assets/brand/app-icon-512.png","sameAs":["https://github.com/nz12two"]},
+{"@type":"WebSite","@id":"https://nz12two.github.io/portfolio/#site","name":"NZ","url":"https://nz12two.github.io/portfolio/","inLanguage":"pt-BR","publisher":{"@id":"https://nz12two.github.io/portfolio/#nz"}}
+]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://nz12two.github.io/portfolio/#studios",
-      "name": "NZ Studios",
-      "url": "https://nz12two.github.io/portfolio/",
-      "logo": "https://nz12two.github.io/portfolio/assets/brand/app-icon-512.png",
-      "sameAs": [
-        "https://github.com/nz12two",
-        "https://discord.gg/ZNchMjhZQK"
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://nz12two.github.io/portfolio/#nz",
-      "name": "Nz",
-      "url": "https://nz12two.github.io/portfolio/",
-      "sameAs": ["https://github.com/nz12two"]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://nz12two.github.io/portfolio/#site",
-      "name": "NZ Studios",
-      "url": "https://nz12two.github.io/portfolio/",
-      "inLanguage": "pt-BR",
-      "publisher": {"@id": "https://nz12two.github.io/portfolio/#studios"}
-    },
-    {
-      "@type": "Service",
-      "@id": "https://nz12two.github.io/portfolio/#servico",
-      "name": "NZ Studios — software sob medida",
-      "serviceType": "Desenvolvimento de software, plugin para servidores Minecraft Paper, automação e agentes de IA",
-      "provider": {"@id": "https://nz12two.github.io/portfolio/#studios"},
-      "areaServed": "BR"
-    }
-  ]
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0d0e13; --bg2:#14151c; --panel:rgba(255,255,255,.035);
+  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --tx:#f1efe9; --tx2:#a3a19b; --tx3:#6f6e6a;
+  --acc:#ff9d36; --accline:rgba(255,157,54,.35); --accsoft:rgba(255,157,54,.12);
+  --gut:clamp(20px,4.5vw,56px); --ease:cubic-bezier(.4,0,.2,1);
 }
-</script>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+::selection{background:var(--accline)}
+a{color:inherit;text-decoration:none}
+.mono{font-family:"JetBrains Mono",monospace}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input{font:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.mockflag{position:fixed;right:14px;bottom:14px;z-index:60;font-size:.66rem;color:var(--acc);border:1px solid var(--accline);background:rgba(13,14,19,.88);padding:5px 11px;border-radius:999px;letter-spacing:.06em}
+
+.bar{position:fixed;inset:0 0 auto 0;z-index:40;border-bottom:1px solid transparent;transition:background .4s var(--ease),border-color .4s var(--ease)}
+.bar.on{background:rgba(13,14,19,.8);backdrop-filter:blur(14px);border-color:var(--line)}
+.bar__in{max-width:1120px;margin:0 auto;padding:0 var(--gut);height:58px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:.98rem;letter-spacing:-.01em}
+.brand svg{width:20px;height:20px;color:var(--acc)}
+.bar nav{margin-left:auto;display:flex;gap:4px}
+.bar nav a{font-size:.82rem;color:var(--tx2);padding:7px 12px;border-radius:8px}
+.bar nav a:hover{color:var(--tx);background:var(--panel)}
+@media(max-width:640px){.bar nav a:not(:last-child){display:none}}
+
+main{max-width:1120px;margin:0 auto;padding:0 var(--gut)}
+
+.hero{min-height:92svh;display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(24px,4vw,52px);align-items:center;padding:110px 0 56px}
+.hero__k{font-size:.8rem;color:var(--tx2);display:flex;align-items:center;gap:9px}
+.hero__k i{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.hero h1{font-size:clamp(4.2rem,11vw,7.5rem);font-weight:800;line-height:.95;letter-spacing:-.03em;margin:14px 0 18px}
+.hero h1 .ponto{color:var(--acc)}
+.hero__sub{font-size:clamp(1.02rem,1.8vw,1.22rem);color:var(--tx2);max-width:36ch}
+.hero__sub strong{color:var(--tx);font-weight:600}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;padding:13px 22px;border-radius:10px;border:1px solid var(--line2);transition:transform .18s var(--ease),background .25s var(--ease),border-color .25s}
+.btn:hover{transform:translateY(-1px)}
+.btn--solo{background:var(--acc);border-color:var(--acc);color:#171106}
+.btn--solo:hover{background:#ffae52}
+.btn--fantasma{color:var(--tx2)}
+.btn--fantasma:hover{color:var(--tx);border-color:var(--acc)}
+.prova{display:flex;gap:clamp(18px,3vw,36px);margin-top:44px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
+.prova .num{font-size:1.55rem;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.prova .num span{color:var(--acc)}
+.prova .rot{font-size:.72rem;color:var(--tx3);margin-top:2px;max-width:15ch}
+
+/* terminal linux */
+.term{background:#11131a;border:1px solid var(--line2);border-radius:12px;overflow:hidden;align-self:start;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.term__hd{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#1a1d27;border-bottom:1px solid #262a36}
+.term__hd i{width:11px;height:11px;border-radius:50%;background:#3a3f4d}
+.term__hd i:first-child{background:#e0655f}.term__hd i:nth-child(2){background:#e8b44a}.term__hd i:nth-child(3){background:#5dbb6a}
+.term__hd .tab{margin-left:10px;font-size:.7rem;color:var(--tx);background:#11131a;border:1px solid #262a36;border-bottom:0;border-radius:7px 7px 0 0;padding:5px 12px}
+.term__hd .win{margin-left:auto;font-size:.7rem;color:var(--tx3)}
+.term__body{height:322px;overflow-y:auto;padding:16px 16px 6px;font-family:"JetBrains Mono",monospace;font-size:.8rem;line-height:1.68;white-space:pre-wrap;word-break:break-word;scrollbar-width:thin;scrollbar-color:#2c303e transparent}
+.term__body .t-g{color:#7ee787}.term__body .t-b{color:#79c0ff;font-weight:700}.term__body .t-o{color:var(--acc)}
+.term__body .t-d{color:#7a7d8c}.term__body a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.term__in{display:flex;align-items:center;gap:8px;padding:4px 16px 15px;font-family:"JetBrains Mono",monospace;font-size:.8rem}
+.term__in .prompt{white-space:nowrap}
+.term__in .u{color:#7ee787;font-weight:700}.term__in .p{color:#79c0ff}
+.term__in input{flex:1;min-width:0;background:none;border:0;color:var(--tx);font:inherit;outline:none;caret-color:var(--acc)}
+@media(max-width:880px){.hero{grid-template-columns:1fr;min-height:auto;padding-top:96px}.term__body{height:270px}}
+
+.sec{padding:72px 0;border-top:1px solid var(--line)}
+.sec__hd{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:8px}
+.sec__hd h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:700;letter-spacing:-.02em}
+.sec__hd .n{font-size:.75rem;color:var(--acc)}
+.sec__sub{color:var(--tx2);max-width:58ch;margin-bottom:26px}
+
+/* busca + filtros */
+.ferramentas{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px}
+.busca{display:flex;align-items:center;gap:9px;border:1px solid var(--line2);border-radius:10px;padding:0 13px;background:var(--panel);min-width:min(280px,100%)}
+.busca svg{color:var(--tx3);flex:none}
+.busca input{flex:1;background:none;border:0;color:var(--tx);padding:11px 0;font-size:.9rem;outline:none}
+.busca input::placeholder{color:var(--tx3)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.8rem;color:var(--tx2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;transition:color .2s,border-color .2s,background .2s}
+.chip:hover{color:var(--tx)}
+.chip[aria-pressed="true"]{color:#171106;background:var(--acc);border-color:var(--acc);font-weight:600}
+.conta{margin-left:auto;font-size:.78rem;color:var(--tx3)}
+.ordenar{font-size:.8rem;color:var(--tx2);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.ordenar:hover{color:var(--tx);border-color:var(--acc)}
+
+.proj{border-top:1px solid var(--line)}
+.proj__row{width:100%;display:grid;grid-template-columns:5.2rem 1.5fr 1fr auto;gap:14px;align-items:baseline;text-align:left;padding:20px 6px;border-bottom:1px solid var(--line);transition:background .25s var(--ease)}
+.proj__row:hover{background:var(--panel)}
+.proj__row .data{font-size:.72rem;color:var(--tx3)}
+.proj__row .nome{font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+.proj__row .nome small{display:block;font-size:.82rem;font-weight:400;color:var(--tx2);margin-top:2px}
+.proj__row .nome .tag{display:inline-block;font-size:.66rem;font-weight:600;color:var(--acc);border:1px solid var(--accline);border-radius:99px;padding:1px 8px;margin-left:8px;vertical-align:2px}
+.proj__row .medida{font-size:.78rem;color:var(--tx2);text-align:right;font-variant-numeric:tabular-nums}
+.proj__row .medida b{color:var(--acc);font-weight:500}
+.proj__row .seta{color:var(--tx3);transition:transform .25s var(--ease),color .25s}
+.proj__row[aria-expanded="true"] .seta{transform:rotate(45deg);color:var(--acc)}
+.proj__det{overflow:hidden;max-height:0;transition:max-height .35s var(--ease)}
+.proj__det .in{padding:2px 6px 22px 6.6rem;color:var(--tx2);font-size:.92rem;max-width:68ch}
+.proj__det .in a{color:var(--acc);border-bottom:1px solid var(--accline)}
+.proj__det .in .stack{font-size:.74rem;color:var(--tx3)}
+.vazio{display:none;padding:30px 6px;color:var(--tx2);border-bottom:1px solid var(--line)}
+.vazio.mostra{display:block}
+@media(max-width:640px){.proj__row{grid-template-columns:1fr auto}.proj__row .data,.proj__row .medida{display:none}.proj__det .in{padding-left:6px}}
+
+.barras{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px}
+.barra .top{display:flex;justify-content:space-between;font-size:.82rem;color:var(--tx2);margin-bottom:6px}
+.barra .top b{color:var(--tx);font-weight:600}
+.barra .trilho{height:6px;border-radius:99px;background:var(--panel);overflow:hidden}
+.barra .fill{height:100%;width:0;background:var(--acc);border-radius:99px;transition:width 1s var(--ease) .15s}
+@media(max-width:640px){.barras{grid-template-columns:1fr}}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+.duo p{color:var(--tx2);max-width:46ch}
+.duo p+p{margin-top:14px}
+.duo p strong{color:var(--tx)}
+.svc{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:12px;background:var(--panel)}
+.svc h4{font-size:1rem;font-weight:700;margin-bottom:4px}
+.svc p{font-size:.9rem}
+@media(max-width:760px){.duo{grid-template-columns:1fr}}
+
+.final h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;letter-spacing:-.025em;line-height:1.05;max-width:16ch}
+.final p{color:var(--tx2);margin:16px 0 26px;max-width:52ch}
+
+footer{border-top:1px solid var(--line);padding:26px var(--gut);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;max-width:1120px;margin:0 auto;font-size:.78rem;color:var(--tx3)}
+footer a:hover{color:var(--acc)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.rv.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
 </head>
 <body>
 
-<div class="progress" aria-hidden="true"><i id="progressFill"></i></div>
-
 <header class="bar" id="bar">
   <div class="bar__in">
-    <a href="#" class="brand" aria-label="NZ Studios — topo">
-      <!-- mesmo marca do site antigo: continuidade de identidade -->
+    <a href="#" class="brand" aria-label="NZ — topo">
       <svg viewBox="0 0 512 512" aria-hidden="true"><g fill="currentColor"><polygon points="72,256 196,150 196,206 142,256 196,306 196,362"/><polygon points="440,256 316,150 316,206 370,256 316,306 316,362"/><polygon points="256,80 308,80 218,432 166,432"/></g></svg>
-      NZ Studios
+      NZ
     </a>
     <nav>
       <a href="#projetos">Projetos</a>
-      <a href="#novidades">Novidades</a>
-      <a href="#stack">Stack</a>
+      <a href="#prova">Prova</a>
       <a href="#sobre">Sobre</a>
       <a href="#contato">Contato</a>
-      <a href="conta.html" class="nav-entrar">Entrar<i class="breve mono">em breve</i></a>
+      <a href="https://github.com/nz12two" target="_blank" rel="noopener" aria-label="GitHub de nz12two">GitHub ↗</a>
     </nav>
-    <a class="gh" href="https://discord.gg/ZNchMjhZQK" target="_blank" rel="noopener" aria-label="Discord do NZ Studios">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.5A19 19 0 0 0 15.6 3l-.3.7a17.6 17.6 0 0 1 4.2 1.3 15.7 15.7 0 0 0-15 0A17.6 17.6 0 0 1 8.7 3.7L8.4 3a19 19 0 0 0-4.7 1.5C1 8.3.3 12 0 15.6A19 19 0 0 0 5.7 18l.7-1.2c-.8-.3-1.6-.7-2.3-1.2l.6-.4a13.6 13.6 0 0 0 14.6 0l.6.4c-.7.5-1.5.9-2.3 1.2l.7 1.2a19 19 0 0 0 5.7-2.4c-.4-4.3-1.5-7.9-3.7-11.1zM8.3 13.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm7.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
-    </a>
-    <a class="gh" href="https://github.com/nz12two" target="_blank" rel="noopener" aria-label="GitHub de nz12two">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.77 1.05.77 2.13v3.16c0 .31.21.68.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-    </a>
   </div>
 </header>
 
 <main>
-<section class="hero" id="hero">
-  <div class="hero__txt">
-    <p class="hero__ov ae mono"><i></i> estúdio de software — do Minecraft ao agente</p>
-    <h1 class="ae">NZ Studios<span class="ponto">.</span></h1>
-    <p class="hero__sub ae">Software com <b>número medido dentro</b> — e a medida aberta pra você conferir: prova em cada item abaixo.</p>
-    <div class="hero__cta ae">
-      <a class="btn btn--solo" href="#projetos">Ver projetos
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg>
-      </a>
-      <a class="btn btn--fantasma" href="catalogo/index.html">catálogo completo</a>
-    </div>
-    <p class="prova-linha ae" id="provaLinha"></p>
-  </div>
-  <div class="term" id="term" aria-hidden="true">
-    <div class="term__hd"><i></i><i></i><i></i><span class="mono">nz@studios ~ ssh</span></div>
-    <div class="term__body" id="termBody"></div>
-  </div>
-</section>
-
-<div class="carrossel-wrap">
-  <button class="carrossel-btn carrossel-btn--prev" aria-label="Anterior" type="button">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
-  </button>
-  <div class="carrossel" id="marquee" role="region" aria-label="Carrossel de produtos"></div>
-  <button class="carrossel-btn carrossel-btn--next" aria-label="Próximo" type="button">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-  </button>
-</div>
-
-<section class="sec" id="projetos">
-  <div class="sec__top rv">
-    <span class="n mono">01 / vitrine</span>
-    <h2>Tudo que saiu daqui roda em produção</h2>
-    <a class="mais" href="catalogo/index.html">catálogo completo com filtros ↗</a>
-    <p>Cada card abre a página do produto: o código no GitHub, a medida e a fonte dela, e o passo a passo pra repetir. Os filtros abaixo separam por tipo.</p>
-  </div>
-  <nav class="filtros rv" id="filtros" aria-label="Filtrar por tipo"></nav>
-  <div class="grid-proj" id="grid">
-    <p class="vazio">Carregando o catálogo… se ficar vazio, a fonte é <span class="mono">catalogo/dados/catalogo.js</span>.</p>
-  </div>
-</section>
-
-<section class="sec" id="novidades">
-  <div class="sec__top rv">
-    <span class="n mono">02 / marketplace</span>
-    <h2>O catálogo abre prateleira antes de ter item</h2>
-    <a class="mais" href="catalogo/index.html">ver o marketplace ↗</a>
-    <p>Nove prateleiras: <b>plugins</b>, <b>modpacks</b>, <b>otimizações</b>, <b>automações</b> e o resto. O que já tem página aparece com a data em que entrou no ar — o resto está marcado como chegando.</p>
-  </div>
-  <nav class="prateleiras rv" id="prateleiras" aria-label="Categorias do marketplace"></nav>
-  <ol class="linha-tempo rv" id="linhaTempo" aria-label="Produtos por ordem de entrada"></ol>
-</section>
-
-<section class="sec" id="stack">
-  <div class="sec__top rv">
-    <span class="n mono">03 / stack</span>
-    <h2>Stack compartilhada</h2>
-    <p>Em quantos produtos cada tecnologia aparece — contagem do catálogo, não aspiração.</p>
-  </div>
-  <div class="stack rv" id="stackLista"></div>
-</section>
-
-<section class="sec" id="sobre">
-  <div class="sec__top rv">
-    <span class="n mono">04 / estúdio</span>
-    <h2>Sobre e serviços</h2>
-  </div>
-  <div class="duo rv">
+  <section class="hero">
     <div>
-      <p><b>Sou o NZ.</b> Construo o que estava faltando no meu servidor — de plugin de Minecraft a agente que executa tarefas inteiras de engenharia. O padrão de tudo: repositório aberto e número medido dentro.</p>
-      <p>Cada produto tem a página de detalhe com a medida e a fonte. O que não tem número medido, o card não declara.</p>
+      <p class="hero__k mono"><i></i> portfólio pessoal — github.com/nz12two</p>
+      <h1>NZ<span class="ponto">.</span></h1>
+      <p class="hero__sub">Sou o NZ. Faço <strong>plugin de Minecraft</strong>, <strong>catálogo de API</strong> e <strong>agente de engenharia</strong>. O código fica aberto e a página de cada projeto mostra o número dele — você confere sem precisar acreditar em mim.</p>
+      <div class="hero__cta">
+        <a class="btn btn--solo" href="#projetos">Ver projetos
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg>
+        </a>
+        <a class="btn btn--fantasma" href="#prova">os números</a>
+      </div>
+      <div class="prova" aria-label="Números medidos">
+        <div><p class="num"><span data-count="1.91" data-dec="2">0</span> MB</p><p class="rot">de código publicado, 5 linguagens</p></div>
+        <div><p class="num"><span data-count="2085" data-dec="0">0</span></p><p class="rot">APIs sondadas por semana</p></div>
+        <div><p class="num"><span data-count="19" data-dec="0">0</span>+</p><p class="rot">detectores no AntiXray</p></div>
+      </div>
     </div>
-    <div>
-      <div class="svc"><h4>Setup e otimização de servidor</h4><p>Minecraft Paper: configuração, tick loop, plugins e performance.</p></div>
-      <div class="svc"><h4>Desenvolvimento sob medida</h4><p>Plugin de jogo, ferramenta de dados ou automação rodando sozinha.</p></div>
-      <div class="svc"><h4>Diagnóstico com número</h4><p>Audito o sistema e devolvo a medida — onde mana, onde falta.</p></div>
-    </div>
-  </div>
-</section>
 
-<section class="sec" id="catalogo" style="padding-top:0">
-  <div class="band rv">
-    <div>
-      <span class="n mono">o inventário completo</span>
-      <h2>Catálogo completo</h2>
-      <p>Busca, filtro por tipo/stack/status e a medida de cada produto — a mesma tela que você viu aqui, com o resto.</p>
+    <div class="term" id="term">
+      <div class="term__hd"><i></i><i></i><i></i><span class="tab mono">nz@linux: ~</span><span class="win mono">zsh</span></div>
+      <div class="term__body" id="termBody" aria-live="polite"></div>
+      <form class="term__in" id="termForm">
+        <span class="prompt"><span class="u">nz@linux</span>:<span class="p">~</span>$</span>
+        <input id="termInput" autocomplete="off" spellcheck="false" aria-label="Terminal. Digite help e Enter.">
+      </form>
     </div>
-    <div class="band__cta">
-      <a class="btn btn--solo" href="catalogo/index.html">Abrir o catálogo
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg>
-      </a>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section class="sec final" id="contato">
-  <div class="rv">
-    <span class="n mono">05 / contato</span>
-    <h2>Me conta o problema</h2>
-    <p>Plugin, script, automação ou coisa sem nome ainda. Descreve em duas linhas — eu respondo com o que dá e o que não dá.</p>
-    <div class="hero__cta">
-      <!-- convite do servidor NZ Studios -->
-      <a class="btn btn--solo" href="https://discord.gg/ZNchMjhZQK" target="_blank" rel="noopener">Entrar no Discord
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg>
-      </a>
-      <a class="btn btn--fantasma" href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>
+  <section class="sec" id="projetos">
+    <div class="sec__hd rv"><span class="n mono">índice</span><h2>Projetos</h2></div>
+    <p class="sec__sub rv">Busca e filtro de verdade, do mesmo jeito que o catálogo faz. Clica num projeto pra abrir a ficha: o que é, a medida e o link do código.</p>
+
+    <div class="ferramentas rv">
+      <label class="busca">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="busca" type="search" placeholder="buscar projeto, stack…" aria-label="Buscar projeto ou stack">
+      </label>
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+      <button class="ordenar" id="btnOrdem" aria-label="Alternar ordenação">mais recentes ↓</button>
+      <span class="conta mono" id="conta"></span>
     </div>
-    <div class="links">
-      <a href="#projetos">projetos</a>
-      <a href="#novidades">marketplace</a>
-      <a href="#stack">stack</a>
-      <a href="catalogo/index.html">catálogo completo</a>
-      <a href="conta.html">conta</a>
+
+    <div class="proj rv" id="projList"></div>
+    <p class="vazio" id="vazio">Nada com esse nome/filtro. Se o filtro não acha, é porque não tem projeto assim — não é bug.</p>
+  </section>
+
+  <section class="sec" id="prova">
+    <div class="sec__hd rv"><span class="n mono">evidência</span><h2>Os números</h2></div>
+    <p class="sec__sub rv">Quanto de código publicado tem em cada linguagem. Sai da API do GitHub (`dados/evidencia.json`) — quando um repo novo entra, a barra muda sozinha.</p>
+    <div class="barras rv" id="barras"></div>
+  </section>
+
+  <section class="sec" id="sobre">
+    <div class="sec__hd rv"><span class="n mono">sobre</span><h2>Sou o NZ</h2></div>
+    <div class="duo rv">
+      <div>
+        <p><strong>Construo o que estava faltando no meu servidor.</strong> Começou com plugin de Minecraft, depois catálogo de API, depois um agente que executa tarefa inteira de engenharia. O que não muda: tudo que eu publico vem com o número junto.</p>
+        <p>Se uma página aqui diz "2.085 APIs", o passo a passo pra contar as 2.085 está na página do projeto.</p>
+      </div>
+      <div>
+        <div class="svc"><h4>Servidor de Minecraft</h4><p>Configuração de Paper, tick loop e plugin sob medida quando o pronto não resolve.</p></div>
+        <div class="svc"><h4>Ferramenta e automação</h4><p>Catálogo, scraper, bot — coisa que você parou de fazer na mão.</p></div>
+        <div class="svc"><h4>Diagnóstico</h4><p>Rodo a medida no sistema e devolvo onde está o gasto: tick, latência, erro repetido.</p></div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <section class="sec final" id="contato">
+    <div class="rv">
+      <span class="n mono" style="font-size:.75rem;color:var(--acc)">contato</span>
+      <h2>Me conta o problema</h2>
+      <p>Plugin travando, servidor caindo, tarefa manual que já devia estar automatizada. Abre um ticket no Discord e descreve em duas linhas — respondo com o que dá pra fazer e o que não dá.</p>
+      <div class="hero__cta" style="margin-top:0">
+        <a class="btn btn--solo" href="https://discord.com/channels/@me" target="_blank" rel="noopener">Entrar no Discord
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 7h10v10M7 17 17 7"/></svg>
+        </a>
+        <a class="btn btn--fantasma" href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
-  <span class="mono">NZ Studios — código aberto, número medido</span>
-  <span class="foot-links">
-    <a class="mono" href="https://discord.gg/ZNchMjhZQK" target="_blank" rel="noopener">discord</a>
+  <span class="mono">NZ — código aberto, número na página</span>
+  <span>
+    <a class="mono" href="https://discord.com/channels/@me" target="_blank" rel="noopener">discord</a> ·
     <a class="mono" href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>
   </span>
 </footer>
 
-<a class="disc" href="https://discord.gg/ZNchMjhZQK" target="_blank" rel="noopener" aria-label="Entrar no Discord do NZ Studios">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.5A19 19 0 0 0 15.6 3l-.3.7a17.6 17.6 0 0 1 4.2 1.3 15.7 15.7 0 0 0-15 0A17.6 17.6 0 0 1 8.7 3.7L8.4 3a19 19 0 0 0-4.7 1.5C1 8.3.3 12 0 15.6A19 19 0 0 0 5.7 18l.7-1.2c-.8-.3-1.6-.7-2.3-1.2l.6-.4a13.6 13.6 0 0 0 14.6 0l.6.4c-.7.5-1.5.9-2.3 1.2l.7 1.2a19 19 0 0 0 5.7-2.4c-.4-4.3-1.5-7.9-3.7-11.1zM8.3 13.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm7.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
-  <span>Discord</span>
-</a>
+<script>
+const $=s=>document.querySelector(s);
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-<!-- O catálogo entra antes do script que o lê -->
-<script src="catalogo/dados/catalogo.js" defer></script>
-<script src="js/icones.js?v=8" defer></script>
-<script src="js/studio.js?v=8" defer></script>
+addEventListener('scroll',()=>$('#bar').classList.toggle('on',scrollY>24),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)io.unobserve(e.target),e.target.classList.add('vis')}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+function count(el){
+  const end=parseFloat(el.dataset.count), dec=+el.dataset.dec;
+  const fmt=v=>v.toLocaleString('pt-BR',{minimumFractionDigits:dec,maximumFractionDigits:dec});
+  if(reduced){el.textContent=fmt(end);return}
+  const t0=performance.now(),d=1100;
+  (function tick(t){const p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);
+    el.textContent=fmt(end*e); if(p<1)requestAnimationFrame(tick)})(t0);
+}
+document.querySelectorAll('[data-count]').forEach(count);
+
+/* ===== projetos: dados de hoje (gh repo list, 2026-12-16) ===== */
+const PROJ=[
+ {n:'opencode-agent-memory',d:'Memória persistente pra agente OpenCode: blocos que o dono edita, journal datado e recall por busca',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'agentes',stack:'TypeScript · plugin OpenCode',medida:'publicado <b>hoje</b>',link:'https://github.com/nz12two/opencode-agent-memory',det:'Plugin de memória que eu mesmo uso nesta máquina. Os blocos são editáveis pelo dono (nada de memória que o agente escreve escondido), o journal guarda episódio com data e o recall busca no histórico. Fork publicado hoje, 16/12.'},
+ {n:'Banzinho',d:'O agente que opera esta máquina — runtime, memória, canais, recuperação de falha',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'agentes',stack:'Python · 28 subsistemas',medida:'uso interno',tag:'interno',det:'Não tem repo público: é o sistema que mantém este portfólio no ar, lê o Discord/Telegram e executa tarefa de engenharia sozinho. 28 subsistemas e 38 verificadores de regra medidos em produção. A página dele no catálogo conta o resto.'},
+ {n:'OpenDex',d:'Catálogo do ecossistema OpenCode: repo, pacote e doc indexados',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'dados',stack:'Astro · React · TypeScript',medida:'<b>122</b> repos · 247 pacotes',link:'https://github.com/nz12two/opendex',det:'Indexa repositório e pacote do ecossistema OpenCode e gera a documentação. São 380 páginas num build, zero erros — o tempo e a contagem ficam na página do projeto.'},
+ {n:'API Directory',d:'Catálogo de API pública gratuita que se atualiza sozinho',data:'2026-12-16',dataFmt:'16 dez 2026',cat:'dados',stack:'Python · JavaScript · vanilla, sem build',medida:'<b>2.085</b> APIs sondadas',link:'https://github.com/nz12two/api-directory',det:'Sonda cada API de fora toda semana e publica a latência que mediu, não a que a documentação prometeu. Busca, filtro e favorito no navegador, sem framework.'},
+ {n:'AntiXray',d:'Plugin anti-xray pra servidor Paper, com a prova guardada em cada flag',data:'2026-12-03',dataFmt:'3 dez 2026',cat:'minecraft',stack:'Java · Paper 1.21.4 · SQLite/MySQL',medida:'<b>19+</b> detectores',link:'https://github.com/nz12two/antixray',det:'19+ detectores independentes e um motor de risco temporal em cima dos 18 módulos. Quando ele flagra alguém, guarda a evidência junto — dá pra auditar a decisão em vez de confiar no plugin.'},
+ {n:'EmpresasMundo',d:'Empresas de entrega disputando fitness no grafo real de São Paulo',data:'2026-10-11',dataFmt:'11 out 2026',cat:'simulacao',stack:'Python · OSMnx · FastAPI',medida:'1 rede neural por empresa',link:'https://github.com/nz12two/empresas-mundo',det:'Cada empresa é um agente com rede neural recorrente própria, competindo por fitness no grafo real da cidade. '},
+];
+const CATS=[['todos','tudo'],['agentes','agentes'],['dados','dados'],['minecraft','minecraft'],['simulacao','simulação']];
+
+/* chips */
+const chipsEl=$('#chips'); let catAtiva='todos', ordem='recentes';
+CATS.forEach(([id,rot])=>{
+  const b=document.createElement('button');
+  b.className='chip'; b.textContent=rot; b.dataset.cat=id;
+  b.setAttribute('aria-pressed',String(id===catAtiva));
+  b.addEventListener('click',()=>{catAtiva=id;
+    chipsEl.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',String(c===b)));
+    render();});
+  chipsEl.appendChild(b);
+});
+$('#btnOrdem').addEventListener('click',e=>{
+  ordem=ordem==='recentes'?'nome':'recentes';
+  e.currentTarget.textContent=ordem==='recentes'?'mais recentes ↓':'nome A–Z ↓';
+  render();
+});
+$('#busca').addEventListener('input',render);
+
+function visiveis(){
+  const q=$('#busca').value.trim().toLowerCase();
+  let lista=PROJ.filter(p=>(catAtiva==='todos'||p.cat===catAtiva) &&
+    (!q||(p.n+' '+p.d+' '+p.stack+' '+p.cat).toLowerCase().includes(q)));
+  lista.sort((a,b)=>ordem==='recentes'?b.data.localeCompare(a.data):a.n.localeCompare(b.n));
+  return lista;
+}
+function render(){
+  const lista=visiveis(), wrap=$('#projList');
+  wrap.innerHTML='';
+  lista.forEach(p=>{
+    const row=document.createElement('div');
+    const det=p.det+(p.link?` <a href="${p.link}" target="_blank" rel="noopener">${p.link.replace('https://github.com/','github.com/')}</a>`:'');
+    row.innerHTML=`<button class="proj__row" aria-expanded="false">
+        <span class="data mono">${p.dataFmt}</span>
+        <span class="nome">${p.n}${p.tag?`<span class="tag">${p.tag}</span>`:''}<small>${p.d}</small></span>
+        <span class="medida mono">${p.medida}</span>
+        <span class="seta" aria-hidden="true">+</span></button>
+      <div class="proj__det"><div class="in">${det}<br><span class="stack mono">${p.stack}</span></div></div>`;
+    const btn=row.querySelector('.proj__row'), d=row.querySelector('.proj__det');
+    btn.addEventListener('click',()=>{
+      const open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',String(!open));
+      d.style.maxHeight=open?'0':d.scrollHeight+'px';
+    });
+    wrap.appendChild(row);
+  });
+  $('#vazio').classList.toggle('mostra',lista.length===0);
+  $('#conta').textContent=lista.length+' de '+PROJ.length+' projetos';
+}
+render();
+
+/* prova */
+const BARS=[['Java','567 KB',29],['TypeScript','535 KB',27],['Astro','372 KB',19],['Python','196 KB',10],['outros','281 KB',14]];
+$('#barras').innerHTML=BARS.map(b=>`<div class="barra" title="${b[0]}: ${b[1]}"><div class="top"><b>${b[0]}</b><span class="mono">${b[1]}</span></div><div class="trilho"><div class="fill" data-w="${b[2]}"></div></div></div>`).join('');
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');io2.unobserve(e.target)}}),{threshold:.3});
+io2.observe($('#barras'));
+
+/* ===== terminal linux (de verdade: historico, tab, ctrl+l/c) ===== */
+const termBody=$('#termBody'), termInput=$('#termInput'), termEl=$('#term');
+const inicioSessao=Date.now();
+const PROMPT='<span class="t-g"><b>nz@linux</b></span>:<span class="t-b">~</span>$';
+function tLine(html){const p=document.createElement('p');p.innerHTML=html;termBody.appendChild(p);termBody.scrollTop=termBody.scrollHeight}
+function tCmd(txt){tLine(PROMPT+' '+txt.replace(/</g,'&lt;'))}
+function porNome(q){return PROJ.find(p=>p.n===q||p.n.startsWith(q))}
+function barra(nivel){const cheio=Math.round(nivel/3);return '█'.repeat(cheio)+'░'.repeat(10-cheio)}
+function uptime(){
+  const s=((Date.now()-inicioSessao)/1000)|0;
+  return s<60?s+' seg':((s/60)|0)+' min';
+}
+const COMANDOS={
+  help(){
+    tLine('<span class="t-o">comandos disponiveis</span>');
+    [['ls','lista os projetos (como diretorios)'],['cat <projeto>','ficha do projeto: medida, stack, link'],
+     ['abrir <projeto>','filtra a lista la embaixo e rola ate ela'],['neofetch','info da sessao, estilo classico'],
+     ['prova','codigo publicado por linguagem, em barra'],['contato','discord e github'],
+     ['quem-sou','quem e o nz'],['uptime','ha quanto tempo voce esta aqui'],['limpar','limpa a tela (ctrl+l tambem)']]
+    .forEach(c=>tLine('  <span class="t-g">'+c[0].padEnd(18,' ')+'</span><span class="t-d">'+c[1]+'</span>'));
+    tLine('<span class="t-d">tab completa comando e projeto · setas ↑↓ navegam o historico</span>');
+  },
+  ls(){PROJ.forEach(p=>tLine('<span class="t-b">'+p.n+'/</span>  <span class="t-d">'+p.dataFmt+' · '+p.stack+'</span>'));
+    tLine('<span class="t-d">use `cat ' + '<projeto>` ou `abrir <projeto>`</span>')},
+  cat(arg){
+    if(!arg||arg==='sobre.txt'||arg==='sobre'){tLine('Sou o NZ. Construo o que estava faltando no meu servidor —');tLine('de plugin de Minecraft a agente que executa tarefa inteira de engenharia.');tLine('Tudo que publico vem com o numero junto, na pagina do projeto.');return}
+    const p=porNome(arg.toLowerCase());
+    if(!p){tLine('<span class="t-o">cat:</span> '+arg+': Nenhum arquivo ou diretorio desse tipo — tenta `ls`');return}
+    tLine('<span class="t-g">'+p.n+'</span>  <span class="t-d">'+p.dataFmt+' · '+p.cat+'</span>');
+    tLine(p.d);
+    tLine('<span class="t-d">medida:</span> '+p.medida.replace(/<[^>]+>/g,''));
+    tLine('<span class="t-d">stack:</span>  '+p.stack);
+    if(p.link)tLine('<span class="t-d">codigo:</span>  <a href="'+p.link+'" target="_blank" rel="noopener">'+p.link+'</a>');
+    else tLine('<span class="t-d">codigo:</span>  <span class="t-d">sem repo publico (uso interno)</span>');
+  },
+  abrir(arg){
+    const p=arg?porNome(arg.toLowerCase()):null;
+    if(!p){tLine('<span class="t-o">abrir:</span> projeto nao encontrado — `ls` lista tudo');return}
+    catAtiva='todos';
+    document.querySelectorAll('#chips .chip').forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.cat==='todos')));
+    $('#busca').value=p.n; render();
+    tLine('filtrando a lista em <span class="t-g">'+p.n+'</span> e rolando ate ela…');
+    setTimeout(()=>{
+      document.querySelector('#projetos').scrollIntoView({behavior:reduced?'auto':'smooth'});
+      setTimeout(()=>{const r=document.querySelector('.proj__row');if(r)r.click()},reduced?50:450);
+    },150);
+  },
+  neofetch(){
+    const linhas=[
+      ['███╗   ██╗███████╗','nz@linux'],
+      ['████╗  ██║╚══███╔╝','--------------'],
+      ['██╔██╗ ██║  ███╔╝ ','codigo: 1,91 MB publicados'],
+      ['██║╚██╗██║ ███╔╝  ','linguagens: 5'],
+      ['██║ ╚████║███████╗','APIs sondadas: 2.085/semana'],
+      ['╚═╝  ╚═══╝╚══════╝','AntiXray: 19+ detectores'],
+      ['                    ','projetos ativos: 6'],
+      ['                    ','sessao aberta ha '+uptime()],
+    ];
+    linhas.forEach(l=>tLine('<span class="t-o">'+l[0]+'</span>  <span class="t-d">'+l[1]+'</span>'));
+  },
+  prova(){
+    tLine('<span class="t-d">codigo publicado por linguagem (API do GitHub, dados/evidencia.json)</span>');
+    BARS.forEach(b=>tLine('  '+b[0].padEnd(12,' ')+' <span class="t-o">'+barra(b[2])+'</span> <span class="t-d">'+b[1]+'</span>'));
+  },
+  contato(){
+    tLine('<span class="t-d">discord (DM):</span> <a href="https://discord.com/channels/@me" target="_blank" rel="noopener">discord.com/channels/@me</a>');
+    tLine('<span class="t-d">github:</span>  <a href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>');
+    tLine('<span class="t-d">descreve o problema em duas linhas num ticket. respondo com o que da e o que nao da.</span>');
+  },
+  'quem-sou'(){tLine('nz — dev. dono desta maquina, autor dos 6 projetos do `ls`.')},
+  whoami(){COMANDOS['quem-sou']()},
+  uptime(){tLine('up '+uptime()+' na sessao do portfolio')},
+  limpar(){termBody.innerHTML=''},
+  clear(){COMANDOS.limpar()},
+  sudo(){tLine('nz nao esta no arquivo sudoers. este incidente sera relatado.')},
+  sair(){tLine('sair de onde? o portfolio inteiro e este terminal. tenta `ls`.')},
+  exit(){COMANDOS.sair()},
+};
+const TODOS_CMD=Object.keys(COMANDOS);
+let historico=[], histIdx=-1;
+function executar(bruto){
+  const txt=bruto.trim(); if(!txt)return;
+  tCmd(txt);
+  historico.push(txt); histIdx=historico.length;
+  const [cmd,...resto]=txt.split(/\s+/);
+  const fn=COMANDOS[cmd.toLowerCase()];
+  if(fn)fn(resto.join(' ').toLowerCase());
+  else tLine('<span class="t-o">zsh:</span> comando nao encontrado: '+cmd.replace(/</g,'&lt;')+' — digita <span class="t-g">help</span>');
+}
+$('#termForm').addEventListener('submit',e=>{e.preventDefault();executar(termInput.value);termInput.value=''});
+termInput.addEventListener('keydown',e=>{
+  if(e.key==='ArrowUp'){e.preventDefault();if(histIdx>0){histIdx--;termInput.value=historico[histIdx]||''}}
+  else if(e.key==='ArrowDown'){e.preventDefault();if(histIdx<historico.length-1){histIdx++;termInput.value=historico[histIdx]||''}else{histIdx=historico.length;termInput.value=''}}
+  else if(e.key==='l'&&(e.ctrlKey||e.metaKey)){e.preventDefault();termBody.innerHTML=''}
+  else if(e.key==='c'&&(e.ctrlKey||e.metaKey)){const v=termInput.value;if(v){e.preventDefault();tCmd(v+'^C');termInput.value=''}}
+  else if(e.key==='Tab'){
+    e.preventDefault();
+    const v=termInput.value, partes=v.split(/\s+/), ultimo=partes[partes.length-1]||'';
+    const pool=partes.length>1?PROJ.map(p=>p.n):TODOS_CMD;
+    const hits=pool.filter(c=>c.startsWith(ultimo.toLowerCase()));
+    if(hits.length===1){termInput.value=partes.slice(0,-1).concat(hits[0]).join(' ')+(partes.length>1?'':' ')}
+    else if(hits.length>1){tCmd(v);tLine('<span class="t-d">'+hits.join('  ')+'</span>')}
+  }
+});
+termEl.addEventListener('click',()=>termInput.focus());
+const MOTD=[
+ 'Bem-vindo ao terminal do NZ.',
+ '<span class="t-d">Ultimo login: hoje, nesta maquina · digite</span> <span class="t-g">help</span> <span class="t-d">ou</span> <span class="t-g">neofetch</span>',
+ '<span class="t-d">`ls` lista os projetos. `cat antixray` abre a ficha.</span>',
+];
+MOTD.forEach((l,i)=>setTimeout(()=>tLine(l),reduced?0:220*i+150));
+if(matchMedia('(pointer: fine)').matches)setTimeout(()=>termInput.focus(),reduced?0:700);
+</script>
 </body>
 </html>

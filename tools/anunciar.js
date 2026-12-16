@@ -130,7 +130,7 @@ function montar(x) {
           { name: "Tipo", value: prod.categoria || prod.tipo || "-", inline: true },
           { name: "Licença", value: prod.licenca || "-", inline: true },
         ].filter(Boolean),
-        footer: { text: "NZ Studios · o número vem do repositório aberto" },
+        footer: { text: "NZ · o número vem do repositório aberto" },
       }],
       allowed_mentions: { parse: [] },
     };

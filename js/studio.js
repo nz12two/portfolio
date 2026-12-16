@@ -1,4 +1,4 @@
-/* NZ Studios — studio.js
+/* NZ — studio.js
    Tudo deriva de catalogo/dados/catalogo.js (window.CATALOGO): hero-num do
    campo prova.num, vitrine de itens, contagem de stack. Sem dado no arquivo,
    mostra estado vazio — nunca inventa número. */
@@ -140,11 +140,11 @@
   if (termBody && itens) {
     var docs = comProva.slice(0, 4);
     var roteiro = [
-      { cm: 'nz-studios status', out: [
+      { cm: 'nz status', out: [
         '<em>ok</em> ' + fmt(itens.length) + ' produtos publicados · todos com repositório aberto'
       ] },
-      { cm: 'nz-studios prova --resumo', out: ['medido no dado real, não estimado:'] },
-      { cm: 'nz-studios catalogo --filtros', out: ['tipo · stack · status · preço → /portfolio/catalogo/'] }
+      { cm: 'nz prova --resumo', out: ['medido no dado real, não estimado:'] },
+      { cm: 'nz catalogo --filtros', out: ['tipo · stack · status · preço → /portfolio/catalogo/'] }
     ];
     docs.forEach(function (i) {
       roteiro[1].out.push('<b>' + fmt(i.prova.num) + (i.slug === 'antixray' ? '+' : '') + '</b> ' + esc(i.prova.unidade));
