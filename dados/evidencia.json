@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T17:39:20.465Z",
+  "gerado_em": "2026-12-17T13:07:49.917Z",
   "totalBytes": 2225844,
   "totalFormatado": "2.12 MB",
   "repos": 5,
@@ -43,7 +43,7 @@
   "porRepo": {
     "antixray": {
       "nome": "antixray",
-      "desc": "AntiXray v2: deteccao de x-ray modular para Paper 1.21.4 - 19+ detectores, engine de risco temporal, 18 modulos (Java 21, Folia-ready)",
+      "desc": "AntiXray v2: modular x-ray detection for Paper 1.21.4 — 19+ detectors, temporal risk engine, 18 modules (Java 21, Folia-ready)",
       "bytes": 268288,
       "langs": {
         "Java": 616934
@@ -53,8 +53,8 @@
     },
     "empresas-mundo": {
       "nome": "empresas-mundo",
-      "desc": "Simulacao de empresas de entrega competindo por fitness: cada uma e um agente com rede neural recorrente propria num grafo do OpenStreetMap",
-      "bytes": 163840,
+      "desc": "Simulação de empresas de entrega competindo por fitness: cada uma é um agente com rede neural recorrente própria num grafo do OpenStreetMap",
+      "bytes": 164864,
       "langs": {
         "Python": 176240,
         "JavaScript": 51182,
@@ -63,12 +63,12 @@
         "Batchfile": 186
       },
       "soma": 257552,
-      "push": "2026-10-11T23:48:43Z"
+      "push": "2026-12-16T17:42:30Z"
     },
     "api-directory": {
       "nome": "api-directory",
-      "desc": "Catalogo de APIs publicas gratuitas com auto-atualizacao, busca, filtros e favoritos. Vanilla JS, sem build step",
-      "bytes": 2910208,
+      "desc": "Catálogo de APIs públicas gratuitas com auto-atualização, busca, filtros, latência medida e favoritos",
+      "bytes": 2980864,
       "langs": {
         "JavaScript": 48074,
         "CSS": 39450,
@@ -76,12 +76,12 @@
         "HTML": 13178
       },
       "soma": 124939,
-      "push": "2026-12-16T16:03:28Z"
+      "push": "2026-12-17T11:50:29Z"
     },
     "opendex": {
       "nome": "opendex",
       "desc": "Catálogo e documentação do ecossistema OpenCode — 122 repos reais, feed, ranking e docs (Astro 7 + React 19)",
-      "bytes": 6491136,
+      "bytes": 6547456,
       "langs": {
         "TypeScript": 549819,
         "Astro": 388862,
@@ -90,11 +90,11 @@
         "CSS": 13570
       },
       "soma": 1055400,
-      "push": "2026-12-16T16:43:49Z"
+      "push": "2026-12-17T12:26:03Z"
     },
     "opencode-agent-memory": {
       "nome": "opencode-agent-memory",
-      "desc": null,
+      "desc": "Maintained fork — Letta-style editable memory blocks + append-only journal for OpenCode",
       "bytes": 110592,
       "langs": {
         "TypeScript": 166549,
