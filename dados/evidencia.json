@@ -1,28 +1,28 @@
 {
-  "gerado_em": "2026-12-17T13:07:49.917Z",
-  "totalBytes": 2225844,
-  "totalFormatado": "2.12 MB",
+  "gerado_em": "2026-12-18T12:47:43.009Z",
+  "totalBytes": 2233446,
+  "totalFormatado": "2.13 MB",
   "repos": 5,
   "barras": [
     {
       "nome": "TypeScript",
       "nomeCompleto": "TypeScript",
-      "bytes": 716368,
-      "pct": 0.322,
-      "valor": "700 KB"
+      "bytes": 723970,
+      "pct": 0.324,
+      "valor": "707 KB"
     },
     {
       "nome": "Java",
       "nomeCompleto": "Java",
       "bytes": 616934,
-      "pct": 0.277,
+      "pct": 0.276,
       "valor": "602 KB"
     },
     {
       "nome": "Astro",
       "nomeCompleto": "Astro",
       "bytes": 388862,
-      "pct": 0.175,
+      "pct": 0.174,
       "valor": "380 KB"
     },
     {
@@ -68,7 +68,7 @@
     "api-directory": {
       "nome": "api-directory",
       "desc": "Catálogo de APIs públicas gratuitas com auto-atualização, busca, filtros, latência medida e favoritos",
-      "bytes": 2980864,
+      "bytes": 3057664,
       "langs": {
         "JavaScript": 48074,
         "CSS": 39450,
@@ -76,12 +76,12 @@
         "HTML": 13178
       },
       "soma": 124939,
-      "push": "2026-12-17T11:50:29Z"
+      "push": "2026-12-18T11:36:49Z"
     },
     "opendex": {
       "nome": "opendex",
       "desc": "Catálogo e documentação do ecossistema OpenCode — 122 repos reais, feed, ranking e docs (Astro 7 + React 19)",
-      "bytes": 6547456,
+      "bytes": 6521856,
       "langs": {
         "TypeScript": 549819,
         "Astro": 388862,
@@ -90,18 +90,18 @@
         "CSS": 13570
       },
       "soma": 1055400,
-      "push": "2026-12-17T12:26:03Z"
+      "push": "2026-12-18T12:00:41Z"
     },
     "opencode-agent-memory": {
       "nome": "opencode-agent-memory",
       "desc": "Maintained fork — Letta-style editable memory blocks + append-only journal for OpenCode",
-      "bytes": 110592,
+      "bytes": 122880,
       "langs": {
-        "TypeScript": 166549,
+        "TypeScript": 174151,
         "Shell": 4470
       },
-      "soma": 171019,
-      "push": "2026-12-16T13:34:40Z"
+      "soma": 178621,
+      "push": "2026-12-17T14:12:39Z"
     }
   }
 }
