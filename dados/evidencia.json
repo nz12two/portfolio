@@ -1,35 +1,35 @@
 {
-  "gerado_em": "2026-12-21T15:25:02.636Z",
-  "totalBytes": 2259916,
+  "gerado_em": "2026-12-23T13:50:17.988Z",
+  "totalBytes": 2270066,
   "totalFormatado": "2.16 MB",
   "repos": 5,
   "barras": [
     {
       "nome": "TypeScript",
       "nomeCompleto": "TypeScript",
-      "bytes": 750440,
-      "pct": 0.332,
-      "valor": "733 KB"
+      "bytes": 760590,
+      "pct": 0.335,
+      "valor": "743 KB"
     },
     {
       "nome": "Java",
       "nomeCompleto": "Java",
       "bytes": 616934,
-      "pct": 0.273,
+      "pct": 0.272,
       "valor": "602 KB"
     },
     {
       "nome": "Astro",
       "nomeCompleto": "Astro",
       "bytes": 388862,
-      "pct": 0.172,
+      "pct": 0.171,
       "valor": "380 KB"
     },
     {
       "nome": "Python",
       "nomeCompleto": "Python",
       "bytes": 200477,
-      "pct": 0.089,
+      "pct": 0.088,
       "valor": "196 KB"
     },
     {
@@ -68,7 +68,7 @@
     "api-directory": {
       "nome": "api-directory",
       "desc": "Catálogo de APIs públicas gratuitas com auto-atualização, busca, filtros, latência medida e favoritos",
-      "bytes": 3226624,
+      "bytes": 3323904,
       "langs": {
         "JavaScript": 48074,
         "CSS": 39450,
@@ -76,12 +76,12 @@
         "HTML": 13178
       },
       "soma": 124939,
-      "push": "2026-12-21T13:08:06Z"
+      "push": "2026-12-23T12:28:10Z"
     },
     "opendex": {
       "nome": "opendex",
       "desc": "Catálogo e documentação do ecossistema OpenCode — 122 repos reais, feed, ranking e docs (Astro 7 + React 19)",
-      "bytes": 6672384,
+      "bytes": 6759424,
       "langs": {
         "TypeScript": 549819,
         "Astro": 388862,
@@ -90,18 +90,18 @@
         "CSS": 13570
       },
       "soma": 1055400,
-      "push": "2026-12-21T14:19:09Z"
+      "push": "2026-12-23T13:09:09Z"
     },
     "opencode-agent-memory": {
       "nome": "opencode-agent-memory",
       "desc": "Maintained fork — Letta-style editable memory blocks + append-only journal for OpenCode",
-      "bytes": 147456,
+      "bytes": 195584,
       "langs": {
-        "TypeScript": 200621,
+        "TypeScript": 210771,
         "Shell": 4470
       },
-      "soma": 205091,
-      "push": "2026-12-18T21:22:34Z"
+      "soma": 215241,
+      "push": "2026-12-23T13:34:33Z"
     }
   }
 }
