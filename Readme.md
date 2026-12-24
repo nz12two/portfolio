@@ -47,18 +47,16 @@ tools/build-catalogo.js    -> catalogo/*.html
 Estrutura:
 
 ```
-index.html          home (vitrine, lab, novidades ao vivo)
+index.html          home (vitrine, lab)
 conta.html          login/cadastro — único lugar que usa js/auth.js
 catalogo/           índice interativo + páginas de produto (geradas)
-dados/              evidencia.json (GitHub API), estado.json (runtime),
-                    novidades.json e discord-estado.json (bot do Discord)
+dados/              evidencia.json (GitHub API), estado.json (runtime)
 css/                main, hero, navega, lab, viz, vitrine-prev, produto,
                     catalogo, conta, vip
 js/                 main, hero, navega, lab, viz, vitrine, previews, catalogo,
-                    copiar, novidades, auth-config + auth (Supabase REST)
+                    copiar, auth-config + auth (Supabase REST)
 assets/             avatar, social-preview, brand/, produtos/
 tools/              geradores — nada aqui é servido
-.github/workflows/  bot do Discord (aviso de mudança de produto + novidades)
 ```
 
 ### `dados/estado.json` é local, e isso é proposital
