@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-24T13:54:33.259Z",
+  "gerado_em": "2026-12-26T13:05:22.367Z",
   "totalBytes": 2270066,
   "totalFormatado": "2.16 MB",
   "repos": 5,
@@ -68,7 +68,7 @@
     "api-directory": {
       "nome": "api-directory",
       "desc": "Catálogo de APIs públicas gratuitas com auto-atualização, busca, filtros, latência medida e favoritos",
-      "bytes": 3400704,
+      "bytes": 3466240,
       "langs": {
         "JavaScript": 48074,
         "CSS": 39450,
@@ -76,12 +76,12 @@
         "HTML": 13178
       },
       "soma": 124939,
-      "push": "2026-12-24T12:39:15Z"
+      "push": "2026-12-26T12:05:18Z"
     },
     "opendex": {
       "nome": "opendex",
       "desc": "Catálogo e documentação do ecossistema OpenCode — 122 repos reais, feed, ranking e docs (Astro 7 + React 19)",
-      "bytes": 6812672,
+      "bytes": 6889472,
       "langs": {
         "TypeScript": 549819,
         "Astro": 388862,
@@ -90,7 +90,7 @@
         "CSS": 13570
       },
       "soma": 1055400,
-      "push": "2026-12-24T13:17:08Z"
+      "push": "2026-12-26T12:29:30Z"
     },
     "opencode-agent-memory": {
       "nome": "opencode-agent-memory",
