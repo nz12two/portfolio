@@ -1,4 +1,4 @@
-# Design System — NZ / Base Kore-Inspired
+# Design System — NZ / Dark Premium
 
 Base extraída do mockup aprovado (v3) para o portfólio do NZ. Objetivo: reaproveitar em outros sites mantendo o mesmo estilo, trocando conteúdo e acentos quando necessário.
 
