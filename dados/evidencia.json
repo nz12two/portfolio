@@ -1,28 +1,28 @@
 {
-  "gerado_em": "2026-12-26T13:05:22.367Z",
-  "totalBytes": 2270066,
-  "totalFormatado": "2.16 MB",
+  "gerado_em": "2026-12-27T13:19:20.787Z",
+  "totalBytes": 2285515,
+  "totalFormatado": "2.18 MB",
   "repos": 5,
   "barras": [
     {
       "nome": "TypeScript",
       "nomeCompleto": "TypeScript",
-      "bytes": 760590,
-      "pct": 0.335,
-      "valor": "743 KB"
+      "bytes": 776039,
+      "pct": 0.34,
+      "valor": "758 KB"
     },
     {
       "nome": "Java",
       "nomeCompleto": "Java",
       "bytes": 616934,
-      "pct": 0.272,
+      "pct": 0.27,
       "valor": "602 KB"
     },
     {
       "nome": "Astro",
       "nomeCompleto": "Astro",
       "bytes": 388862,
-      "pct": 0.171,
+      "pct": 0.17,
       "valor": "380 KB"
     },
     {
@@ -36,7 +36,7 @@
       "nome": "outros",
       "nomeCompleto": "6 linguagens",
       "bytes": 303203,
-      "pct": 0.134,
+      "pct": 0.133,
       "valor": "296 KB"
     }
   ],
@@ -68,7 +68,7 @@
     "api-directory": {
       "nome": "api-directory",
       "desc": "Catálogo de APIs públicas gratuitas com auto-atualização, busca, filtros, latência medida e favoritos",
-      "bytes": 3466240,
+      "bytes": 3509248,
       "langs": {
         "JavaScript": 48074,
         "CSS": 39450,
@@ -76,12 +76,12 @@
         "HTML": 13178
       },
       "soma": 124939,
-      "push": "2026-12-26T12:05:18Z"
+      "push": "2026-12-27T12:02:22Z"
     },
     "opendex": {
       "nome": "opendex",
       "desc": "Catálogo e documentação do ecossistema OpenCode — 122 repos reais, feed, ranking e docs (Astro 7 + React 19)",
-      "bytes": 6889472,
+      "bytes": 6930432,
       "langs": {
         "TypeScript": 549819,
         "Astro": 388862,
@@ -90,18 +90,18 @@
         "CSS": 13570
       },
       "soma": 1055400,
-      "push": "2026-12-26T12:29:30Z"
+      "push": "2026-12-27T12:42:54Z"
     },
     "opencode-agent-memory": {
       "nome": "opencode-agent-memory",
       "desc": "Maintained fork — Letta-style editable memory blocks + append-only journal for OpenCode",
-      "bytes": 196608,
+      "bytes": 361472,
       "langs": {
-        "TypeScript": 210771,
+        "TypeScript": 226220,
         "Shell": 4470
       },
-      "soma": 215241,
-      "push": "2026-12-23T13:34:33Z"
+      "soma": 230690,
+      "push": "2026-12-27T12:32:48Z"
     }
   }
 }
