@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-03T16:57:13.246Z",
+  "gerado_em": "2026-12-31T17:13:26.293027+00:00",
   "total": 6,
   "tipos": [
     {
@@ -125,26 +125,24 @@
     ],
     "categoria": [
       "Agente",
+      "Biblioteca",
       "Ferramenta",
       "Jogo / simulação",
-      "Plugin",
-      "Serviço"
+      "Plugin"
     ],
     "preco": [
-      "gratis",
-      "consulta"
+      "consulta",
+      "gratis"
     ],
     "status": [
-      "beta",
+      "privado",
       "estavel",
-      "em-producao",
-      "privado"
+      "beta"
     ],
     "licenca": [
       "MIT",
       "MIT (só no README)",
       "nenhuma",
-      "proprietario",
       "proprietário"
     ],
     "dominio": [
@@ -160,24 +158,88 @@
       "Gradle",
       "Java",
       "JavaScript",
-      "Next.js",
       "Node.js",
       "OSMnx",
       "Obsidian/Vault",
       "OpenStreetMap",
       "Paper API",
+      "PowerShell",
       "Python",
       "React 19",
       "SQLite/MySQL/MariaDB/PostgreSQL",
+      "Shell",
       "Tailwind",
       "TypeScript",
-      "Vercel",
       "WebSocket"
     ]
   },
   "itens": [
     {
       "i": 1,
+      "slug": "opencode-agent-memory",
+      "nome": "opencode-agent-memory",
+      "tagline": "Blocos de memória editáveis estilo Letta + journal append-only para OpenCode. 1.512 downloads semanais no npm.",
+      "categoria": "Biblioteca",
+      "tipo": "biblioteca",
+      "tipoRotulo": "Biblioteca",
+      "categoriaMkt": "agentes",
+      "desde": "2026-12-18",
+      "dominio": "devtools",
+      "status": "estavel",
+      "statusTexto": "estável",
+      "privado": false,
+      "distribuicao": null,
+      "statusExtra": null,
+      "diferenca": null,
+      "oQueFaz": [
+        "Blocos de memória editáveis estilo Letta: profile, human e project carregados sob demanda, com controle do que entra no contexto.",
+        "Journal append-only com recibo do que foi feito, do que falhou e do que vale amanhã entre sessões.",
+        "Rascunhos e notas canônicas separados: o que é durável passa por consolidação explícita, sem reescrever o histórico.",
+        "Roda dentro do OpenCode como plugin npm, sem serviço externo nem conta."
+      ],
+      "licencaNota": null,
+      "preco": "gratuito",
+      "precoChave": "gratis",
+      "licenca": "MIT",
+      "stack": [
+        "TypeScript",
+        "Shell",
+        "PowerShell"
+      ],
+      "stackChaves": [
+        "typescript",
+        "shell",
+        "powershell"
+      ],
+      "repo": "https://github.com/nz12two/opencode-agent-memory",
+      "site": "https://www.npmjs.com/package/@nz12two/opencode-agent-memory",
+      "inicial": "O",
+      "imagem": null,
+      "imagemAlt": null,
+      "capturadoEm": null,
+      "imagemMotivo": "Plugin de memória que roda dentro do OpenCode — sem tela pública para fotografar.",
+      "temGratis": true,
+      "temVip": false,
+      "nGratis": 3,
+      "nVip": 0,
+      "passos": 1,
+      "home": {
+        "descricao": "Blocos de memória editáveis estilo Letta + journal append-only para OpenCode. 1.512 downloads/semana no npm, v0.9.5, MIT.",
+        "tags": [
+          "TypeScript",
+          "OpenCode"
+        ]
+      },
+      "prova": {
+        "num": 1512,
+        "unidade": "downloads semanais no npm",
+        "quando": "2026-12-31",
+        "como": "@nz12two/opencode-agent-memory v0.9.5, medido no npm."
+      },
+      "busca": "opencode-agent-memory blocos de memória editáveis estilo letta + journal append-only para opencode. 1.512 downloads semanais no npm. biblioteca typescript shell powershell quem usa opencode e quer memória editável entre sessões, em vez de depender do chat. quem quer journal append-only com recibo do que foi feito e do que falhou."
+    },
+    {
+      "i": 2,
       "slug": "antixray",
       "nome": "AntiXray",
       "tagline": "Detecção modular de x-ray para Paper 1.21.4+, com 19+ detectores e motor de risco temporal.",
@@ -238,7 +300,7 @@
       "busca": "antixray detecção modular de x-ray para paper 1.21.4+, com 19+ detectores e motor de risco temporal. plugin java gradle paper api sqlite/mysql/mariadb/postgresql dono de servidor paper que loses ores e não sabe quemminerou. administrador que precisa de evidência, não só de kick: o plugin salva replay dos últimos 5 minutos e gera evidência automática no flag. quem integra: há api pública (antixrayapi) e eventos para plugin próprio."
     },
     {
-      "i": 2,
+      "i": 3,
       "slug": "api-directory",
       "nome": "API Directory",
       "tagline": "Diretorio de 2085 APIs publicas que diz se elas respondem, com a latencia medida de fora.",
@@ -297,7 +359,7 @@
       "busca": "api directory diretorio de 2085 apis publicas que diz se elas respondem, com a latencia medida de fora. ferramenta python javascript github actions quem procura endpoint grátis e precisa saber se ainda funciona antes de integrate. quem já toma low-level timeout do servidor e quer separar 'fora do ar' de 'cors bloqueando' — o site responde as duas perguntas separadamente."
     },
     {
-      "i": 3,
+      "i": 4,
       "slug": "opendex",
       "nome": "OpenDex",
       "tagline": "Catalogo e documentacao do ecossistema OpenCode: 123 repositorios reais, 249 pacotes npm, feed e ranking.",
@@ -360,7 +422,7 @@
       "busca": "opendex catalogo e documentacao do ecossistema opencode: 123 repositorios reais, 249 pacotes npm, feed e ranking. ferramenta astro 7 react 19 typescript tailwind github actions quem usa opencode e não sabia que plugin, script ou mcp existem na comunidade. quem documenta: cada item tem página própria, gerada de dados reais."
     },
     {
-      "i": 4,
+      "i": 5,
       "slug": "empresas-mundo",
       "nome": "EmpresasMundo",
       "tagline": "Simulação de empresas de entrega competindo por fitness: cada uma é um agente com rede neural recorrente própria, num grafo do OpenStreetMap.",
@@ -418,62 +480,6 @@
       },
       "prova": null,
       "busca": "empresasmundo simulação de empresas de entrega competindo por fitness: cada uma é um agente com rede neural recorrente própria, num grafo do openstreetmap. jogo / simulação python fastapi websocket osmnx openstreetmap javascript quem quer ver agent-based modeling funcionando em mapa real: são paulo via osmnx. quem estuda routing evolutionário — o dna de cada empresa (estratégia, agressividade, velocidade) evolui ao longo das gerações."
-    },
-    {
-      "i": 5,
-      "slug": "baccanas-hub",
-      "nome": "Baccana's Hub",
-      "tagline": "Plataforma de serviços profissionais para servidores Minecraft — configuração, otimização e desenvolvimento.",
-      "categoria": "Serviço",
-      "tipo": "servico",
-      "tipoRotulo": "Serviço",
-      "categoriaMkt": "servicos",
-      "desde": "2026-10-14",
-      "dominio": "minecraft",
-      "status": "em-producao",
-      "statusTexto": "em produção",
-      "privado": false,
-      "distribuicao": null,
-      "statusExtra": null,
-      "diferenca": null,
-      "oQueFaz": [],
-      "licencaNota": null,
-      "preco": "sob-consulta",
-      "precoChave": "consulta",
-      "licenca": "proprietario",
-      "stack": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind",
-        "Vercel"
-      ],
-      "stackChaves": [
-        "next.js",
-        "typescript",
-        "tailwind",
-        "vercel"
-      ],
-      "repo": null,
-      "site": null,
-      "inicial": "B",
-      "imagem": null,
-      "imagemAlt": null,
-      "capturadoEm": null,
-      "imagemMotivo": "Codigo privado e a URL antiga (baccanas-hub.vercel.app) responde 404.",
-      "temGratis": true,
-      "temVip": true,
-      "nGratis": 2,
-      "nVip": 3,
-      "passos": 1,
-      "home": {
-        "descricao": "Serviço para servidores Minecraft: configuração, otimização de tick loop e desenvolvimento sob medida. Você conversa comigo antes de contratar — sem formulário corporativo.",
-        "tags": [
-          "Next.js",
-          "TypeScript"
-        ]
-      },
-      "prova": null,
-      "busca": "baccana's hub plataforma de serviços profissionais para servidores minecraft — configuração, otimização e desenvolvimento. serviço next.js typescript tailwind vercel dono de servidor que quer alguém que já roda paper em produção para cuidar do setup, da otimização e do desenvolvimento sob demanda."
     },
     {
       "i": 6,

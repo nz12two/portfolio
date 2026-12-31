@@ -112,38 +112,13 @@
         }
       ]
     },
-    "baccanas-hub": {
+    "opencode-agent-memory": {
       "gratis": [
-        "conversa de diagnóstico do seu servidor (30 min)",
-        "lista dos 10 gargalos mais comuns de Paper"
+        "plugin completo no npm e no GitHub, licença MIT",
+        "blocos de memória editáveis + journal append-only",
+        "documentação de instalação"
       ],
-      "vip": [
-        "configuração e otimização feitas no seu servidor",
-        "desenvolvimento sob medida (plugin, integração, automação)",
-        "manutenção contínua"
-      ],
-      "planos": [
-        {
-          "nome": "Diagnóstico",
-          "preco": "R$ 0",
-          "resumo": "Conversa de 30 minutos sobre o seu servidor e a lista dos 10 gargalos mais comuns do Paper.",
-          "diferenca": "Você descobre o que está travando antes de pagar qualquer coisa."
-        },
-        {
-          "nome": "Configuração",
-          "preco": "R$ 7,00",
-          "preco_nota": "mão de obra fixa — o resto do serviço é combinado antes",
-          "resumo": "Configuração e otimização feitas direto no seu servidor.",
-          "diferenca": "Feito no seu servidor, com medição antes e depois."
-        },
-        {
-          "nome": "Desenvolvimento",
-          "preco": "R$ 7,00",
-          "preco_nota": "mão de obra fixa — o resto do serviço é combinado antes",
-          "resumo": "Plugin, integração ou automação sob medida, com manutenção contínua.",
-          "diferenca": "Escopo definido depois do diagnóstico, com preço antes de começar."
-        }
-      ]
+      "vip": []
     }
   },
   "_planos_nota": "Nome e preco de cada nivel. Preco publico = mao de obra R$ 7,00 fixa; o servico soma o resto, combinado antes, por escrito. 'gratis' e 'vip' listam o que entra em cada um. Preco e sugestao: nada aqui cobra ninguem ainda, e a pagina diz isso — cobrar antes de ter o produto pronto e o jeito de queimar a confianca que o numero nao minta."

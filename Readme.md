@@ -1,91 +1,37 @@
-<img src="assets/avatar.jpg" alt="NZ" width="140" style="border-radius: 50%;">
+# NZ — portfólio / nzstudios
 
-# NZ
+Código aberto com números verificáveis: plugins para Minecraft, automações, web e agentes.
 
-Construo software que roda: plugin de detecção para servidores Minecraft, catálogos com auto-atualização e simulação multi-agente. Código aberto, passo a passo e o número medido.
+- Site: https://nz12two.github.io/portfolio/
+- Catálogo: https://nz12two.github.io/portfolio/catalogo/
+- GitHub: https://github.com/nz12two
+- Discord: https://discord.gg/nYD6A2mpVm
 
-[![GitHub](https://img.shields.io/badge/GitHub-nz12two-3b82f6?style=flat-square&logo=github)](https://github.com/nz12two)
+## Medição atual (31/12/2026)
 
-## Números
-
-Gerados da API do GitHub por `tools/update-evidence.js` — o valor abaixo é o do último `dados/evidencia.json`.
-
-| | |
+| Fato | Número |
 |---|---|
-| **1,91 MB** de código publicado | 5 linguagens nos 4 repositórios |
-| **19+** detectores independentes | no AntiXray, com motor de risco temporal |
-| **380** páginas geradas em build | OpenDex, zero erros, ~36 s |
-| **122** repositórios e **247** pacotes | indexados no OpenDex |
+| Repositórios públicos | 5 |
+| Linhas de código | 13,76 MB |
+| Linguagens | 6 |
+| Endpoints de API mapeados | 2.085 |
+| Detectores heurísticos (AntiXray) | 19+ |
+| Downloads semanais de `@nz12two/opencode-agent-memory` | 1.512 (v0.9.5, MIT) |
 
-## Produtos
+## Projetos
 
-O catálogo tem busca, filtro e comparação: **[nz12two.github.io/portfolio/catalogo](https://nz12two.github.io/portfolio/catalogo/)**
+- **opencode-agent-memory** — blocos de memória editáveis estilo Letta + journal append-only para OpenCode. `@nz12two/opencode-agent-memory` v0.9.5, MIT, 1.512 downloads semanais.
+- **AntiXray** — detecção modular de x-ray para Paper 1.21.4+, 19+ detectores em 3 tiers e motor de risco temporal.
+- **Banzinho** — agente de engenharia local: 28 subsistemas, 38 verificadores que quebram a build se uma regra da constitution sumir. Fechado, sob consulta.
+- **OpenDex** — índice e busca sobre dados públicos, 2.085 endpoints mapeados.
+- **API Directory** — catálogo de APIs públicas.
+- **Portfolio** — este site, com catálogo filtrável e prova medida.
 
-| Produto | O que faz | Stack |
-|---|---|---|
-| [AntiXray](catalogo/antixray.html) | Detecção de x-ray para Paper 1.21.4 com evidência automática no flag | Java, Gradle, SQLite/MySQL |
-| [API Directory](catalogo/api-directory.html) | Catálogo de APIs públicas com latência medida de fora | Python, JavaScript |
-| [OpenDex](catalogo/opendex.html) | Catálogo e docs do ecossistema OpenCode | TypeScript, Astro, React |
-| [EmpresasMundo](catalogo/empresas-mundo.html) | Entregas competindo por fitness, cada uma com rede neural recorrente própria | Python, OSMnx, FastAPI |
-| [Baccana's Hub](catalogo/baccanas-hub.html) | Configuração e otimização de servidores Minecraft | Next.js, TypeScript |
+## Local
 
-## Repositórios
-
-- [`nz12two/antixray`](https://github.com/nz12two/antixray) · [`api-directory`](https://github.com/nz12two/api-directory) · [`opendex`](https://github.com/nz12two/opendex) · [`empresas-mundo`](https://github.com/nz12two/empresas-mundo)
-
-## Como o site é construído
-
-Sem framework e sem build step de front. `node` regenera o que muda:
-
-```
-tools/update-evidence.js   -> dados/evidencia.json      (números da API do GitHub)
-tools/exportar-estado.js   -> dados/estado.json         (estado real do runtime)
-tools/gerar-catalogo.js    -> catalogo/dados/catalogo.json
-tools/build-catalogo.js    -> catalogo/*.html
+```bash
+python -m http.server 8765
+# http://127.0.0.1:8765/
 ```
 
-Estrutura:
-
-```
-index.html          home (vitrine, lab)
-conta.html          login/cadastro — único lugar que usa js/auth.js
-catalogo/           índice interativo + páginas de produto (geradas)
-dados/              evidencia.json (GitHub API), estado.json (runtime)
-css/                main, hero, navega, lab, viz, vitrine-prev, produto,
-                    catalogo, conta, vip
-js/                 main, hero, navega, lab, viz, vitrine, previews, catalogo,
-                    copiar, auth-config + auth (Supabase REST)
-assets/             avatar, social-preview, brand/, produtos/
-tools/              geradores — nada aqui é servido
-```
-
-### `dados/estado.json` é local, e isso é proposital
-
-`exportar-estado.js` lê `~/.banzinho/{state,logs}` — o estado do runtime que roda
-o agente na máquina do NZ. Um runner do GitHub Actions não tem esse diretório,
-então **essa ferramenta não roda no CI**: ela roda aqui, o arquivo gerado é
-commitado, e o painel do laboratório lê o arquivo. Mesmo caminho de
-`evidencia.json`, com a diferença de que o número do GitHub qualquer runner
-busca e este só a máquina dele tem.
-
-O gerador também é a barreira de privacidade. Ele redige caminho absoluto,
-`sessionID` e porta para `<path>`, `<ses>` e `:<porta>`, e **aborta com código 2**
-se algum desses vazar para o arquivo gravado. `tool-faults.jsonl` guarda a
-chamada inteira da ferramenta com o código que tentou escrever; o gerador corta
-antes dos argumentos e publica só a classe do erro.
-
-O painel declara a idade do snapshot no rodapé e marca em amarelo acima de 30
-dias, para o número não parecer de hoje quando não é.
-
-Não existe `package.json` de propósito: o site é HTML/CSS/JS sem build de
-front, e as ferramentas rodam em Node só com a stdlib (`node:`). Se um dia
-aparecer `require("algo")` fora de `node:`, é dependência faltando e o
-`package.json` precisa existir.
-
-## Contato
-
-**E-mail:** [nzjr123@gmail.com](mailto:nzjr123@gmail.com) · **GitHub:** [github.com/nz12two](https://github.com/nz12two) · **Discord:** `@nz12two`
-
----
-
-<sub>© 2026 NZ</sub>
+Os dados do catálogo ficam em `catalogo/dados/produtos.json` + `vip.json`; `python tools/gerar-catalogo.py` achata em `catalogo/dados/catalogo.json` e `catalogo.js`.

@@ -1,7 +1,63 @@
 {
-  "gerado_em": "2026-10-12",
+  "gerado_em": "2026-12-31",
   "fonte": "GitHub API (api.github.com/users/nz12two) + README de cada repositório",
   "produtos": [
+    {
+      "slug": "opencode-agent-memory",
+      "nome": "opencode-agent-memory",
+      "tagline": "Blocos de memória editáveis estilo Letta + journal append-only para OpenCode. 1.512 downloads semanais no npm.",
+      "categoria": "Biblioteca",
+      "status": "estavel",
+      "status_nota": "Publicado no npm como @nz12two/opencode-agent-memory v0.9.5, licença MIT. 1.512 downloads semanais medidos no npm em 31/12/2026.",
+      "preco": "gratuito",
+      "preco_nota": "MIT. Código aberto no GitHub.",
+      "repo": "https://github.com/nz12two/opencode-agent-memory",
+      "site": "https://www.npmjs.com/package/@nz12two/opencode-agent-memory",
+      "licenca": "MIT",
+      "stack": [
+        "TypeScript",
+        "Shell",
+        "PowerShell"
+      ],
+      "para_quem": [
+        "Quem usa OpenCode e quer memória editável entre sessões, em vez de depender do chat.",
+        "Quem quer journal append-only com recibo do que foi feito e do que falhou."
+      ],
+      "instalacao": [
+        {
+          "passo": "1",
+          "titulo": "Instalar no OpenCode",
+          "comando": "npm install @nz12two/opencode-agent-memory",
+          "saida": null,
+          "nota": "v0.9.5, MIT."
+        }
+      ],
+      "imagem": null,
+      "imagem_motivo": "Plugin de memória que roda dentro do OpenCode — sem tela pública para fotografar.",
+      "home": {
+        "descricao": "Blocos de memória editáveis estilo Letta + journal append-only para OpenCode. 1.512 downloads/semana no npm, v0.9.5, MIT.",
+        "tags": [
+          "TypeScript",
+          "OpenCode"
+        ]
+      },
+      "prova": {
+        "num": 1512,
+        "unidade": "downloads semanais no npm",
+        "quando": "2026-12-31",
+        "como": "@nz12two/opencode-agent-memory v0.9.5, medido no npm."
+      },
+      "tipo": "biblioteca",
+      "dominio": "devtools",
+      "categoria_mkt": "agentes",
+      "desde": "2026-12-18",
+      "o_que_faz": [
+        "Blocos de memória editáveis estilo Letta: profile, human e project carregados sob demanda, com controle do que entra no contexto.",
+        "Journal append-only com recibo do que foi feito, do que falhou e do que vale amanhã entre sessões.",
+        "Rascunhos e notas canônicas separados: o que é durável passa por consolidação explícita, sem reescrever o histórico.",
+        "Roda dentro do OpenCode como plugin npm, sem serviço externo nem conta."
+      ]
+    },
     {
       "slug": "antixray",
       "nome": "AntiXray",
@@ -278,58 +334,6 @@
       "dominio": "dados",
       "categoria_mkt": "jogos",
       "desde": "2026-10-11"
-    },
-    {
-      "slug": "baccanas-hub",
-      "nome": "Baccana's Hub",
-      "tagline": "Plataforma de serviços profissionais para servidores Minecraft — configuração, otimização e desenvolvimento.",
-      "categoria": "Serviço",
-      "status": "em-producao",
-      "status_nota": "Deploy em Vercel. Código em repositório privado: não entra no catálogo de código aberto.",
-      "preco": "sob-consulta",
-      "preco_nota": "Serviço, não produto. Preço por conversa.",
-      "repo": null,
-      "site": null,
-      "licenca": "proprietario",
-      "stack": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind",
-        "Vercel"
-      ],
-      "para_quem": [
-        "Dono de servidor que quer alguém que já roda Paper em produção para cuidar do setup, da otimização e do desenvolvimento sob demanda."
-      ],
-      "instalacao": [
-        {
-          "passo": "1",
-          "titulo": "Não se instala",
-          "comando": "contratar pelo ticket",
-          "saida": null,
-          "nota": "Serviço sob medida. O deploy antigo saiu do ar."
-        }
-      ],
-      "tutorial": {
-        "titulo": "O que está incluído",
-        "corpo": [
-          "Configuração de servidor do zero ou revisão da que já existe.",
-          "Otimização: Paper, view distance, entity ticks, o que pesa de verdade no tick loop.",
-          "Desenvolvimento sob medida — plugins, integração com outros plugins, automação derotina do admin."
-        ]
-      },
-      "imagem": null,
-      "imagem_motivo": "Codigo privado e a URL antiga (baccanas-hub.vercel.app) responde 404.",
-      "home": {
-        "descricao": "Serviço para servidores Minecraft: configuração, otimização de tick loop e desenvolvimento sob medida. Você conversa comigo antes de contratar — sem formulário corporativo.",
-        "tags": [
-          "Next.js",
-          "TypeScript"
-        ]
-      },
-      "tipo": "servico",
-      "dominio": "minecraft",
-      "categoria_mkt": "servicos",
-      "desde": "2026-10-14"
     },
     {
       "slug": "banzinho",
