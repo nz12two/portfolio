@@ -1,43 +1,43 @@
 {
-  "gerado_em": "2026-12-28T16:41:42.849Z",
-  "totalBytes": 2362845,
-  "totalFormatado": "2.25 MB",
+  "gerado_em": "2026-12-31T14:33:37.412Z",
+  "totalBytes": 2427288,
+  "totalFormatado": "2.31 MB",
   "repos": 5,
   "barras": [
     {
       "nome": "TypeScript",
       "nomeCompleto": "TypeScript",
-      "bytes": 853369,
-      "pct": 0.361,
-      "valor": "833 KB"
+      "bytes": 913768,
+      "pct": 0.376,
+      "valor": "892 KB"
     },
     {
       "nome": "Java",
       "nomeCompleto": "Java",
       "bytes": 616934,
-      "pct": 0.261,
+      "pct": 0.254,
       "valor": "602 KB"
     },
     {
       "nome": "Astro",
       "nomeCompleto": "Astro",
       "bytes": 388862,
-      "pct": 0.165,
+      "pct": 0.16,
       "valor": "380 KB"
     },
     {
       "nome": "Python",
       "nomeCompleto": "Python",
       "bytes": 200477,
-      "pct": 0.085,
+      "pct": 0.083,
       "valor": "196 KB"
     },
     {
       "nome": "outros",
-      "nomeCompleto": "6 linguagens",
-      "bytes": 303203,
-      "pct": 0.128,
-      "valor": "296 KB"
+      "nomeCompleto": "7 linguagens",
+      "bytes": 307247,
+      "pct": 0.127,
+      "valor": "300 KB"
     }
   ],
   "porRepo": {
@@ -68,7 +68,7 @@
     "api-directory": {
       "nome": "api-directory",
       "desc": "Catálogo de APIs públicas gratuitas com auto-atualização, busca, filtros, latência medida e favoritos",
-      "bytes": 3560448,
+      "bytes": 3692544,
       "langs": {
         "JavaScript": 48074,
         "CSS": 39450,
@@ -76,12 +76,12 @@
         "HTML": 13178
       },
       "soma": 124939,
-      "push": "2026-12-28T14:24:23Z"
+      "push": "2026-12-31T13:15:13Z"
     },
     "opendex": {
       "nome": "opendex",
       "desc": "Catálogo e documentação do ecossistema OpenCode — 122 repos reais, feed, ranking e docs (Astro 7 + React 19)",
-      "bytes": 6981632,
+      "bytes": 7129088,
       "langs": {
         "TypeScript": 549819,
         "Astro": 388862,
@@ -90,18 +90,19 @@
         "CSS": 13570
       },
       "soma": 1055400,
-      "push": "2026-12-28T15:39:25Z"
+      "push": "2026-12-31T13:56:05Z"
     },
     "opencode-agent-memory": {
       "nome": "opencode-agent-memory",
       "desc": "Maintained fork — Letta-style editable memory blocks + append-only journal for OpenCode",
-      "bytes": 441344,
+      "bytes": 523264,
       "langs": {
-        "TypeScript": 303550,
-        "Shell": 4470
+        "TypeScript": 363949,
+        "Shell": 4470,
+        "PowerShell": 4044
       },
-      "soma": 308020,
-      "push": "2026-12-28T00:51:59Z"
+      "soma": 372463,
+      "push": "2026-12-31T02:19:55Z"
     }
   }
 }
