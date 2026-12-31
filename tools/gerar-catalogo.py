@@ -114,6 +114,7 @@ saida = {
         "stack": sorted({s for i in itens for s in i["stack"]}),
     },
     "itens": itens,
+    "vip": {"produtos": vip},
 }
 
 with open(

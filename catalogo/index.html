@@ -18,9 +18,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Pixel+Square:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/studio.css?v=13">
-<link rel="stylesheet" href="../css/catalogo.css?v=17">
-<link rel="stylesheet" href="../css/blob-eventos.css?v=17">
+<link rel="stylesheet" href="../css/studio.css?v=22">
+<link rel="stylesheet" href="../css/catalogo.css?v=22">
+<link rel="stylesheet" href="../css/blob-eventos.css?v=22">
 </head>
 <body>
 
@@ -43,38 +43,47 @@
 
 <main>
 
-<!-- 01 · HERO EDITORIAL (ref 2) -->
+<!-- REF 2 · HERO -->
 <section class="cat-hero" id="topo">
   <div class="cat-hero__top">
-    <div>
-      <svg class="cat-nodeart" viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
-        <path d="M120 75 C90 75, 78 36, 48 32"/>
-        <path d="M120 75 C152 75, 166 36, 196 32"/>
-        <path d="M120 75 C120 105, 120 118, 120 132"/>
-        <circle cx="120" cy="75" r="22" fill="rgba(165,191,251,.10)"/>
-        <circle cx="120" cy="75" r="6" fill="currentColor" stroke="none"/>
-        <circle cx="48" cy="32" r="10" fill="rgba(165,191,251,.06)"/>
-        <circle cx="196" cy="32" r="10" fill="rgba(165,191,251,.06)"/>
-        <circle cx="120" cy="132" r="10" fill="rgba(165,191,251,.06)"/>
-        <circle cx="120" cy="75" r="34" stroke-dasharray="2 5" opacity=".45"/>
+    <div class="cat-hero__left">
+      <svg class="cat-flow" viewBox="0 0 260 86" fill="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+          <path d="M32 43 C56 43, 62 14, 96 14"/>
+          <path d="M32 43 C56 43, 62 43, 96 43"/>
+          <path d="M32 43 C56 43, 62 72, 96 72"/>
+          <path d="M148 14 C176 14, 180 43, 212 43"/>
+          <path d="M148 43 L212 43"/>
+          <path d="M148 72 C176 72, 180 43, 212 43"/>
+        </g>
+        <rect x="14" y="31" width="24" height="24" rx="7" fill="rgba(165,191,251,.10)" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M20 43h12M26 37v12" stroke="currentColor" stroke-width="1.2"/>
+        <g fill="rgba(165,191,251,.10)" stroke="currentColor" stroke-width="1.2">
+          <rect x="98" y="6" width="18" height="16" rx="4"/>
+          <rect x="98" y="35" width="18" height="16" rx="4"/>
+          <rect x="98" y="64" width="18" height="16" rx="4"/>
+        </g>
+        <g fill="currentColor"><circle cx="107" cy="14" r="2"/><circle cx="107" cy="43" r="2"/><circle cx="107" cy="72" r="2"/></g>
+        <rect x="212" y="30" width="36" height="26" rx="6" fill="rgba(165,191,251,.10)" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M219 43h22M235 38l6 5-6 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
       <p class="eyebrow"><span class="dot"></span> inventário · nzstudios</p>
-      <h1>Um catálogo.<br><em>Uma medida.</em></h1>
-      <p class="cat-hero__sub"><strong>Seis produtos publicados.</strong> Cada número aqui vem de fonte verificável — npm, GitHub, compilação ou medição direta. Sem número inventado, sem prateleira de mentira. Aperte <kbd>/</kbd> para buscar.</p>
+      <h1>Um comando.<br><em class="px-line">Uma medida.</em></h1>
+      <p class="cat-hero__sub">Escolha um produto e veja o que ele mede, como roda e o que vem no nível aberto.</p>
       <div class="cat-pills" id="heroTipos" role="group" aria-label="Filtrar por tipo"></div>
     </div>
 
-    <aside class="cat-console" aria-label="Como este catálogo é montado">
+    <aside class="cat-console" aria-label="O que cada trilha mede">
       <div class="cat-console__hd">
         <span class="cat-console__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 6-6-6-6M12 19h8"/></svg></span>
-        <span class="cat-console__title">catálogo / pipeline</span>
+        <span class="cat-console__title">nzstudios / catálogo</span>
         <span class="cat-console__tag" id="consoleTag">medido</span>
       </div>
       <div class="cat-console__prompt" id="consolePrompt"><b>qual é o estado real de cada produto?</b></div>
       <div class="cat-console__steps" id="consoleSteps">
-        <div class="cat-cstep"><span class="cat-cstep__n">1</span><div><b>Fonte única</b><span>produtos.json + vip.json achatados em catalogo.js</span></div></div>
-        <div class="cat-cstep"><span class="cat-cstep__n">2</span><div><b>Evidência anexada</b><span>downloads, detectores, repos e verificadores com data</span></div></div>
-        <div class="cat-cstep"><span class="cat-cstep__n">3</span><div><b>Estado honesto</b><span>beta, estável e fechado escritos como são</span></div></div>
+        <div class="cat-cstep"><span class="cat-cstep__n">1</span><div><b>Fonte única</b><span>produtos.json + vip.json</span></div></div>
+        <div class="cat-cstep"><span class="cat-cstep__n">2</span><div><b>Número com origem</b><span>npm, GitHub ou medição direta</span></div></div>
+        <div class="cat-cstep"><span class="cat-cstep__n">3</span><div><b>Estado declarado</b><span>estável, beta ou privado</span></div></div>
       </div>
       <div class="cat-console__foot">
         <a class="btn-light" href="#resultado" id="consoleCta">▷ Explorar os 6 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
@@ -84,52 +93,55 @@
   </div>
 </section>
 
-<!-- 02 · POR DENTRO (ref 1) -->
+<!-- REF 1 · POR DENTRO -->
 <section class="cat-sec" id="por-dentro">
-  <div class="cat-sec__head">
-    <div>
-      <p class="mono">01 / por dentro</p>
-      <h2>Por dentro do <em>catálogo</em></h2>
-    </div>
-    <p>Não é vitrine de print bonito: é inventário com fonte, filtro que obedece ao dado e estado vazio quando não existe item — nunca preenchimento de faz de conta.</p>
+  <div class="cat-sec__head cat-sec__head--ref1">
+    <h1>Por dentro<br>do <em>catálogo</em></h1>
+    <p>Abra a pasta do projeto, escolha um produto e veja a evidência, o estado e a medida de cada um.</p>
   </div>
   <div class="inside">
     <div class="inside__frame" id="insideFrame">
-      <div class="inside__bar"><i></i><i></i><i></i><span>nzstudios / catalogo</span></div>
+      <div class="inside__bar"><i></i><i></i><i></i><span>nzstudios / catalogo</span><span class="inside__bar-tag">medido</span></div>
       <div class="inside__body">
-        <div class="inside__side" id="insideSide" role="group" aria-label="Prateleiras do painel">
-          <b>prateleiras</b>
-        </div>
+        <div class="inside__rail" id="insideSide" role="group" aria-label="Prateleiras do painel"></div>
         <div class="inside__main">
-          <button type="button" class="inside__chip" id="insideMedicao" aria-pressed="false">mostre só o que tem medição</button>
+          <p class="inside__prompt">O que vamos medir hoje?</p>
+          <label class="inside__search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="insideQ" placeholder="produto, medida, stack…" autocomplete="off" aria-label="Buscar no painel"></label>
           <div class="inside__lines" id="insideLines"></div>
-          <div class="inside__footer" id="insideFooter">fonte: catalogo/dados/catalogo.js · 6 itens · 0 inventados</div>
+          <div class="inside__footer">
+            <button type="button" class="inside__chip" id="insideMedicao" aria-pressed="false">mostre só o que tem medição</button>
+            <span id="insideFooter">6 de 6 itens · 0 inventados</span>
+          </div>
         </div>
       </div>
     </div>
+
     <div class="inside__features">
       <div class="inside__f">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <div><b>Busca e filtro de verdade</b><span>texto, tipo, prateleira, domínio, status e preço. Atalho <kbd>/</kbd> e deep-link por URL.</span></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M8 9l2 2-2 2M13 13h3"/></svg>
+        <div><b>Catálogo em ação</b><span>Clique em qualquer produto e abra a página com a fonte da medida.</span></div>
       </div>
       <div class="inside__f">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4m0 10v4M5 12H3m6 0H7m14 0h-2m-2 0h-2M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
-        <div><b>Ordenação por evidência</b><span>ordem do catálogo, maior prova primeiro ou alfabética — você escolhe o critério.</span></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        <div><b>Área de trabalho</b><span>Prateleira, busca, tipo, domínio, status e preço no mesmo painel.</span></div>
       </div>
       <div class="inside__f">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>
-        <div><b>Prateleira antes do item</b><span>categoria sem produto aparece como “chegando”, não some para fingir que não existe.</span></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6m0 6v6M3 12h6m6 0h6"/></svg>
+        <div><b>Fonte única</b><span>produtos.json e vip.json geram os dados. Um número muda, o site inteiro acompanha.</span></div>
       </div>
       <div class="inside__f">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3m0 14v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>
-        <div><b>Gerado, não colado</b><span>catalogo.json e catalogo.js saem de tools/gerar-catalogo.py. Um dado muda, o catálogo inteiro acompanha.</span></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>
+        <div><b>Estado vazio</b><span>Quando não existe produto para o filtro, a tela diz isso — nunca inventa item.</span></div>
       </div>
-      <a class="cat-link" style="margin-top:8px" href="#resultado" id="insideAplicar">Aplicar ao inventário completo →</a>
+      <div class="inside__links">
+        <a class="cat-link" href="#resultado" id="insideAplicar">Aplicar ao inventário →</a>
+        <a class="inside__tour" href="#por-dentro" id="verTour2">Ver o tour completo →</a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- 03 · INVENTÁRIO -->
+<!-- INVENTÁRIO -->
 <section class="cat-sec" id="resultado">
   <div class="cat-sec__head">
     <div>
@@ -170,131 +182,90 @@
   <div class="grid-proj" id="grid"></div>
 </section>
 
-<!-- 04 · DOIS NÍVEIS (ref 3) -->
+<!-- REF 3 · DOIS NÍVEIS -->
 <section class="cat-sec" id="niveis">
-  <div class="cat-sec__head">
-    <div>
-      <p class="mono">03 / como entrar</p>
-      <h2>Escolha seu <em>nível</em></h2>
-    </div>
+  <div class="cat-sec__head cat-sec__head--ref3">
+    <h2>Escolha seu <em>nível</em></h2>
     <a class="cat-link" href="#planos">Comparar recursos ↗</a>
   </div>
   <div class="niveis">
     <article class="nivel">
-      <div class="nivel__dots" aria-hidden="true"></div>
-      <p class="nivel__k">código aberto</p>
-      <h3>Aberto</h3>
-      <ul class="nivel__ul">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Código no GitHub com licença declarada e número medido</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Instalação passo a passo, com comando e saída reais</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Sem conta, sem cartão e sem expiração</li>
-      </ul>
-      <div class="nivel__foot">
-        <a class="btn-outline" href="#resultado">Ver os produtos abertos</a>
-        <span class="nivel__preco nivel__preco--zero"><b>R$ 0</b> · grátis</span>
+      <div class="nivel__art" id="arteAberto" aria-hidden="true"></div>
+      <div class="nivel__conteudo">
+        <h3>Aberto</h3>
+        <ul class="nivel__ul">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg>Código com licença e número medido</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Instalação com comando e saída reais</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Sem conta, sem cartão, sem expiração</li>
+        </ul>
+        <a class="btn-outline" href="#resultado">Baixar grátis <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12m0 0-4-4m4 4 4-4M4 20h16"/></svg></a>
+        <p class="nivel__preco"><b>R$ 0,00</b> · grátis</p>
       </div>
     </article>
 
     <article class="nivel nivel--pro">
-      <div class="nivel__dots" aria-hidden="true"></div>
-      <svg class="nivel__mon" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
-        <path d="M60 8v104M18 62h84M28 92h64M32 34h56"/>
-        <path d="M42 34v28M78 34v28M42 62v30M78 62v30"/>
-        <path d="M22 112h76M60 8 24 34M60 8l36 26"/>
-      </svg>
-      <p class="nivel__k">mão de obra + suporte</p>
-      <h3><em>Sob medida</em></h3>
-      <ul class="nivel__ul">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Mesmo código calibrado para o seu servidor ou domínio</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Suporte direto por Discord e construções antecipadas</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Escopo escrito antes de começar — nada é cobrado sem combinado</li>
-      </ul>
-      <div class="nivel__foot">
-        <a class="btn-light" href="../conta.html">Entrar / VIP <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-        <span class="nivel__preco"><b>R$ 7,00</b> · mão de obra fixa</span>
+      <div class="nivel__art" id="arteMedida" aria-hidden="true"></div>
+      <div class="nivel__conteudo">
+        <h3><em>Sob medida</em></h3>
+        <ul class="nivel__ul">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3m0 14v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>Configuração calibrada para o seu servidor</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg>Suporte direto no Discord e builds antecipadas</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg>Escopo escrito antes de começar</li>
+        </ul>
+        <a class="btn-light" href="../conta.html">Ver planos e downloads <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <p class="nivel__preco"><b>R$ 7,00</b> · mão de obra fixa</p>
       </div>
     </article>
   </div>
 </section>
 
-<!-- 05 · COMPARAÇÃO DE PLANOS (ref 4) -->
+<!-- REF 4 · COMPARAÇÃO DE PLANOS -->
 <section class="cat-sec" id="planos">
-  <div class="cat-sec__head">
+  <div class="cat-sec__head cat-sec__head--ref4">
     <div>
-      <p class="mono">04 / comparação</p>
       <h2>Compare os <em>planos</em></h2>
+      <p class="compare__sub"><span id="compareCount">8 recursos</span> · <span id="compareScope">antixray</span></p>
     </div>
-    <p>O que é público continua público. O nível pago não tranca código: acrescenta calibração, suporte e serviço combinado antes.</p>
+    <label class="switch-lb">
+      Só diferenças
+      <input type="checkbox" id="soDif">
+      <i aria-hidden="true"></i>
+    </label>
   </div>
 
   <div class="compare__bar">
-    <div class="segtoggle" id="compareProd" role="group" aria-label="Produto em foco"></div>
-    <label class="switch-lb">
-      <input type="checkbox" id="soDif">
-      <i aria-hidden="true"></i>
-      Só diferenças
-    </label>
+    <div class="segtoggle" id="compareProd" role="group" aria-label="Escopo sob medida"></div>
   </div>
 
   <div class="compare-wrap">
     <table class="compare" id="compareTable">
       <thead>
         <tr>
-          <th scope="col">Recurso</th>
+          <th scope="col" class="compare__rec">Recursos</th>
           <th scope="col" class="chead">
-            <div class="chead__k">nível aberto</div>
-            <div class="chead__nome">Grátis</div>
+            <div class="chead__nome">Aberto</div>
             <div class="chead__preco">R$ 0,00</div>
-            <div class="chead__mo">sem conta · sem expiração</div>
-            <a class="btn-outline" href="#resultado" style="margin-top:12px">Explorar</a>
+            <div class="chead__mo">Grátis</div>
+            <a class="btn-outline" href="#resultado">Selecionar Aberto</a>
           </th>
           <th scope="col" class="chead chead--pro">
-            <div class="chead__k">sob medida</div>
-            <div class="chead__nome" id="proNome">Sob medida</div>
-            <div class="chead__preco chead__preco--gold">R$ 7,00</div>
-            <div class="chead__mo">mão de obra fixa · resto combinado</div>
-            <a class="btn-vip" href="../conta.html" style="margin-top:12px">Entrar / VIP</a>
+            <div class="chead__nome">Sob medida</div>
+            <div class="chead__preco chead__preco--pro">R$ 7,00</div>
+            <div class="chead__mo">mão de obra fixa</div>
+            <a class="btn-light" href="../conta.html">Selecionar Sob medida</a>
           </th>
         </tr>
       </thead>
-      <tbody>
-        <tr class="dif-only">
-          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h10l4 4v10H4zM14 5v4h4M7 13h7M7 16h5"/></svg>Código-fonte e licença</span></td>
-          <td class="val">Aberto no GitHub <span class="row-note">MIT onde declarada</span></td>
-          <td class="val col-pro">O mesmo código <span class="row-note">nada é trancado</span></td>
-        </tr>
-        <tr>
-          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Medição e evidência</span></td>
-          <td class="val">Pública <span class="row-note">downloads, detectores, repos</span></td>
-          <td class="val col-pro">Pública + leitura do seu caso</td>
-        </tr>
-        <tr class="dif-only">
-          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3m0 14v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>Config de produção calibrada</span></td>
-          <td class="val"><span class="nao">—</span> <span class="row-note">config.example.yml</span></td>
-          <td class="val col-pro"><span class="sim">✓</span> <span class="row-note" id="proConfig">threshold no seu hardware</span></td>
-        </tr>
-        <tr class="dif-only">
-          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg>Suporte direto no Discord</span></td>
-          <td class="val"><span class="nao">—</span></td>
-          <td class="val col-pro"><span class="sim">✓</span> <span class="row-note">ajuste de falso positivo</span></td>
-        </tr>
-        <tr class="dif-only">
-          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Builds antecipadas / painel</span></td>
-          <td class="val"><span class="nao">—</span></td>
-          <td class="val col-pro"><span class="sim">✓</span> <span class="row-note">detector novo e leitura de evidências</span></td>
-        </tr>
-        <tr>
-          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Escopo e contrato</span></td>
-          <td class="val">Sem contrato <span class="row-note">Uso direto</span></td>
-          <td class="val col-pro">Por escrito, antes de começar</td>
-        </tr>
-      </tbody>
+      <tbody id="compareBody"></tbody>
     </table>
-    <div class="compare__foot">O preço público é um só: <strong>mão de obra R$ 7,00 fixa</strong>. Volume, urgência, manutenção e integração são combinados por escrito antes. Contrato e pagamento pelo Discord.</div>
+    <div class="compare__foot">
+      <button type="button" id="compareMais">Ver todos os recursos ∨</button>
+      <a href="#niveis">Ver planos ↑</a>
+    </div>
   </div>
 </section>
 
-<!-- 06 · BLOB DE EVENTO -->
+<!-- BLOB DE EVENTO -->
 <section class="cat-sec" id="blob-eventos">
   <div class="cat-sec__head">
     <div>
@@ -327,11 +298,12 @@
   </span>
 </footer>
 
-<script src="dados/catalogo.js" defer></script>
+<script src="dados/catalogo.js?v=22" defer></script>
 <script src="../js/icones.js?v=8" defer></script>
-<script src="../js/catalogo.js?v=16" defer></script>
-<script src="../js/catalogo-acoes.js?v=16" defer></script>
+<script src="../js/halftone.js?v=22" defer></script>
+<script src="../js/catalogo.js?v=22" defer></script>
+<script src="../js/catalogo-acoes.js?v=22" defer></script>
 <script>window.BLOB_PREFIX="../";</script>
-<script src="../js/blob-eventos.js?v=16" defer></script>
+<script src="../js/blob-eventos.js?v=22" defer></script>
 </body>
 </html>

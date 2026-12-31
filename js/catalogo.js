@@ -36,7 +36,7 @@
   var SO = (itens.find(function (i) { return i.slug === 'banzinho'; }) || {}).statusExtra || {};
   itens.forEach(function (i) {
     provas[i.slug] = i.prova && i.prova.num
-      ? i.prova.num + (i.slug === 'antixray' ? '+' : '') + ' ' + i.prova.unidade
+      ? Number(i.prova.num).toLocaleString('pt-BR') + (i.slug === 'antixray' ? '+' : '') + ' ' + i.prova.unidade
       : (i.slug === 'banzinho' && SO.verificadores ? SO.verificadores + ' verificadores de regra' : '');
   });
   var nFila = function (s) {
@@ -157,8 +157,10 @@
     var stack = (i.stack || []).slice(0, 4);
     var cat = rotCat(i.categoriaMkt);
     var statusCls = i.status === 'privado' ? 'sem--neg' : (i.status === 'beta' || i.status === 'em-producao') ? 'sem--warn' : 'sem--pos';
+    var tipo = i.tipoRotulo || i.tipo;
+    var lbl = cat ? (tipo && tipo.toLowerCase() === cat.toLowerCase() ? cat : cat + ' · ' + tipo) : tipo;
     return '<a class="proj" href="' + i.slug + '.html" data-slug="' + esc(i.slug) + '">' +
-      '<span class="proj__tipo mono">' + esc(cat ? cat + ' / ' + (i.tipoRotulo || i.tipo) : (i.tipoRotulo || i.tipo)) + '</span>' +
+      '<span class="proj__tipo mono">' + esc(lbl) + '</span>' +
       '<h3>' + esc(i.nome) + '</h3>' +
       '<p class="proj__desc">' + esc((i.home && i.home.descricao) || i.tagline || '') + '</p>' +
       (provas[i.slug] ? '<span class="proj__prova">' + esc(provas[i.slug]) + ' — medido</span>' : '') +
@@ -274,26 +276,14 @@
     if (e.target.id === 'limpaVazio') { e.preventDefault(); zera(); }
   });
 
-  /* toggle da tabela de comparação (ref 4) */
-  var compareTable = $('compareTable');
-  var soDif = $('soDif');
-  if (compareTable && soDif) {
-    var setDif = function (on) {
-      soDif.checked = on;
-      compareTable.classList.toggle('dif', on);
-      var tb = $('tierToggle');
-      if (tb) tb.querySelectorAll('button').forEach(function (b) {
-        b.classList.toggle('on', (b.dataset.tier === 'diferencas') === on);
-      });
-    };
-    soDif.addEventListener('change', function () { setDif(soDif.checked); });
-    var tb = $('tierToggle');
-    if (tb) tb.addEventListener('click', function (e) {
-      var b = e.target.closest('button[data-tier]');
-      if (!b) return;
-      setDif(b.dataset.tier === 'diferencas');
+  /* tour: o botão "Ver o tour completo" rola até Por dentro e dispara o destaque */
+  ['verTour', 'verTour2'].forEach(function (id) {
+    var b = $(id);
+    if (b) b.addEventListener('click', function () {
+      var sec = $('por-dentro');
+      if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
-  }
+  });
 
   /* rodapé com a data de geração do catálogo */
   var r = $('rodapeDados');

@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-31T17:13:26.293027+00:00",
+  "gerado_em": "2026-12-31T19:00:46.452199+00:00",
   "total": 6,
   "tipos": [
     {
@@ -131,13 +131,13 @@
       "Plugin"
     ],
     "preco": [
-      "consulta",
-      "gratis"
+      "gratis",
+      "consulta"
     ],
     "status": [
       "privado",
-      "estavel",
-      "beta"
+      "beta",
+      "estavel"
     ],
     "licenca": [
       "MIT",
@@ -556,5 +556,127 @@
       },
       "busca": "banzinho agente de engenharia que roda no meu computador: 28 subsistemas, 38 verificadores que quebram a build se uma regra da constitution sumir. agente typescript node.js bun obsidian/vault quem quer um agente que não alucina estado quem cansou de pedir de novo a mesma tarefa quem precisa que a regra seja verificada, não pedida"
     }
-  ]
+  ],
+  "vip": {
+    "produtos": {
+      "antixray": {
+        "gratis": [
+          "jar completo do plugin, pronto pra instalar",
+          "config.example.yml comentado",
+          "documentação dos 18 módulos",
+          "API pública AntiXrayAPI e todos os eventos"
+        ],
+        "vip": [
+          "config de produção calibrada para seu servidor (tuning de threshold com base no seu hardware e número de jogadores)",
+          "suporte direto por Discord para ajuste de falso positivo",
+          "builds nightly com detector novo antes do público",
+          "painel web de leitura das evidências geradas"
+        ],
+        "planos": [
+          {
+            "nome": "AntiXray Community",
+            "preco": "R$ 0",
+            "resumo": "O plugin inteiro, como está no GitHub. Sem conta, sem cartão, sem expiração.",
+            "diferenca": "Você instala e roda hoje. Ideal para testar no seu servidor."
+          },
+          {
+            "nome": "AntiXray Pro",
+            "preco": "R$ 7,00",
+            "preco_nota": "mão de obra fixa — o resto do serviço é combinado antes",
+            "resumo": "O mesmo plugin, calibrado para o seu servidor e com alguém olhando.",
+            "diferenca": "Detec calibrado contra falso positivo no seu hardware e número de jogadores, suporte por Discord, builds nightly com detector novo antes do público e painel web para ler as evidências."
+          }
+        ]
+      },
+      "api-directory": {
+        "gratis": [
+          "site completo no ar, com os dados já medidos",
+          "dataset bruto em JSON (apis + health)",
+          "código do CI que mede latência"
+        ],
+        "vip": [
+          "monitor próprio com alerta quando uma API que você usa cai",
+          "endpoint próprio com SLA e histórico de latência",
+          "exportação programada para o seu formato"
+        ],
+        "planos": [
+          {
+            "nome": "Diretório",
+            "preco": "R$ 0",
+            "resumo": "Os 2085 endereços medidos, o dataset em JSON e o CI que mede latência.",
+            "diferenca": "Consulte à vontade. O CI roda uma vez ao dia sozinho."
+          },
+          {
+            "nome": "Monitor",
+            "preco": "R$ 7,00",
+            "preco_nota": "mão de obra fixa — o resto do serviço é combinado antes",
+            "resumo": "O diretório watching: alerta quando uma API que você usa cai.",
+            "diferenca": "Endpoint próprio com histórico de latência, alerta de queda e exportação programada no seu formato."
+          }
+        ]
+      },
+      "opendex": {
+        "gratis": [
+          "site no ar com 123 repos e 249 pacotes indexados",
+          "dados em aberto",
+          "código do coletor"
+        ],
+        "vip": [
+          "seu próprio catálogo, espelhado e atualizado junto com o meu",
+          "personalização de marca e domínio",
+          "alerta quando o ecossistema ganha plugin relevante"
+        ],
+        "planos": [
+          {
+            "nome": "OpenDex",
+            "preco": "R$ 0",
+            "resumo": "123 repositórios, 249 pacotes, dados abertos e o coletor.",
+            "diferenca": "Tudo indexado e atualizando junto com o ecossistema."
+          },
+          {
+            "nome": "OpenDex White-label",
+            "preco": "R$ 7,00",
+            "preco_nota": "mão de obra fixa — o resto do serviço é combinado antes",
+            "resumo": "O mesmo catálogo, com a sua marca e no seu domínio.",
+            "diferenca": "Espelho do catálogo mantendo a sua marca, alerta quando o ecossistema ganha plugin relevante."
+          }
+        ]
+      },
+      "empresas-mundo": {
+        "gratis": [
+          "simulação completa com OSMnx e FastAPI",
+          "código do agente e do motor",
+          "instruções de setup"
+        ],
+        "vip": [
+          "rodar a simulação na sua cidade e no seu grafo real",
+          "rodar a hipótese que você quer testar, com leitura do resultado",
+          "relatório de resultado e leitura do agente"
+        ],
+        "planos": [
+          {
+            "nome": "Simulação",
+            "preco": "R$ 0",
+            "resumo": "O código do agente, do motor e as instruções de setup.",
+            "diferenca": "Roda na sua máquina, com OSMnx e FastAPI."
+          },
+          {
+            "nome": "Estudo",
+            "preco": "R$ 7,00",
+            "preco_nota": "mão de obra fixa — o resto do serviço é combinado antes",
+            "resumo": "Eu rodo a sua hipótese na sua cidade e entrego a leitura.",
+            "diferenca": "Simulação no grafo real do seu contexto, relatório de resultado e análise do agente."
+          }
+        ]
+      },
+      "opencode-agent-memory": {
+        "gratis": [
+          "plugin completo no npm e no GitHub, licença MIT",
+          "blocos de memória editáveis + journal append-only",
+          "documentação de instalação"
+        ],
+        "vip": []
+      }
+    }
+  }
 }
