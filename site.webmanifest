@@ -5,12 +5,12 @@
   "start_url": "/portfolio/",
   "scope": "/portfolio/",
   "display": "standalone",
-  "background_color": "#0d0e13",
-  "theme_color": "#0d0e13",
+  "background_color": "#040B27",
+  "theme_color": "#040B27",
   "lang": "pt-BR",
   "icons": [
-    { "src": "assets/brand/favicon-16.png", "sizes": "16x16", "type": "image/png" },
-    { "src": "assets/brand/favicon-32.png", "sizes": "32x32", "type": "image/png" },
-    { "src": "assets/brand/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    { "src": "assets/nzstudios/favicon-16.png", "sizes": "16x16", "type": "image/png" },
+    { "src": "assets/nzstudios/favicon-32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "assets/nzstudios/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }

@@ -3,102 +3,157 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0A0A0B">
+  <meta name="theme-color" content="#040B27">
   <meta name="color-scheme" content="dark">
-  <title>NZ — portfólio</title>
-  <meta name="description" content="NZ. Plugins de Minecraft, automações, web e agentes. Projetos com código aberto e número no lugar de promessa.">
-  <meta property="og:title" content="NZ — portfólio">
-  <meta property="og:description" content="Projetos com código aberto e número no lugar de promessa.">
+  <title>NZ — portfólio · nzstudios</title>
+  <meta name="description" content="nzstudios: plugins de Minecraft, automações, web e agentes. Código aberto com números verificáveis.">
+  <meta property="og:title" content="NZ — portfólio · nzstudios">
+  <meta property="og:description" content="Plugins, automações, web e agentes. Código aberto com números verificáveis.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/social-preview.png">
+  <link rel="icon" href="assets/nzstudios/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/nzstudios/favicon-32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="assets/nzstudios/favicon-16.png" sizes="16x16">
+  <link rel="apple-touch-icon" href="assets/nzstudios/app-icon-512.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/studio.css?v=9">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Pixel+Square:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/studio.css?v=11">
 </head>
 <body>
 
 <header class="bar" id="bar">
   <div class="bar__in">
-    <a href="#" class="brand" aria-label="NZ topo">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 512 512"><g fill="currentColor"><polygon points="72,256 196,150 196,206 142,256 196,306 196,362"/><polygon points="440,256 316,150 316,206 370,256 316,306 316,362"/><polygon points="256,80 308,80 218,432 166,432"/></g></svg></span>
-      NZ
+    <a href="#topo" class="brand" aria-label="NZ topo">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/nzstudios/blob-navy.png" alt=""></span>
+      NZ <span class="brand-sub">/ nzstudios</span>
     </a>
-    <nav>
+    <nav class="bar__nav" aria-label="Navegação principal">
       <a href="#projetos">Projetos</a>
       <a href="#prova">Números</a>
       <a href="#sobre">Sobre</a>
       <a href="https://github.com/nz12two" target="_blank" rel="noopener">GitHub</a>
-      <a href="#contato" class="nav-cta">Contato</a>
+      <a href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener" class="nav-cta">Discord <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
     </nav>
   </div>
 </header>
 
-<section class="hero" id="topo">
-  <div class="hero__glow" aria-hidden="true"></div>
+<section class="hero hero--banner" id="topo">
+  <div class="hero__banner" aria-hidden="true"></div>
   <div class="hero__in">
     <div class="hero__copy">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> portfólio pessoal · github.com/nz12two</p>
+      <a class="eyebrow" href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener"><span class="eyebrow__tag">discord</span> nzstudios · comunidade aberta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
       <h1>NZ<span class="dot">.</span></h1>
-      <p class="hero__sub">Sou o NZ. Faço <strong>plugins de Minecraft</strong>, <strong>automações</strong>, <strong>web</strong> e <strong>agentes</strong>. O código fica aberto e cada projeto mostra o número dele — você confere sem precisar acreditar em mim.</p>
+      <p class="hero__sub"><strong>Plugins de Minecraft, automações, web e agentes.</strong> Código aberto com números verificáveis.</p>
       <div class="hero__cta">
         <a class="btn btn--light" href="#projetos">Ver projetos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
         <a class="btn btn--ghost-dark" href="#prova">Ver os números</a>
       </div>
     </div>
-    <div class="hero__visual">
-      <div class="window" id="term">
-        <div class="window__hd">
-          <div class="window__dots" aria-hidden="true"><i></i><i></i><i></i></div>
-          <span class="window__tab">nz@linux: ~</span>
-          <span class="window__right">zsh</span>
-        </div>
-        <div class="term__body" id="termBody" aria-live="polite"></div>
-        <form class="term__in" id="termForm">
-          <span class="prompt"><span class="u">nz@linux</span>:<span class="p">~</span>$</span>
-          <input id="termInput" autocomplete="off" spellcheck="false" aria-label="Terminal. Digite help e Enter.">
-        </form>
-      </div>
-    </div>
-  </div>
-  <div class="statstrip">
-    <div class="statstrip__in stagger" id="statStrip">
-      <div class="scell"><p class="k">Código público</p><p class="v">2,12 MB</p><p class="n">em 5 repos, 10 linguagens</p></div>
-      <div class="scell"><p class="k">APIs sondadas</p><p class="v">2.085</p><p class="n">por semana, com status público</p></div>
-      <div class="scell"><p class="k">AntiXray</p><p class="v">19+</p><p class="n">detectores heurísticos em cadeia</p></div>
-      <div class="scell"><p class="k">Filosofia</p><p class="v">0 hype</p><p class="n">número no lugar de promessa</p></div>
-    </div>
   </div>
 </section>
 
-<div class="stackstrip" aria-label="Stack principal">
-  <div class="stackstrip__in">
-    <span class="stackstrip__label">Stack</span>
-    <div class="stackstrip__items">
-      <span>Python</span><span>TypeScript</span><span>Java</span><span>JavaScript</span><span>Shell</span><span>Paper 1.21</span><span>HTML/CSS</span>
+<div class="stackstrip" aria-label="Stack e integrações">
+  <div class="stackstrip__label">Stack & integrações <span aria-hidden="true">↗</span></div>
+  <div class="stackstrip__viewport">
+    <div class="stackstrip__track" id="stackTrack">
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.5 3.6L12 11.5 5.5 7.9 12 4.3ZM5 9.6l6 3.3v6.6l-6-3.3V9.6Zm8 9.9v-6.6l6-3.3v6.6l-6 3.3Z"/></svg></i>Python</span>
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2 7v10l10 5 10-5V7L12 2Zm0 2.2 7.4 3.7L12 11.6 4.6 7.9 12 4.2ZM4 9.7l7 3.5v6.8l-7-3.5V9.7Zm9 10.3v-6.8l7-3.5v6.8l-7 3.5Z" opacity=".25"/><path d="M12 6.5 16.2 8.7 12 10.9 7.8 8.7 12 6.5Z"/></svg></i>TypeScript</span>
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M7 12h10M12 7v10" stroke="currentColor" stroke-width="2.2"/></svg></i>Java</span>
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.5 3.6L12 11.5 5.5 7.9 12 4.3Z"/></svg></i>JavaScript</span>
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m4 17 6-6-6-6M12 19h8"/></svg></i>Shell</span>
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z" fill="#040B27"/></svg></i>Paper 1.21</span>
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg></i>HTML / CSS</span>
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M6 8.5v7M8.5 6h7a2.5 2.5 0 0 1 0 5h-7m0 0h7a2.5 2.5 0 0 1 0 5h-7"/></svg></i>Git</span>
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8 9h8v2H8zm0 4h8v2H8z"/></svg></i>npm</span>
+      <span class="chip"><i class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></i>OpenCode</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.5 3.6L12 11.5 5.5 7.9 12 4.3Zm0 2.2L16.2 8.7 12 10.9 7.8 8.7 12 6.5ZM5 9.6l6 3.3v6.6l-6-3.3V9.6Zm8 9.9v-6.6l6-3.3v6.6l-6 3.3Z"/></svg></i>Python</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2 7v10l10 5 10-5V7L12 2Zm0 2.2 7.4 3.7L12 11.6 4.6 7.9 12 4.2Z"/></svg></i>TypeScript</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M7 12h10M12 7v10" stroke="currentColor" stroke-width="2.2"/></svg></i>Java</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.5 3.6L12 11.5 5.5 7.9 12 4.3Z"/></svg></i>JavaScript</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m4 17 6-6-6-6M12 19h8"/></svg></i>Shell</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z" fill="#040B27"/></svg></i>Paper 1.21</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10"/></svg></i>HTML / CSS</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M6 8.5v7M8.5 6h7a2.5 2.5 0 0 1 0 5h-7m0 0h7a2.5 2.5 0 0 1 0 5h-7"/></svg></i>Git</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8 9h8v2H8zm0 4h8v2H8z"/></svg></i>npm</span>
+      <span class="chip" aria-hidden="true"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></i>OpenCode</span>
     </div>
   </div>
 </div>
+
+<div class="statstrip">
+  <div class="statstrip__in stagger" id="statStrip">
+    <div class="scell"><p class="k">Código público</p><p class="v">13,76 MB</p><p class="n">5 repos · 6 linguagens</p></div>
+    <div class="scell"><p class="k">APIs sondadas</p><p class="v">2.085</p><p class="n">por semana</p></div>
+    <div class="scell"><p class="k">AntiXray</p><p class="v">19+</p><p class="n">detectores</p></div>
+    <div class="scell"><p class="k">npm / semana</p><p class="v">1.512</p><p class="n">downloads</p></div>
+  </div>
+</div>
+
+<section class="bloblab-sec" aria-label="NZ Blob, mascote da nzstudios">
+  <div class="bloblab-sec__in">
+    <div class="sprite-stage" id="blobStage">
+      <i class="sprite-spark" aria-hidden="true"></i><i class="sprite-spark" aria-hidden="true"></i><i class="sprite-spark" aria-hidden="true"></i><i class="sprite-spark" aria-hidden="true"></i>
+      <img class="px" id="blobSprite" src="assets/nzstudios/blob-hero.png" alt="NZ Blob — mascote pixel art da nzstudios" width="672" height="456">
+    </div>
+    <div class="blob-lab" aria-label="Explorar o mascote NZ Blob">
+      <p class="blob-lab__title">NZ Blob <small>6 expressões · 3 animações · matriz 28×19</small></p>
+      <div class="blob-lab__row">
+        <span class="blob-lab__k">humor</span>
+        <div class="blob-lab__opts" id="blobMoods" role="group" aria-label="Expressão do mascote">
+          <button type="button" data-mood="neutro" class="on" aria-pressed="true">neutro</button>
+          <button type="button" data-mood="feliz" aria-pressed="false">feliz</button>
+          <button type="button" data-mood="curioso" aria-pressed="false">curioso</button>
+          <button type="button" data-mood="trabalhando" aria-pressed="false">trabalhando</button>
+          <button type="button" data-mood="surpreso" aria-pressed="false">surpreso</button>
+          <button type="button" data-mood="dormindo" aria-pressed="false">dormindo</button>
+        </div>
+      </div>
+      <div class="blob-lab__row">
+        <span class="blob-lab__k">animação</span>
+        <div class="blob-lab__opts" id="blobAnims" role="group" aria-label="Animação do mascote">
+          <button type="button" data-anim="parado" class="on" aria-pressed="true">parado</button>
+          <button type="button" data-anim="pulando" aria-pressed="false">pulando</button>
+          <button type="button" data-anim="flutuando" aria-pressed="false">flutuando</button>
+          <button type="button" data-anim="piscando" aria-pressed="false">piscando</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <main>
   <section class="sec" id="projetos">
     <div class="headrow">
       <div>
         <p class="label rv"><span class="idx">01 /</span> projetos</p>
-        <h2 class="rv">O que eu construí.</h2>
-        <p class="lead rv">Projetos reais, com código aberto e medida verificável. O destaque fica em cima; o resto abre por contexto.</p>
+        <h2 class="rv">Projetos</h2>
       </div>
     </div>
 
-    <div class="pgrid rv">
+    <div class="pgrid pgrid--3 rv">
       <article class="pcard pcard--feat">
         <div class="glowline" aria-hidden="true"></div>
-        <div class="pcard__big">01</div>
+        <div class="pcard__top">
+          <div class="pcard__meta"><span class="pill">destaque</span><span>dez 2026</span></div>
+        </div>
+        <div>
+          <h3>opencode-agent-memory</h3>
+          <p>Blocos de memória editáveis estilo Letta + journal append-only para OpenCode. <strong>1.512 downloads/semana</strong> no npm, v0.9.5, MIT.</p>
+        </div>
+        <div class="pcard__foot">
+          <span class="pcard__stack">TypeScript · Shell</span>
+          <a class="pcard__link" href="https://github.com/nz12two/opencode-agent-memory" target="_blank" rel="noopener">Ver código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        </div>
+      </article>
+
+      <article class="pcard">
         <div class="pcard__top">
           <div class="pcard__meta"><span class="pill">agente</span><span>mar 2026</span></div>
         </div>
         <div>
           <h3>banzinho</h3>
-          <p>Agente local que executa tarefa inteira de engenharia nesta máquina. Planeja, age em ferramenta, guarda evidência e fecha com o que foi feito e o que ficou pendente.</p>
+          <p>Agente local de engenharia: planeja, executa em ferramenta, guarda evidência e fecha com o resultado medido.</p>
         </div>
         <div class="pcard__foot">
           <span class="pcard__stack">Python · TypeScript · Shell</span>
@@ -106,45 +161,25 @@
         </div>
       </article>
 
-      <div class="plist">
-        <article class="pcard">
-          <div class="pcard__top">
-            <div class="pcard__meta"><span class="pill">minecraft</span><span>jan 2025</span></div>
-          </div>
+      <article class="pcard">
+        <div class="pcard__top">
+          <div class="pcard__meta"><span class="pill">minecraft</span><span>jan 2025</span></div>
+        </div>
+        <div>
           <h3>antixray</h3>
-          <p>Plugin anti-xray para Paper que cruza sinais de mineração. 19+ detectores, alertas e log JSONL.</p>
-          <div class="pcard__foot">
-            <span class="pcard__stack">Java · Paper 1.21</span>
-            <a class="pcard__link" href="https://github.com/nz12two/AntiXray-Heuristic-Plugin" target="_blank" rel="noopener">Ver código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-          </div>
-        </article>
-        <article class="pcard">
-          <div class="pcard__top">
-            <div class="pcard__meta"><span class="pill">ferramenta</span><span>jan 2025</span></div>
-          </div>
-          <h3>api-directory</h3>
-          <p>Catálogo de 2.085 APIs gratuitas, sondadas toda semana. Busca, status de saúde e score.</p>
-          <div class="pcard__foot">
-            <span class="pcard__stack">JavaScript · Python</span>
-            <a class="pcard__link" href="https://github.com/nz12two/API-Directory" target="_blank" rel="noopener">Ver código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-          </div>
-        </article>
-      </div>
+          <p>Anti-xray para Paper: 19+ detectores heurísticos em cadeia, alertas e log JSONL.</p>
+        </div>
+        <div class="pcard__foot">
+          <span class="pcard__stack">Java · Paper 1.21</span>
+          <a class="pcard__link" href="https://github.com/nz12two/AntiXray-Heuristic-Plugin" target="_blank" rel="noopener">Ver código <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        </div>
+      </article>
     </div>
 
-    <div style="margin-top:18px" class="rv">
-      <div class="prow">
-        <span class="data">jun 2024</span>
-        <span class="nome">opendex <small>Pokédex aberta com dados estruturados.</small></span>
-        <span class="medida">dados <b>estruturados</b></span>
-        <span class="arr"><a href="https://github.com/nz12two/opendex" target="_blank" rel="noopener" aria-label="Abrir opendex">↗</a></span>
-      </div>
-      <div class="prow">
-        <span class="data">jan 2024</span>
-        <span class="nome">portfolio <small>Este site. Código aberto.</small></span>
-        <span class="medida">este <b>site</b></span>
-        <span class="arr"><a href="https://github.com/nz12two/portfolio" target="_blank" rel="noopener" aria-label="Abrir portfolio">↗</a></span>
-      </div>
+    <div class="prow-list rv">
+      <div class="prow"><span class="data">jan 2025</span><span class="nome">api-directory <small>2.085 APIs gratuitas, sondadas toda semana</small></span><span class="medida"><b>2.085</b> APIs</span><span class="arr"><a href="https://github.com/nz12two/API-Directory" target="_blank" rel="noopener" aria-label="Abrir api-directory">↗</a></span></div>
+      <div class="prow"><span class="data">jun 2024</span><span class="nome">opendex <small>Pokédex aberta com dados estruturados</small></span><span class="medida">dados <b>abertos</b></span><span class="arr"><a href="https://github.com/nz12two/opendex" target="_blank" rel="noopener" aria-label="Abrir opendex">↗</a></span></div>
+      <div class="prow"><span class="data">jan 2024</span><span class="nome">portfolio <small>Este site, código aberto</small></span><span class="medida">nzstudios</span><span class="arr"><a href="https://github.com/nz12two/portfolio" target="_blank" rel="noopener" aria-label="Abrir portfolio">↗</a></span></div>
     </div>
   </section>
 
@@ -152,8 +187,7 @@
     <p class="label rv"><span class="idx">02 /</span> evidência</p>
     <div class="headrow">
       <div>
-        <h2 class="rv">Os números, sem teatro.</h2>
-        <p class="lead rv">Medidas tiradas dos repos públicos. Não é badge decorativa — é o tamanho real do que está no GitHub.</p>
+        <h2 class="rv">Números</h2>
       </div>
     </div>
 
@@ -162,14 +196,14 @@
         <div class="panel__hd">
           <div>
             <p class="panel__title">Resumo público</p>
-            <p class="panel__sub">snapshot dos projetos desta página</p>
+            <p class="panel__sub">GitHub API · 31/12/2026</p>
           </div>
         </div>
         <div class="kpis stagger" id="kpis">
-          <div class="kpi accent"><p class="k">Código total</p><p class="v" data-count="2.12" data-suf=" MB">0</p><p class="s">soma dos repos públicos</p></div>
-          <div class="kpi"><p class="k">Repos</p><p class="v" data-count="5" data-suf="">0</p><p class="s">projetos com código aberto</p></div>
-          <div class="kpi"><p class="k">Linguagens</p><p class="v" data-count="10" data-suf="">0</p><p class="s">contadas pela API do GitHub</p></div>
-          <div class="kpi"><p class="k">APIs / semana</p><p class="v" data-count="2085" data-suf="">0</p><p class="s">sondagem recorrente no diretório</p></div>
+          <div class="kpi accent"><p class="k">Código total</p><p class="v" data-count="13.76" data-suf=" MB">0</p><p class="s">5 repos públicos</p></div>
+          <div class="kpi"><p class="k">Repos</p><p class="v" data-count="5" data-suf="">0</p><p class="s">código aberto</p></div>
+          <div class="kpi"><p class="k">Linguagens</p><p class="v" data-count="6" data-suf="">0</p><p class="s">GitHub API</p></div>
+          <div class="kpi"><p class="k">npm / semana</p><p class="v" data-count="1512" data-suf="">0</p><p class="s">plugin de memória</p></div>
         </div>
       </div>
 
@@ -182,23 +216,36 @@
           <span class="panel__sub" id="barTotal">100%</span>
         </div>
         <div class="bars" id="bars"></div>
-        <div class="chart-note"><span>fonte: GitHub API / repos públicos</span><span>hover destaca a barra</span></div>
+        <div class="chart-note"><span>fonte: GitHub API</span><span>hover destaca a barra</span></div>
       </div>
+    </div>
+
+    <div class="term-panel" id="term">
+      <div class="window__hd">
+        <div class="window__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <span class="window__tab">nz@linux: ~</span>
+        <span class="window__right">zsh</span>
+      </div>
+      <div class="term__body" id="termBody" aria-live="polite"></div>
+      <form class="term__in" id="termForm">
+        <span class="prompt"><span class="u">nz@linux</span>:<span class="p">~</span>$</span>
+        <input id="termInput" autocomplete="off" spellcheck="false" aria-label="Terminal. Digite help e Enter.">
+      </form>
     </div>
   </section>
 
   <section class="sec" id="sobre">
     <p class="label rv"><span class="idx">03 /</span> sobre</p>
-    <h2 class="rv">Construo pra resolver.</h2>
+    <h2 class="rv">Serviços</h2>
     <div class="about">
       <div class="rv-l">
-        <p><strong>Construo o que estava faltando no meu servidor.</strong> Começou com plugin de Minecraft, depois catálogo de API, depois um agente que executa tarefa inteira de engenharia. O que não muda: tudo que eu publico vem com o número junto.</p>
-        <p>Se uma página aqui diz “2.085 APIs”, o passo a passo pra contar as 2.085 está na página do projeto. Prefiro prova a promessa.</p>
+        <p><strong>nzstudios</strong> — plugins de Minecraft, automações, agentes e ferramentas web. Tudo publicado com número verificável junto.</p>
+        <p>Discord: <a href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener">discord.gg/nYD6A2mpVm</a> · GitHub: <a href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a></p>
       </div>
       <div class="cards rv-r stagger">
-        <div class="svc"><span class="n">01</span><h3>Plugins & servidores Minecraft</h3><p>Paper/Spigot, mecânica sob medida, otimização e o que o servidor precisar pra rodar liso.</p></div>
-        <div class="svc"><span class="n">02</span><h3>Automação, bots & agentes</h3><p>Script, bot, integração, agente — tira trabalho manual do caminho e deixa rodando.</p></div>
-        <div class="svc"><span class="n">03</span><h3>Web & ferramentas</h3><p>Site, painel, catálogo, API, utilitário — do front ao que segura por trás.</p></div>
+        <div class="svc"><span class="n">01</span><h3>Plugins & servidores Minecraft</h3><p>Paper/Spigot, mecânica sob medida, otimização.</p></div>
+        <div class="svc"><span class="n">02</span><h3>Automação, bots & agentes</h3><p>Script, bot, integração e agente local.</p></div>
+        <div class="svc"><span class="n">03</span><h3>Web & ferramentas</h3><p>Site, painel, catálogo e API.</p></div>
       </div>
     </div>
   </section>
@@ -208,11 +255,11 @@
   <div class="contact__in">
     <div>
       <p class="label rv"><span class="idx">04 /</span> contato</p>
-      <h2 class="rv">Me conta o problema.</h2>
-      <p class="rv">Plugin travando, servidor caindo, tarefa manual que já devia estar automatizada. Abre um ticket no Discord e descreve em duas linhas — respondo com o que dá pra fazer e o que não dá.</p>
+      <h2 class="rv">Contato</h2>
+      <p class="rv">Discord: <a href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener">discord.gg/nYD6A2mpVm</a></p>
     </div>
     <div class="contact__actions rv">
-      <a class="btn btn--light" href="https://discord.com/users/1223791822795575400" target="_blank" rel="noopener">Falar no Discord <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      <a class="btn btn--light" href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener">Entrar no Discord <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
       <a class="btn btn--ghost-dark" href="https://github.com/nz12two" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
@@ -220,11 +267,11 @@
 
 <footer>
   <div class="footer__in">
-    <div class="left"><span class="brand-mark" aria-hidden="true" style="width:22px;height:22px;border-radius:6px"><svg viewBox="0 0 512 512" style="width:12px;height:12px"><g fill="currentColor"><polygon points="72,256 196,150 196,206 142,256 196,306 196,362"/><polygon points="440,256 316,150 316,206 370,256 316,306 316,362"/><polygon points="256,80 308,80 218,432 166,432"/></g></svg></span> <span>NZ · código aberto</span></div>
-    <div class="links"><a href="https://github.com/nz12two" target="_blank" rel="noopener">GitHub</a><a href="https://discord.com/users/1223791822795575400" target="_blank" rel="noopener">Discord</a></div>
+    <div class="left"><span class="brand-mark" aria-hidden="true" style="width:26px;height:26px"><img src="assets/nzstudios/blob-navy.png" alt="" style="width:24px;height:18px"></span> <span>NZ · nzstudios · código aberto</span></div>
+    <div class="links"><a href="https://github.com/nz12two" target="_blank" rel="noopener">GitHub</a><a href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener">Discord</a></div>
   </div>
 </footer>
 
-<script src="js/studio.js?v=9" defer></script>
+<script src="js/studio.js?v=11" defer></script>
 </body>
 </html>
