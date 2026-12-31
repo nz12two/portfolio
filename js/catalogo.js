@@ -175,12 +175,12 @@
     return '<a class="proj" style="--i:' + (n || 0) + '" href="' + i.slug + '.html" data-slug="' + esc(i.slug) + '">' +
       '<span class="proj__tipo mono">' + esc(cat ? cat + ' / ' + (i.tipoRotulo || i.tipo) : (i.tipoRotulo || i.tipo)) + '</span>' +
       '<h3>' + esc(i.nome) +
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></h3>' +
+      '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></h3>' +
       '<p>' + esc((i.home && i.home.descricao) || i.tagline || '') + '</p>' +
-      (provas[i.slug] ? '<span class="proj__prova">' + esc(provas[i.slug]) + ' — medido</span>' : '') +
-      '<span class="proj__meta">status <b>' + esc(rotulos[i.status] || i.statusTexto || i.status) +
-      '</b> · licença <b>' + esc(i.licenca || '—') +
-      '</b> · ' + esc(i.preco) +
+      (provas[i.slug] ? '<span class="proj__prova sem sem--pos">' + esc(provas[i.slug]) + ' — medido</span>' : '') +
+      '<span class="proj__meta">status <span class="sem ' + (i.status === 'privado' ? 'sem--neg' : i.status === 'beta' || i.status === 'em-producao' ? 'sem--warn' : 'sem--pos') + '">' + esc(rotulos[i.status] || i.statusTexto || i.status) + '</span>' +
+      ' · licença <b>' + esc(i.licenca || '—') +
+      '</b> · <span class="sem ' + (i.precoChave === 'gratis' ? 'sem--pos' : 'sem--vip') + '">' + esc(i.preco) + '</span>' +
       (i.desde ? ' · no ar desde <b>' + esc(quando(i.desde)) + '</b>' : '') +
       '</span>' +
       (stack.length ? '<span class="proj__p mono">stack <b>' + esc(nFila(stack.join(' · '))) + '</b></span>' : '') +

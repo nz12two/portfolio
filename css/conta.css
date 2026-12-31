@@ -28,18 +28,21 @@
 .conta__campo input:focus-visible {
   outline: 2px solid var(--acc-line); outline-offset: 1px; border-color: var(--acc-line);
 }
+/* semantica: erro = vermelho, sessao ativa = verde, entrada/VIP = amarelo */
 .conta__erro {
   margin: 0 0 14px; padding: 10px 14px;
-  border: 1px solid rgba(219, 66, 65, 0.4); border-left-width: 3px; border-radius: 8px;
-  background: rgba(219, 66, 65, 0.1);
-  color: #ff8179; font-size: 0.82rem;
+  border: 1px solid var(--neg-line); border-left-width: 3px; border-radius: 8px;
+  background: var(--neg-soft);
+  color: var(--neg); font-size: 0.82rem;
 }
+.conta .btn--solo { background: var(--gold); color: var(--gold-ink); border-color: var(--gold); font-weight: 700; box-shadow: 0 8px 26px rgba(255,209,102,.22); }
+.conta .btn--solo:hover { background: #FFE09A; border-color: #FFE09A; }
 .conta__botoes { display: flex; gap: 10px; flex-wrap: wrap; }
 .conta__nota { margin: 16px 0 0; font-size: 0.72rem; color: var(--tx-3); }
 .conta__nota code { color: var(--tx-2); font-size: 0.7rem; }
 
 .conta__painel {
-  border: 1px solid var(--acc-line); background: var(--acc-soft);
+  border: 1px solid var(--pos-line); background: var(--pos-soft);
   border-radius: 10px; padding: 20px 22px;
 }
 .conta__rotulo { margin: 0 0 8px; font-size: 0.62rem; letter-spacing: 0.08em; color: var(--tx-3); }

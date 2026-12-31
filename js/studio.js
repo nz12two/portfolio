@@ -94,11 +94,11 @@ const COMANDOS={
   ls(){PROJ.forEach(p=>tLine('<span class="t-b">'+p.n+'/</span>  <span class="t-d">'+p.dataFmt+' · '+p.stack+'</span>'))},
   cat(arg){if(!arg){tLine('uso: cat <projeto>');return;}const p=porNome(arg.toLowerCase());if(!p){tLine('<span class="t-o">cat:</span> '+arg+': não achei');return;}tLine('<span class="t-g">'+p.n+'</span> <span class="t-d">'+p.dataFmt+'</span>');tLine(p.d);tLine('<span class="t-d">stack:</span> '+p.stack); if(p.link)tLine('<span class="t-d">código:</span> <a href="'+p.link+'" target="_blank" rel="noopener">'+p.link+'</a>');},
   neofetch(){[['nz@linux',''],['projetos: ',PROJ.length],['APIs/semana: ','2.085'],['sessão: ',uptime()]].forEach(l=>tLine('<span class="t-o">'+l[0]+'</span> <span class="t-d">'+l[1]+'</span>'))},
-  contato(){tLine('<span class="t-d">discord:</span> <a href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener">discord.gg/nYD6A2mpVm</a>');tLine('<span class="t-d">github:</span>  <a href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>')},
+  contato(){tLine('<span class="t-ok">discord:</span> <a href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener">discord.gg/nYD6A2mpVm</a>');tLine('<span class="t-d">github:</span>  <a href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>')},
   limpar(){termBody.innerHTML=''}, clear(){termBody.innerHTML=''},
 };
 const TODOS_CMD=Object.keys(COMANDOS); let historico=[], histIdx=-1;
-function executar(bruto){const txt=bruto.trim(); if(!txt)return; tCmd(txt); historico.push(txt); histIdx=historico.length; const [cmd,...resto]=txt.split(/\s+/); const fn=COMANDOS[cmd.toLowerCase()]; if(fn)fn(resto.join(' ').toLowerCase()); else tLine('<span class="t-o">zsh:</span> comando não encontrado: '+cmd.replace(/</g,'&lt;')+' — tenta <span class="t-g">help</span>');}
+function executar(bruto){const txt=bruto.trim(); if(!txt)return; tCmd(txt); historico.push(txt); histIdx=historico.length; const [cmd,...resto]=txt.split(/\s+/); const fn=COMANDOS[cmd.toLowerCase()]; if(fn)fn(resto.join(' ').toLowerCase()); else tLine('<span class="t-err">zsh: comando não encontrado:</span> '+cmd.replace(/</g,'&lt;')+' — tenta <span class="t-g">help</span>');}
 function enviar(){executar(termInput.value);termInput.value=''}
 $('#termForm').addEventListener('submit',e=>{e.preventDefault();enviar()});
 termInput.addEventListener('keydown',e=>{
