@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Pixel+Square:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/produto.css?v=13">
+<link rel="stylesheet" href="../css/produto.css?v=15">
 <meta name="theme-color" content="#040B27">
 <link rel="icon" href="../assets/nzstudios/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="../assets/nzstudios/favicon-16.png" sizes="16x16" type="image/png">
@@ -32,27 +32,85 @@
 </header>
 <main class="wrap ppage">
   <a href="index.html" class="ppage__volta">← catálogo</a>
-  <div class="eyebrow mono">Biblioteca</div>
-  <h1>opencode-agent-memory</h1>
-  <p class="ppage__tag">Blocos de memória editáveis estilo Letta + journal append-only para OpenCode. 1.512 downloads semanais no npm.</p>
+
+  <div class="ppage__hero">
+    <div>
+      <p class="eyebrow">Biblioteca · medido no npm</p>
+      <h1>opencode-agent-<em>memory</em></h1>
+      <p class="ppage__tag">Blocos de memória editáveis estilo Letta + journal append-only para OpenCode. 1.512 downloads semanais no npm.</p>
+    </div>
+    <div class="ppage__hero-side">
+      <span class="ppage__hero-tag">v0.9.5 · MIT</span>
+      <p class="mono" style="font-size:.72rem;color:var(--tx-3)">1.512 downloads / semana<br>medido em 31/12/2026</p>
+    </div>
+  </div>
+
   <div class="item__tags">
-    <span class="tag tag--beta">estável</span>
+    <span class="tag tag--ok">estável</span>
     <span class="tag tag--acc">gratuito</span>
     <span class="tag">MIT</span>
     <span class="tag">TypeScript</span><span class="tag">Shell</span><span class="tag">PowerShell</span>
   </div>
   <p class="ppage__aviso">Publicado no npm como @nz12two/opencode-agent-memory v0.9.5, licença MIT. 1.512 downloads semanais medidos no npm em 31/12/2026.</p>
-  <section class="psec"><div class="eyebrow mono">medido no npm</div><h2>1512 downloads semanais no npm</h2><p class="psec__p">@nz12two/opencode-agent-memory v0.9.5, medido no npm. — 2026-12-31.</p></section>
-  <p class="shot shot--vazio">Plugin de memória que roda dentro do OpenCode — sem tela pública para fotografar.</p>
-  <section class="psec"><h2>O que faz</h2><ul class="psec__ul"><li>Blocos de memória editáveis estilo Letta: profile, human e project carregados sob demanda, com controle do que entra no contexto.</li><li>Journal append-only com recibo do que foi feito, do que falhou e do que vale amanhã entre sessões.</li><li>Rascunhos e notas canônicas separados: o que é durável passa por consolidação explícita, sem reescrever o histórico.</li><li>Roda dentro do OpenCode como plugin npm, sem serviço externo nem conta.</li></ul></section>
-  <section class="psec"><h2>Para quem é</h2><ul class="psec__ul"><li>Quem usa OpenCode e quer memória editável entre sessões, em vez de depender do chat.</li><li>Quem quer journal append-only com recibo do que foi feito e do que falhou.</li></ul></section>
-  <section class="psec"><div class="eyebrow mono">instalação</div><h2>Passo a passo</h2><div class="steps"><div class="step"><div class="step__n">1</div><div>
-  <h3 class="step__t">Instalar no OpenCode</h3>
-  <div class="code"><button type="button" class="code__copy" data-copy aria-label="Copiar comando"><span class="code__ico" aria-hidden="true"></span><span class="code__txt">copiar</span></button>
-  <pre class="step__code"><code>npm install @nz12two/opencode-agent-memory</code></pre></div>
-  
-  <p class="step__note">v0.9.5, MIT.</p>
-</div></div></div></section>
+
+  <section class="psec psec--split">
+    <div>
+      <div class="eyebrow mono">o que faz</div>
+      <h2 class="psec__headline">Memória que <em>você edita</em>, não chat que some</h2>
+      <p class="psec__p psec__p--fraco">Roda dentro do OpenCode como plugin npm, sem serviço externo nem conta.</p>
+    </div>
+    <ul class="psec__ul">
+      <li>Blocos de memória editáveis estilo Letta: profile, human e project carregados sob demanda, com controle do que entra no contexto.</li>
+      <li>Journal append-only com recibo do que foi feito, do que falhou e do que vale amanhã entre sessões.</li>
+      <li>Rascunhos e notas canônicas separados: o que é durável passa por consolidação explícita, sem reescrever o histórico.</li>
+      <li>Roda dentro do OpenCode como plugin npm, sem serviço externo nem conta.</li>
+    </ul>
+  </section>
+
+  <section class="psec">
+    <div class="eyebrow mono">para quem é</div>
+    <h2>Quem quer estado, não conversa repetida</h2>
+    <ul class="psec__ul">
+      <li>Quem usa OpenCode e quer memória editável entre sessões, em vez de depender do chat.</li>
+      <li>Quem quer journal append-only com recibo do que foi feito e do que falhou.</li>
+    </ul>
+  </section>
+
+  <section class="psec">
+    <div class="eyebrow mono">instalação</div>
+    <h2>Um comando, e está rodando</h2>
+    <div class="steps">
+      <div class="step"><div class="step__n">1</div><div>
+        <h3 class="step__t">Instalar no OpenCode</h3>
+        <div class="code"><button type="button" class="code__copy" data-copy aria-label="Copiar comando"><span class="code__ico" aria-hidden="true"></span><span class="code__txt">copiar</span></button>
+        <pre class="step__code"><code>npm install @nz12two/opencode-agent-memory</code></pre></div>
+        <p class="step__note">v0.9.5, MIT.</p>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="planos" data-slug="opencode-agent-memory">
+    <div class="eyebrow mono">planos</div>
+    <h2>Um nível: <em>aberto</em></h2>
+    <p class="planos__lead">O plugin inteiro está no npm e no GitHub, com licença MIT. Não há nível pago para este produto.</p>
+    <div class="planos__grid">
+      <article class="plano plano--gratis" data-gratis="1">
+        <header class="plano__hd">
+          <h3 class="plano__nome">opencode-agent-memory</h3>
+          <p class="plano__preco plano__preco--zero">R$ 0</p>
+        </header>
+        <p class="plano__resumo">Plugin completo no npm e no GitHub, licença MIT.</p>
+        <ul class="plano__list">
+          <li><span class="plano__pip" aria-hidden="true"></span>plugin completo no npm e no GitHub, licença MIT</li>
+          <li><span class="plano__pip" aria-hidden="true"></span>blocos de memória editáveis + journal append-only</li>
+          <li><span class="plano__pip" aria-hidden="true"></span>documentação de instalação</li>
+        </ul>
+        <p class="plano__dif">Você instala e roda hoje. Sem conta e sem expiração.</p>
+      </article>
+    </div>
+    <p class="planos__aviso">Código aberto com número medido: <strong>1.512 downloads semanais no npm</strong>, v0.9.5, MIT.</p>
+  </section>
+
   <div class="ppage__links">
     <a class="btn btn--acc" href="https://github.com/nz12two/opencode-agent-memory" target="_blank" rel="noopener">Ver no GitHub</a>
     <a class="btn" href="https://www.npmjs.com/package/@nz12two/opencode-agent-memory" target="_blank" rel="noopener">Pacote no npm</a>
@@ -61,7 +119,7 @@
 <footer class="ftr">
   <div class="wrap ftr__in">
     <span class="mono">opencode-agent-memory · nzstudios</span>
-    <span class="mono"><a href="https://discord.gg/nYD6A2mpVm" style="color:var(--tx-2)" target="_blank" rel="noopener">discord @nz12two</a></span>
+    <span class="mono"><a href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener">discord @nz12two</a></span>
   </div>
 </footer>
 <script src="../js/copiar.js?v=8" defer></script>

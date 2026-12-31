@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Catálogo completo — NZ</title>
-<meta name="description" content="Todo o catálogo do NZ: busca, filtro e prova medida em cima de catalogo/dados/catalogo.js. Se o filtro achar nada, é porque não existe produto assim — não é bug.">
+<title>Catálogo completo — NZ / nzstudios</title>
+<meta name="description" content="Seis produtos publicados: plugins, bibliotecas, ferramentas e agentes. Busca, filtro e prova medida em cima de catalogo/dados/catalogo.js.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NZ">
-<meta property="og:title" content="Catálogo completo — NZ">
-<meta property="og:description" content="Busca e filtro com a medida de cada produto. Dado real, estado vazio em vez de inventar.">
+<meta property="og:title" content="Catálogo completo — NZ / nzstudios">
+<meta property="og:description" content="Seis produtos publicados, com número medido e estado honesto.">
 <meta property="og:image" content="https://nz12two.github.io/portfolio/assets/social-preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#040B27">
 <link rel="canonical" href="https://nz12two.github.io/portfolio/catalogo/">
 <link rel="icon" href="../assets/nzstudios/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="../assets/nzstudios/favicon-16.png" sizes="16x16" type="image/png">
-<link rel="stylesheet" href="../css/studio.css?v=13">
-<link rel="stylesheet" href="../css/catalogo.css?v=14">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Pixel+Square:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/studio.css?v=13">
+<link rel="stylesheet" href="../css/catalogo.css?v=15">
 </head>
 <body>
 
@@ -27,40 +27,132 @@
   <div class="bar__in">
     <a href="../index.html" class="brand" aria-label="Voltar para o NZ">
       <span class="brand-mark" aria-hidden="true"><img src="../assets/nzstudios/blob-navy.png" alt=""></span>
-      NZ
-      <span class="backset mono">↙ catálogo</span>
+      NZ <span class="brand-sub">/ nzstudios</span>
     </a>
-    <nav>
+    <nav class="bar__nav" aria-label="Navegação principal">
       <a href="../index.html">Home</a>
-      <a href="index.html#resultado">Produtos</a>
-      <a href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener">Discord</a>
-      <a href="../conta.html" class="nav-entrar">Entrar<i class="breve mono">em breve</i></a>
+      <a href="#resultado">Produtos</a>
+      <a href="#planos">Planos</a>
+      <a href="https://github.com/nz12two" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener" class="nav-cta">Discord <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      <a href="../conta.html" class="btn-vip">Entrar / VIP</a>
     </nav>
   </div>
 </header>
 
 <main>
-<section class="cabecalho">
-  <p class="hero__ov mono ae"><i></i> o inventário inteiro, uma tela</p>
-  <h1 class="ae">Catálogo completo</h1>
-  <p class="cabecalho__sub ae" id="cabecalhoSub">
-    Nove prateleiras, seis produtos publicados e o resto marcado como chegando.
-    Tudo que aparece aqui sai de <b>catalogo/dados/catalogo.js</b>: sem número
-    inventado. Aperte <kbd>/</kbd> para buscar.
-  </p>
+
+<!-- 01 · HERO EDITORIAL (ref 2) -->
+<section class="cat-hero" id="topo">
+  <div class="cat-hero__top">
+    <div>
+      <svg class="cat-nodeart" viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+        <path d="M120 75 C90 75, 78 36, 48 32"/>
+        <path d="M120 75 C152 75, 166 36, 196 32"/>
+        <path d="M120 75 C120 105, 120 118, 120 132"/>
+        <circle cx="120" cy="75" r="22" fill="rgba(165,191,251,.10)"/>
+        <circle cx="120" cy="75" r="6" fill="currentColor" stroke="none"/>
+        <circle cx="48" cy="32" r="10" fill="rgba(165,191,251,.06)"/>
+        <circle cx="196" cy="32" r="10" fill="rgba(165,191,251,.06)"/>
+        <circle cx="120" cy="132" r="10" fill="rgba(165,191,251,.06)"/>
+        <circle cx="120" cy="75" r="34" stroke-dasharray="2 5" opacity=".45"/>
+      </svg>
+      <p class="eyebrow"><span class="dot"></span> inventário · nzstudios</p>
+      <h1>Um catálogo.<br><em>Uma medida.</em></h1>
+      <p class="cat-hero__sub"><strong>Seis produtos publicados.</strong> Cada número aqui vem de fonte verificável — npm, GitHub, compilação ou medição direta. Sem número inventado, sem prateleira de mentira. Aperte <kbd>/</kbd> para buscar.</p>
+      <div class="cat-pills" id="heroTipos" role="group" aria-label="Filtrar por tipo"></div>
+    </div>
+
+    <aside class="cat-console" aria-label="Como este catálogo é montado">
+      <div class="cat-console__hd">
+        <span class="cat-console__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 6-6-6-6M12 19h8"/></svg></span>
+        <span class="cat-console__title">catálogo / pipeline</span>
+        <span class="cat-console__tag">medido</span>
+      </div>
+      <div class="cat-console__prompt"><b>qual é o estado real de cada produto?</b></div>
+      <div class="cat-console__steps">
+        <div class="cat-cstep"><span class="cat-cstep__n">1</span><div><b>Fonte única</b><span>produtos.json + vip.json achatados em catalogo.js</span></div></div>
+        <div class="cat-cstep"><span class="cat-cstep__n">2</span><div><b>Evidência anexada</b><span>downloads, detectores, repos e verificadores com data</span></div></div>
+        <div class="cat-cstep"><span class="cat-cstep__n">3</span><div><b>Estado honesto</b><span>beta, estável e fechado escritos como são</span></div></div>
+      </div>
+      <div class="cat-console__foot">
+        <a class="btn-light" href="#resultado">▷ Explorar os 6 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <a class="cat-console__link" href="#planos">Ver planos ↗</a>
+      </div>
+    </aside>
+  </div>
 </section>
 
-<section class="sec" id="resultado">
-  <div class="sec__top rv">
-    <span class="n mono" id="contagem">produtos</span>
-    <h2 id="veredicto">Todos os produtos</h2>
+<!-- 02 · POR DENTRO (ref 1) -->
+<section class="cat-sec" id="por-dentro">
+  <div class="cat-sec__head">
+    <div>
+      <p class="mono">01 / por dentro</p>
+      <h2>Por dentro do <em>catálogo</em></h2>
+    </div>
+    <p>Não é vitrine de print bonito: é inventário com fonte, filtro que obedece ao dado e estado vazio quando não existe item — nunca preenchimento de faz de conta.</p>
+  </div>
+  <div class="inside">
+    <div class="inside__frame" aria-hidden="true">
+      <div class="inside__bar"><i></i><i></i><i></i><span>nzstudios / catalogo</span></div>
+      <div class="inside__body">
+        <div class="inside__side">
+          <b>prateleiras</b>
+          <span class="on">todos · 6</span>
+          <span>agentes · 2</span>
+          <span>plugins · 1</span>
+          <span>ferramentas · 2</span>
+          <span>bibliotecas · 1</span>
+        </div>
+        <div class="inside__main">
+          <div class="inside__chip">mostre só o que tem medição</div>
+          <div class="inside__lines">
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>opencode-agent-memory · 1.512 downloads/semana</div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>antixray · 19+ detectores em Paper 1.21.4</div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>api-directory · 2.885 APIs sondadas</div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>opendex · 372 repos e pacotes no índice</div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>banzinho · 28 subsistemas / 38 verificadores</div>
+            <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>empresas-mundo · simulação multi-agente</div>
+          </div>
+          <div class="inside__footer">fonte: catalogo/dados/catalogo.js · 6 itens · 0 inventados</div>
+        </div>
+      </div>
+    </div>
+    <div class="inside__features">
+      <div class="inside__f">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <div><b>Busca e filtro de verdade</b><span>texto, tipo, prateleira, domínio, status e preço. Atalho <kbd>/</kbd> e deep-link por URL.</span></div>
+      </div>
+      <div class="inside__f">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4m0 10v4M5 12H3m6 0H7m14 0h-2m-2 0h-2M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+        <div><b>Ordenação por evidência</b><span>ordem do catálogo, maior prova primeiro ou alfabética — você escolhe o critério.</span></div>
+      </div>
+      <div class="inside__f">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>
+        <div><b>Prateleira antes do item</b><span>categoria sem produto aparece como “chegando”, não some para fingir que não existe.</span></div>
+      </div>
+      <div class="inside__f">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3m0 14v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>
+        <div><b>Gerado, não colado</b><span>catalogo.json e catalogo.js saem de tools/gerar-catalogo.py. Um dado muda, o catálogo inteiro acompanha.</span></div>
+      </div>
+      <a class="cat-link" style="margin-top:8px" href="#resultado">Ir para o inventário completo →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 03 · INVENTÁRIO -->
+<section class="cat-sec" id="resultado">
+  <div class="cat-sec__head">
+    <div>
+      <p class="mono">02 / inventário</p>
+      <h2>Todos os <em>produtos</em></h2>
+    </div>
+    <p>Seis itens publicados, todos com página própria. Busca por nome, medida, stack ou categoria.</p>
   </div>
 
-  <!-- prateleiras: a categoria que a pessoa procura, antes do item -->
-  <nav class="cats" id="cats" aria-label="Categorias do marketplace"></nav>
+  <nav class="cats" id="cats" aria-label="Prateleiras do catálogo"></nav>
 
-  <!-- console de filtragem: tipos segmentados + grupos raros no dropdown -->
-  <div class="console rv">
+  <div class="console">
     <div class="console__linha">
       <label class="busca" for="q">
         <input id="q" type="search" placeholder="busca: nome, medida, stack…  (tecla / )" autocomplete="off">
@@ -82,25 +174,148 @@
     </div>
   </div>
 
+  <div class="inv__top">
+    <h3 id="veredicto">Todos os produtos</h3>
+    <span class="n" id="contagem">produtos</span>
+  </div>
   <div class="grid-proj" id="grid"></div>
 </section>
+
+<!-- 04 · DOIS NÍVEIS (ref 3) -->
+<section class="cat-sec" id="niveis">
+  <div class="cat-sec__head">
+    <div>
+      <p class="mono">03 / como entrar</p>
+      <h2>Escolha seu <em>nível</em></h2>
+    </div>
+    <a class="cat-link" href="#planos">Comparar recursos ↗</a>
+  </div>
+  <div class="niveis">
+    <article class="nivel">
+      <div class="nivel__dots" aria-hidden="true"></div>
+      <p class="nivel__k">código aberto</p>
+      <h3>Aberto</h3>
+      <ul class="nivel__ul">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Código no GitHub com licença declarada e número medido</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Instalação passo a passo, com comando e saída reais</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Sem conta, sem cartão e sem expiração</li>
+      </ul>
+      <div class="nivel__foot">
+        <a class="btn-outline" href="#resultado">Ver os produtos abertos</a>
+        <span class="nivel__preco nivel__preco--zero"><b>R$ 0</b> · grátis</span>
+      </div>
+    </article>
+
+    <article class="nivel nivel--pro">
+      <div class="nivel__dots" aria-hidden="true"></div>
+      <svg class="nivel__mon" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+        <path d="M60 8v104M18 62h84M28 92h64M32 34h56"/>
+        <path d="M42 34v28M78 34v28M42 62v30M78 62v30"/>
+        <path d="M22 112h76M60 8 24 34M60 8l36 26"/>
+      </svg>
+      <p class="nivel__k">mão de obra + suporte</p>
+      <h3><em>Sob medida</em></h3>
+      <ul class="nivel__ul">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Mesmo código calibrado para o seu servidor ou domínio</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Suporte direto por Discord e construções antecipadas</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>Escopo escrito antes de começar — nada é cobrado sem combinado</li>
+      </ul>
+      <div class="nivel__foot">
+        <a class="btn-light" href="../conta.html">Entrar / VIP <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <span class="nivel__preco"><b>R$ 7,00</b> · mão de obra fixa</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 05 · COMPARAÇÃO DE PLANOS (ref 4) -->
+<section class="cat-sec" id="planos">
+  <div class="cat-sec__head">
+    <div>
+      <p class="mono">04 / comparação</p>
+      <h2>Compare os <em>planos</em></h2>
+    </div>
+    <p>O que é público continua público. O nível pago não tranca código: acrescenta calibração, suporte e serviço combinado antes.</p>
+  </div>
+
+  <div class="compare__bar">
+    <label class="switch-lb">
+      <input type="checkbox" id="soDif">
+      <i aria-hidden="true"></i>
+      Só diferenças
+    </label>
+  </div>
+
+  <div class="compare-wrap">
+    <table class="compare" id="compareTable">
+      <thead>
+        <tr>
+          <th scope="col">Recurso</th>
+          <th scope="col" class="chead">
+            <div class="chead__k">nível aberto</div>
+            <div class="chead__nome">Grátis</div>
+            <div class="chead__preco">R$ 0,00</div>
+            <div class="chead__mo">sem conta · sem expiração</div>
+            <a class="btn-outline" href="#resultado" style="margin-top:12px">Explorar</a>
+          </th>
+          <th scope="col" class="chead chead--pro">
+            <div class="chead__k">sob medida</div>
+            <div class="chead__nome">Sob medida</div>
+            <div class="chead__preco chead__preco--gold">R$ 7,00</div>
+            <div class="chead__mo">mão de obra fixa · resto combinado</div>
+            <a class="btn-vip" href="../conta.html" style="margin-top:12px">Entrar / VIP</a>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="dif-only">
+          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h10l4 4v10H4zM14 5v4h4M7 13h7M7 16h5"/></svg>Código-fonte e licença</span></td>
+          <td class="val">Aberto no GitHub <span class="row-note">MIT onde declarada</span></td>
+          <td class="val col-pro">O mesmo código <span class="row-note">nada é trancado</span></td>
+        </tr>
+        <tr>
+          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Medição e evidência</span></td>
+          <td class="val">Pública <span class="row-note">downloads, detectores, repos</span></td>
+          <td class="val col-pro">Pública + leitura do seu caso</td>
+        </tr>
+        <tr class="dif-only">
+          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3m0 14v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>Config de produção calibrada</span></td>
+          <td class="val"><span class="nao">—</span> <span class="row-note">config.example.yml</span></td>
+          <td class="val col-pro"><span class="sim">✓</span> <span class="row-note">threshold no seu hardware</span></td>
+        </tr>
+        <tr class="dif-only">
+          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z"/></svg>Suporte direto no Discord</span></td>
+          <td class="val"><span class="nao">—</span></td>
+          <td class="val col-pro"><span class="sim">✓</span> <span class="row-note">ajuste de falso positivo</span></td>
+        </tr>
+        <tr class="dif-only">
+          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>Builds antecipadas / painel</span></td>
+          <td class="val"><span class="nao">—</span></td>
+          <td class="val col-pro"><span class="sim">✓</span> <span class="row-note">detector novo e leitura de evidências</span></td>
+        </tr>
+        <tr>
+          <td><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>Escopo e contrato</span></td>
+          <td class="val">Sem contrato <span class="row-note">Uso direto</span></td>
+          <td class="val col-pro">Por escrito, antes de começar</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="compare__foot">O preço público é um só: <strong>mão de obra R$ 7,00 fixa</strong>. Volume, urgência, manutenção e integração são combinados por escrito antes. Contrato e pagamento pelo Discord.</div>
+  </div>
+</section>
+
 </main>
 
-<footer>
-  <span class="mono" id="rodapeDados">NZ</span>
+<footer class="cat-foot">
+  <span class="mono" id="rodapeDados">NZ / nzstudios</span>
   <span class="foot-links">
     <a class="mono" href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener">discord @nz12two</a>
     <a class="mono" href="https://github.com/nz12two" target="_blank" rel="noopener">github.com/nz12two</a>
   </span>
 </footer>
 
-<a class="disc" href="https://discord.gg/nYD6A2mpVm" target="_blank" rel="noopener" aria-label="Entrar no Discord do NZ">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.5A19 19 0 0 0 15.6 3l-.3.7a17.6 17.6 0 0 1 4.2 1.3 15.7 15.7 0 0 0-15 0A17.6 17.6 0 0 1 8.7 3.7L8.4 3a19 19 0 0 0-4.7 1.5C1 8.3.3 12 0 15.6A19 19 0 0 0 5.7 18l.7-1.2c-.8-.3-1.6-.7-2.3-1.2l.6-.4a13.6 13.6 0 0 0 14.6 0l.6.4c-.7.5-1.5.9-2.3 1.2l.7 1.2a19 19 0 0 0 5.7-2.4c-.4-4.3-1.5-7.9-3.7-11.1zM8.3 13.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm7.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
-  <span>Discord</span>
-</a>
-
 <script src="dados/catalogo.js" defer></script>
 <script src="../js/icones.js?v=8" defer></script>
-<script src="../js/catalogo.js?v=13" defer></script>
+<script src="../js/catalogo.js?v=15" defer></script>
 </body>
 </html>
