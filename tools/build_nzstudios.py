@@ -1,4 +1,4 @@
-"""Gera o kit NZ Blob / nzstudios a partir da matriz MASTER 28x19, sem nomes antigos.
+"""Gera o kit Blob / nzstudios a partir da matriz MASTER 28x19, sem nomes antigos.
 Expressoes, animacoes e banner de fundo derivados da mesma matriz e paleta."""
 
 import os, struct
@@ -61,7 +61,7 @@ def render(grid, scale=8, bg=None, pad=0):
     return img
 
 
-def to_svg(grid, path, pixel=10, title="NZ Blob"):
+def to_svg(grid, path, pixel=10, title="Blob"):
     w, h = validate(grid)
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w * pixel}" height="{h * pixel}" viewBox="0 0 {w} {h}" shape-rendering="crispEdges" role="img" aria-label="{title}">'
@@ -331,9 +331,7 @@ for cand in [
 if font:
     d.text((560, 230), "nzstudios", font=font, fill=(253, 252, 252, 255))
     small = ImageFont.truetype(font.path, 30)
-    d.text(
-        (564, 350), "NZ Blob  -  codigo aberto", font=small, fill=(185, 202, 235, 255)
-    )
+    d.text((564, 350), "Blob  -  codigo aberto", font=small, fill=(185, 202, 235, 255))
 soc.convert("RGB").save(os.path.join(ROOT, "assets", "social-preview.png"))
 
 # ---- expressoes ----
