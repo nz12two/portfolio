@@ -18,7 +18,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Pixel+Square:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/studio.css?v=13">
+  <link rel="stylesheet" href="css/studio.css?v=16">
+  <link rel="stylesheet" href="css/blob-eventos.css?v=17">
 </head>
 <body>
 
@@ -118,6 +119,26 @@
           <button type="button" data-anim="piscando" aria-pressed="false">piscando</button>
         </div>
       </div>
+    </div>
+
+    <div class="blob-ev">
+      <div class="blob-ev__hd">
+        <div>
+          <p class="label rv"><span class="idx">+</span> variações temáticas</p>
+          <h3 class="rv">O <span>Blob</span> de evento</h3>
+        </div>
+        <p class="rv">21 variações em três trilhas: papéis, materiais e datas do ano. A variação do dia entra no palco sozinha; clique em qualquer uma para trocar o mascote acima.</p>
+      </div>
+      <div class="blob-ev__today" id="blobHoje">
+        <div class="blob-ev__box"><img class="blob-ev__img px" src="assets/nzstudios/blob-hero.png" alt="Blob"></div>
+        <div class="blob-ev__txt">
+          <span class="blob-ev__nome">Blob</span>
+          <span class="blob-ev__nota">mascote base · 28×19</span>
+          <span class="blob-ev__motivo">carregando calendário…</span>
+        </div>
+        <span class="blob-ev__prox"></span>
+      </div>
+      <div id="blobCalendario"></div>
     </div>
   </div>
 </section>
@@ -272,6 +293,7 @@
   </div>
 </footer>
 
-<script src="js/studio.js?v=13" defer></script>
+<script src="js/studio.js?v=16" defer></script>
+<script src="js/blob-eventos.js?v=16" defer></script>
 </body>
 </html>

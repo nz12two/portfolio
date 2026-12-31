@@ -388,3 +388,28 @@
   .compare-wrap { overflow-x: auto; }
   .compare { min-width: 560px; }
 }
+
+/* interacoes reais (refs 1/2/4) */
+.inside__side button {
+  display: block; width: 100%; text-align: left; font: inherit; font-size: .72rem;
+  color: var(--ink3); background: transparent; border: 0; border-radius: 7px;
+  padding: 6px 9px; cursor: pointer; transition: color .15s, background .15s;
+}
+.inside__side button:hover { color: var(--ink2); background: rgba(165,191,251,.07); }
+.inside__side button.on { color: var(--ink); background: rgba(165,191,251,.14); }
+button.inside__chip { font: inherit; cursor: pointer; transition: border-color .15s, background .15s, color .15s; }
+button.inside__chip:hover, button.inside__chip.on { border-color: var(--pos-line); background: var(--pos-soft); color: var(--pos); }
+.inside__lines button {
+  display: flex; align-items: center; gap: 8px; width: 100%; text-align: left;
+  font: inherit; font-size: .74rem; color: var(--ink2);
+  background: transparent; border: 0; border-bottom: 1px solid rgba(165,191,251,.10);
+  padding: 9px 4px; cursor: pointer; transition: color .15s;
+}
+.inside__lines button:hover { color: var(--ink); }
+.inside__lines button svg { width: 13px; height: 13px; color: var(--pos); flex: none; }
+.inside__vazio { padding: 12px 4px; font-size: .74rem; color: var(--ink3); }
+.inside__f { transition: background .2s, border-color .2s, transform .2s; border-radius: 12px; }
+.inside__f.tour-on { background: var(--gold-soft); border-color: var(--gold-line); transform: translateX(3px); }
+.compare__bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.compare__bar .segtoggle button { font-size: .72rem; padding: 6px 11px; }
+
