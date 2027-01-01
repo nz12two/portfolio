@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-31T14:33:37.412Z",
+  "gerado_em": "2027-01-01T14:58:33.484Z",
   "totalBytes": 2427288,
   "totalFormatado": "2.31 MB",
   "repos": 5,
@@ -68,7 +68,7 @@
     "api-directory": {
       "nome": "api-directory",
       "desc": "Catálogo de APIs públicas gratuitas com auto-atualização, busca, filtros, latência medida e favoritos",
-      "bytes": 3692544,
+      "bytes": 3722240,
       "langs": {
         "JavaScript": 48074,
         "CSS": 39450,
@@ -76,12 +76,12 @@
         "HTML": 13178
       },
       "soma": 124939,
-      "push": "2026-12-31T13:15:13Z"
+      "push": "2027-01-01T13:49:07Z"
     },
     "opendex": {
       "nome": "opendex",
       "desc": "Catálogo e documentação do ecossistema OpenCode — 122 repos reais, feed, ranking e docs (Astro 7 + React 19)",
-      "bytes": 7129088,
+      "bytes": 7171072,
       "langs": {
         "TypeScript": 549819,
         "Astro": 388862,
@@ -90,19 +90,19 @@
         "CSS": 13570
       },
       "soma": 1055400,
-      "push": "2026-12-31T13:56:05Z"
+      "push": "2027-01-01T14:32:40Z"
     },
     "opencode-agent-memory": {
       "nome": "opencode-agent-memory",
       "desc": "Maintained fork — Letta-style editable memory blocks + append-only journal for OpenCode",
-      "bytes": 523264,
+      "bytes": 529408,
       "langs": {
         "TypeScript": 363949,
         "Shell": 4470,
         "PowerShell": 4044
       },
       "soma": 372463,
-      "push": "2026-12-31T02:19:55Z"
+      "push": "2026-12-31T17:20:15Z"
     }
   }
 }
