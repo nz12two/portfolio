@@ -1,5 +1,5 @@
 /* Blob — variações temáticas e calendário de eventos.
-   Fonte: assets/nzstudios/variacoes/ (21 variações + neutro). */
+   Fonte: assets/nzstudios/variacoes/ (20 variações + neutro). */
 (function () {
   var PRE = window.BLOB_PREFIX || '';
   var P = PRE + 'assets/nzstudios/';
@@ -19,19 +19,17 @@
     { id: 'b-toxica', grupo: 'material', nome: 'tóxica', nota: 'material tóxico', src: V + 'blob-b-toxica.png' },
     { id: 'b-cosmica', grupo: 'material', nome: 'cósmica', nota: 'material cósmico', src: V + 'blob-b-cosmica.png' },
     { id: 'b-mono', grupo: 'material', nome: 'mono', nota: 'quase monocromática', src: V + 'blob-b-mono.png' },
-    { id: 'b-marca-magenta', grupo: 'material', nome: 'magenta', nota: 'sombra rosa #FF157A', src: V + 'blob-b-marca-magenta.png' },
-    // C · eventos / datas
+    { id: 'b-marca-magenta', grupo: 'material', nome: 'magenta', nota: 'sombra magenta da marca #FF157A', src: V + 'blob-b-marca-magenta.png' },
+    // C · eventos / datas (canvas 40x32)
     { id: 'c-ano-novo', grupo: 'evento', nome: 'Ano-novo', nota: 'fogos de artifício, confetes e sorriso', src: V + 'blob-c-ano-novo.png', data: '01-01', rotulo: '1 de janeiro' },
-    { id: 'c-namorados', grupo: 'evento', nome: 'Namorados', nota: 'olhos de coração, bochechas e flecha', src: V + 'blob-c-namorados.png', data: '14-02', rotulo: '14 de fevereiro' },
-    { id: 'c-carnaval', grupo: 'evento', nome: 'Carnaval', nota: 'máscara de baile com leque, plumas e confete', src: V + 'blob-c-carnaval.png', calculo: 'carnaval', rotulo: 'terça de Carnaval' },
-    { id: 'c-pascoa', grupo: 'evento', nome: 'Páscoa', nota: 'orelhas de coelho, interior rosa e ovo decorado', src: V + 'blob-c-pascoa.png', calculo: 'pascoa', rotulo: 'Domingo de Páscoa' },
-    { id: 'c-sexta-13', grupo: 'evento', nome: 'Sexta 13', nota: 'máscara de hockey com 13 na testa', src: V + 'blob-c-sexta-13.png', calculo: 'sexta13', rotulo: 'sexta-feira 13' },
-    { id: 'c-aniversario', grupo: 'evento', nome: 'Aniversário', nota: 'chapéu com listras, sorriso e confetes', src: V + 'blob-c-aniversario.png', rotulo: 'ocasião especial' },
-    { id: 'c-halloween-abobora', grupo: 'evento', nome: 'Halloween · abóbora', nota: 'corpo-abóbora com gomos, cabinho, vela e boca', src: V + 'blob-c-halloween-abobora.png', data: '31-10', rotulo: '31 de outubro' },
-    { id: 'c-halloween-fantasma', grupo: 'evento', nome: 'Halloween · fantasma', nota: 'lençol com dobra em tufo e olhos vazados', src: V + 'blob-c-halloween-fantasma.png', data: '31-10', rotulo: '31 de outubro' },
-    { id: 'c-fantasma-classico', grupo: 'evento', nome: 'Fantasma clássico', nota: 'variante fantasma clássica', src: V + 'blob-c-fantasma-classico.png', data: '31-10', rotulo: '31 de outubro' },
-    { id: 'c-halloween', grupo: 'evento', nome: 'Halloween', nota: 'variação de Halloween', src: V + 'blob-c-halloween.png', data: '31-10', rotulo: '31 de outubro' },
-    { id: 'c-natal', grupo: 'evento', nome: 'Natal', nota: 'gorro caído com dobra, felpudo, estrelinha e neve', src: V + 'blob-c-natal.png', data: '25-12', rotulo: '25 de dezembro' }
+    { id: 'c-namorados', grupo: 'evento', nome: 'Namorados', nota: 'olhos de coração, bochechas e flecha do cupido', src: V + 'blob-c-namorados.png', data: '02-14', rotulo: '14 de fevereiro' },
+    { id: 'c-carnaval', grupo: 'evento', nome: 'Carnaval', nota: 'máscara de baile com leque de plumas e confetes', src: V + 'blob-c-carnaval.png', calculo: 'carnaval', rotulo: 'terça de Carnaval' },
+    { id: 'c-pascoa', grupo: 'evento', nome: 'Páscoa', nota: 'orelhas de coelho com interior rosa e ovo decorado', src: V + 'blob-c-pascoa.png', calculo: 'pascoa', rotulo: 'Domingo de Páscoa' },
+    { id: 'c-sexta-13', grupo: 'evento', nome: 'Sexta 13', nota: 'máscara de hockey com 13 na testa, furos de respiração e estrela cadente', src: V + 'blob-c-sexta-13.png', calculo: 'sexta13', rotulo: 'sexta-feira 13' },
+    { id: 'c-aniversario', grupo: 'evento', nome: 'Aniversário', nota: 'chapéu cone listrado, sorriso e confetes', src: V + 'blob-c-aniversario.png', rotulo: 'ocasião especial' },
+    { id: 'c-halloween-abobora', grupo: 'evento', nome: 'Halloween · abóbora', nota: 'corpo-abóbora com gomos, cabinho, vela e boca serrilhada', src: V + 'blob-c-halloween-abobora.png', data: '10-31', rotulo: '31 de outubro' },
+    { id: 'c-halloween-fantasma', grupo: 'evento', nome: 'Halloween · fantasma', nota: 'lençol com cúpula-tufo, ondas na barra e olhos do slime', src: V + 'blob-c-halloween-fantasma.png', data: '10-31', rotulo: '31 de outubro' },
+    { id: 'c-natal', grupo: 'evento', nome: 'Natal', nota: 'gorro caído com dobra felpuda, azevinho e neve', src: V + 'blob-c-natal.png', data: '12-25', rotulo: '25 de dezembro' }
   ];
 
   var POR_ID = {};
@@ -55,8 +53,8 @@
     d.setDate(d.getDate() - 47); // terca antes da Quarta-feira de Cinzas
     return d;
   }
-  function proximaSexta13(ano, mes) {
-    for (var m = mes; m < mes + 14; m++) {
+  function proximaSexta13(ano) {
+    for (var m = 0; m < 12; m++) {
       var d = new Date(ano, m, 13);
       if (d.getDay() === 5) return d;
     }
@@ -73,7 +71,7 @@
       } else if (v.calculo === 'carnaval') {
         lista.push({ v: v, d: carnaval(ano) });
       } else if (v.calculo === 'sexta13') {
-        var s = proximaSexta13(ano, 0);
+        var s = proximaSexta13(ano);
         if (s) lista.push({ v: v, d: s });
       }
     });
@@ -84,8 +82,8 @@
     var ano = hoje.getFullYear(), chave = mmdd(hoje);
     var lista = eventosDoAno(ano);
     var ativos = lista.filter(function (x) { return mmdd(x.d) === chave; });
-    // Halloween tem 4 variacoes: rotaciona por ano
-    var halloween = ativos.filter(function (x) { return x.v.id.indexOf('c-halloween') === 0 || x.v.id === 'c-fantasma-classico'; });
+    // Halloween tem 2 variacoes: alterna por ano
+    var halloween = ativos.filter(function (x) { return x.v.id.indexOf('c-halloween') === 0; });
     if (halloween.length) {
       var h = halloween[hoje.getFullYear() % halloween.length];
       return { v: h.v, motivo: h.v.rotulo + ' · ' + formatar(h.d), proximo: proximo(lista, hoje) };

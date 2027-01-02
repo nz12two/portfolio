@@ -150,6 +150,21 @@
       pintaCats();
       aplica();
     });
+    var seta = $('catsSeta');
+    var noFim = function () { return catsBox.scrollLeft + catsBox.clientWidth >= catsBox.scrollWidth - 4; };
+    var atualizaSeta = function () {
+      if (!seta) return;
+      seta.classList.toggle('volta', noFim());
+      seta.setAttribute('aria-label', noFim() ? 'Voltar ao início das prateleiras' : 'Próximas prateleiras');
+      seta.title = seta.getAttribute('aria-label');
+    };
+    if (seta) seta.addEventListener('click', function () {
+      if (noFim()) catsBox.scrollTo({ left: 0, behavior: 'smooth' });
+      else catsBox.scrollBy({ left: Math.max(260, catsBox.clientWidth * .7), behavior: 'smooth' });
+    });
+    catsBox.addEventListener('scroll', atualizaSeta, { passive: true });
+    window.addEventListener('resize', atualizaSeta);
+    atualizaSeta();
   }
 
   /* card editorial */

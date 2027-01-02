@@ -119,7 +119,7 @@ s = s.replace(
       <p class="mono">05 / o mascote</p>
       <h2>O <em>Blob</em> de evento</h2>
     </div>
-    <p>21 variações temáticas em três trilhas — papéis, materiais e datas reais. A do dia aparece sozinha; clique em qualquer uma para trocar o mascote da página.</p>
+    <p>20 variações temáticas em três trilhas — papéis, materiais e datas reais. A do dia aparece sozinha; clique em qualquer uma para trocar o mascote da página.</p>
   </div>
   <div class="blob-ev" style="margin-top:0;padding-top:0;border-top:0">
     <div class="blob-ev__today" id="blobHoje">

@@ -19,39 +19,39 @@
   }
 
   var TRILHAS = {
-    '': { tag: 'medido', prompt: 'qual é o estado real de cada produto?', steps: [
+    '': { tag: 'medido', card: ['6', 'produtos'], prompt: 'qual é o estado real de cada produto?', steps: [
       ['Fonte única', 'produtos.json + vip.json'],
       ['Número com origem', 'npm, GitHub ou medição direta'],
       ['Estado declarado', 'estável, beta ou privado']
     ]},
-    'plugin': { tag: '19+ detectores', prompt: 'o que o AntiXray detecta?', steps: [
+    'plugin': { tag: '19+ detectores', card: ['19+', 'detectores'], prompt: 'o que o AntiXray detecta?', steps: [
       ['Coleta', 'block break, movimento e sessão'],
       ['Detectores', '19+ em três tiers: Fast, Medium, Heavy'],
       ['Calibração', 'threshold ajustado ao seu servidor no Sob medida']
     ]},
-    'biblioteca': { tag: '1.512 / semana', prompt: 'como a memória sobrevive ao OpenCode?', steps: [
+    'biblioteca': { tag: '1.512 / semana', card: ['1.512', 'por semana'], prompt: 'como a memória sobrevive ao OpenCode?', steps: [
       ['Pacote', '@nz12two/opencode-agent-memory v0.9.5 · MIT'],
       ['Blocos', 'profile, human e project editáveis'],
       ['Journal', 'append-only com recibo entre sessões']
     ]},
-    'agente': { tag: '38 verificadores', prompt: 'como o agente não alucina estado?', steps: [
+    'agente': { tag: '38 verificadores', card: ['38', 'verificadores'], prompt: 'como o agente não alucina estado?', steps: [
       ['Claim', 'arquivos travados por sessão'],
       ['Verificação', '38 checagens leem a constitution'],
       ['Recibo', 'journal do que foi feito e do que falhou']
     ]},
-    'ferramenta': { tag: '2.085 APIs', prompt: 'como uma API pública é medida?', steps: [
+    'ferramenta': { tag: '2.085 APIs', card: ['2.085', 'APIs'], prompt: 'como uma API pública é medida?', steps: [
       ['Sondagem', 'latência real medida pelo CI'],
       ['Filtro', 'separa fora do ar de bloqueio de CORS'],
       ['Publicação', 'número com data e fonte']
     ]},
-    'jogo': { tag: 'experimento', prompt: 'como a simulação multi-agente roda?', steps: [
+    'jogo': { tag: 'experimento', card: ['1', 'simulação'], prompt: 'como a simulação multi-agente roda?', steps: [
       ['Grafo', 'cidades reais do OpenStreetMap'],
       ['Agentes', 'empresas competindo no mesmo grafo'],
       ['Leitura', 'resultado e decisão registrados']
     ]}
   };
 
-  /* REF 2 · pills do hero trocam o console (catalogo.js já filtra o inventário) */
+  /* REF 2 · pills e nos do fluxo trocam o console (catalogo.js já filtra o inventário) */
   function atualizaConsole(tipo) {
     var t = TRILHAS[tipo] || TRILHAS[''];
     var tag = $('#consoleTag'), prompt = $('#consolePrompt'), steps = $('#consoleSteps'), cta = $('#consoleCta');
@@ -62,6 +62,12 @@
     }).join('');
     if (cta) cta.innerHTML = '▷ Explorar os ' + (tipo ? itens.filter(function (i) { return i.tipo === tipo; }).length : itens.length) +
       ' <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>';
+    var val = $('#flowValor'), rot = $('#flowRotulo');
+    if (val) val.textContent = t.card[0];
+    if (rot) rot.textContent = t.card[1];
+    document.querySelectorAll('.cat-flow__node, .cat-flow__path, .cat-flow__hit').forEach(function (n) {
+      n.classList.toggle('on', n.getAttribute('data-flow') === tipo);
+    });
   }
   ['#heroTipos', '#segTipo'].forEach(function (sel) {
     var box = $(sel);
@@ -70,67 +76,82 @@
       if (pill) atualizaConsole(pill.getAttribute('data-tipo') || '');
     });
   });
-
-  /* REF 1 · janela "Por dentro" interativa */
-  var RAIL = [
-    { k: '', ic: 'grid', nome: 'todos' },
-    { k: 'plugins', ic: 'paper', nome: 'plugins' },
-    { k: 'ferramentas', ic: 'wrench', nome: 'ferramentas' },
-    { k: 'agentes', ic: 'bot', nome: 'agentes' },
-    { k: 'jogos', ic: 'pad', nome: 'jogos' },
-    { k: 'apis', ic: 'plug', nome: 'apis' },
-    { k: 'bibliotecas', ic: 'box', nome: 'bibliotecas' }
-  ];
-  var mockCat = '', mockMed = false, mockQ = '';
-  var side = $('#insideSide'), lines = $('#insideLines'), foot = $('#insideFooter'), search = $('#insideQ');
-  function renderMock() {
-    if (side) side.innerHTML = RAIL.filter(function (r) {
-      return !r.k || itens.some(function (i) { return i.categoriaMkt === r.k; });
-    }).map(function (r) {
-      return '<button type="button" data-cat="' + r.k + '" title="' + r.nome +
-        '" class="' + (mockCat === r.k ? 'on' : '') + '" aria-pressed="' + (mockCat === r.k) + '">' +
-        (window.NZICONE ? window.NZICONE(r.ic, 15) : '') + '</button>';
-    }).join('');
-    var q = mockQ.trim().toLowerCase();
-    var lista = itens.filter(function (i) {
-      if (mockCat && i.categoriaMkt !== mockCat) return false;
-      if (mockMed && !i.prova) return false;
-      if (q && [i.nome, i.slug, i.tagline, (i.stack || []).join(' ')].join(' ').toLowerCase().indexOf(q) === -1) return false;
-      return true;
+  document.querySelectorAll('.cat-flow__hit').forEach(function (bt) {
+    bt.addEventListener('click', function () {
+      var tipo = bt.getAttribute('data-flow');
+      var pill = document.querySelector('#heroTipos [data-tipo="' + tipo + '"]');
+      if (pill) pill.click(); else atualizaConsole(tipo);
     });
-    if (lines) lines.innerHTML = lista.length ? lista.map(function (i) {
-      var txt = i.prova ? fmt(i.prova.num) + (i.slug === 'antixray' ? '+' : '') + ' ' + i.prova.unidade : (i.statusTexto || i.status || '');
-      return '<button type="button" data-slug="' + i.slug + '">' +
-        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>' +
-        '<span>' + i.slug + '</span><em>' + txt + '</em></button>';
-    }).join('') : '<div class="inside__vazio">nenhum produto com essa combinação</div>';
-    if (foot) foot.textContent = lista.length + ' de ' + itens.length + ' itens · 0 inventados';
+  });
+  atualizaConsole('');
+
+  /* REF 1 · simulação de sessão OpenCode com @nz12two/opencode-agent-memory */
+  var CENARIOS = [
+    { k: 'sessao', ic: 'grid', nome: 'Abrir sessão', prompt: 'onde deixei a decisão sobre o calendário do Blob?', linhas: [
+      { quem: 'plugin', texto: '@nz12two/opencode-agent-memory v0.9.5 · carregando profile, human, project', medida: true },
+      { quem: 'plugin', texto: 'journal: 4 entradas append-only · última 2027-01-01', medida: true },
+      { quem: 'opencode', texto: 'A decisão vale: 20 variações em 3 trilhas; o Blob do dia troca sozinho nas datas reais (Carnaval 09/02, Páscoa 28/03).' },
+      { quem: 'opencode', texto: 'Nada foi reescrito no histórico — só um recibo novo no journal.' }
+    ]},
+    { k: 'blocos', ic: 'box', nome: 'Blocos', prompt: 'quais blocos estão carregados agora?', linhas: [
+      { quem: 'plugin', texto: 'profile · 1 bloco · parceiro de bancada, voz seca', medida: true },
+      { quem: 'plugin', texto: 'human · 1 bloco · preferências de UI e canais', medida: true },
+      { quem: 'plugin', texto: 'project · 1 bloco · nz12two/portfolio, estado corrente', medida: true },
+      { quem: 'opencode', texto: '3 blocos editáveis, carregados sob demanda — você decide o que entra no contexto.' }
+    ]},
+    { k: 'journal', ic: 'paper', nome: 'Journal', prompt: 'registra o que acabou de ser corrigido', linhas: [
+      { quem: 'plugin', texto: 'append-only · grava 1 entrada, sem sobrescrever a anterior', medida: true },
+      { quem: 'opencode', texto: 'FEITO: datas 14-02, 31-10 e 25-12 corrigidas para MM-DD; órfãos removidos.' },
+      { quem: 'opencode', texto: 'FALHOU: nada — 20 assets verificados, 0 arquivos faltando.', medida: true },
+      { quem: 'opencode', texto: 'VALE AMANHÃ: próximo evento do Blob é Carnaval em 09/02/2027.' }
+    ]},
+    { k: 'medicao', ic: 'plug', nome: 'Medir no npm', prompt: 'qual é a prova real desse plugin?', linhas: [
+      { quem: 'voce', texto: '$ npm install @nz12two/opencode-agent-memory' },
+      { quem: 'plugin', texto: 'v0.9.5 · MIT · sem serviço externo nem conta', medida: true },
+      { quem: 'opencode', texto: '1.512 downloads semanais no npm, medidos em 31/12/2026.', medida: true },
+      { quem: 'opencode', texto: 'Fonte: npmjs.com/package/@nz12two/opencode-agent-memory' }
+    ]}
+  ];
+  var POR_CEN = {};
+  CENARIOS.forEach(function (c) { POR_CEN[c.k] = c; });
+  var cenAtual = 'sessao', soMedida = false;
+  var side = $('#insideSide'), chat = $('#insideChat'), cenBox = $('#insideCenarios'), foot = $('#insideFooter');
+  function renderInside() {
+    var c = POR_CEN[cenAtual];
+    if (side) side.innerHTML = CENARIOS.map(function (x) {
+      return '<button type="button" data-cen="' + x.k + '" title="' + x.nome +
+        '" class="' + (cenAtual === x.k ? 'on' : '') + '" aria-pressed="' + (cenAtual === x.k) + '">' +
+        (window.NZICONE ? window.NZICONE(x.ic, 15) : '') + '</button>';
+    }).join('');
+    if (cenBox) cenBox.innerHTML = CENARIOS.map(function (x) {
+      return '<button type="button" data-cen="' + x.k + '" class="inside__cen' + (cenAtual === x.k ? ' on' : '') +
+        '" aria-pressed="' + (cenAtual === x.k) + '">' + x.nome + '</button>';
+    }).join('');
+    var vis = c.linhas.filter(function (l) { return !soMedida || l.medida; });
+    if (chat) chat.innerHTML = '<p class="inside__prompt">' + c.prompt + '</p>' + vis.map(function (l) {
+      return '<div class="inside__msg inside__msg--' + l.quem + '">' +
+        '<span class="inside__who">' + (l.quem === 'voce' ? 'você' : l.quem === 'plugin' ? 'memory' : 'opencode') + '</span>' +
+        '<span class="inside__txt">' + l.texto + '</span></div>';
+    }).join('');
+    if (foot) foot.textContent = vis.length + ' de ' + c.linhas.length + ' linhas · 0 inventadas';
   }
   var frame = $('#insideFrame');
   if (frame) {
     frame.addEventListener('click', function (e) {
-      var b = e.target.closest('[data-cat], [data-slug], #insideMedicao');
+      var b = e.target.closest('[data-cen], #insideMedicao');
       if (!b) return;
       if (b.id === 'insideMedicao') {
-        mockMed = !mockMed;
-        b.setAttribute('aria-pressed', String(mockMed));
-        b.classList.toggle('on', mockMed);
-        renderMock();
-      } else if (b.hasAttribute('data-cat')) {
-        mockCat = b.getAttribute('data-cat');
-        renderMock();
-      } else if (b.hasAttribute('data-slug')) {
-        location.href = b.getAttribute('data-slug') + '.html';
+        soMedida = !soMedida;
+        b.setAttribute('aria-pressed', String(soMedida));
+        b.classList.toggle('on', soMedida);
+        renderInside();
+      } else if (b.hasAttribute('data-cen')) {
+        cenAtual = b.getAttribute('data-cen');
+        renderInside();
       }
     });
-    if (search) search.addEventListener('input', function (e) { mockQ = e.target.value; renderMock(); });
-    renderMock();
+    renderInside();
   }
-  var aplicar = $('#insideAplicar');
-  if (aplicar) aplicar.addEventListener('click', function () {
-    var alvo = document.querySelector('#cats [data-cat="' + mockCat + '"]');
-    if (alvo) alvo.click();
-  });
   function tour() {
     var features = [].slice.call(document.querySelectorAll('.inside__f'));
     features.forEach(function (f, i) {
@@ -181,14 +202,22 @@
         (pn ? '<span class="cmp-nota">' + pn + '</span>' : '') + '</td>'
     ];
   }
+  var IC_LINHA = { codigo: 'paper', gratis: 'box', config: 'gear', suporte: 'plug', builds: 'bolt', escopo: 'briefcase', contrato: 'paper' };
   function renderCompare() {
+    var hi = $('#compareHi'), cnt = $('#compareCount');
+    var vipLinhas = (VIP[prod] && VIP[prod].vip) || [];
+    if (hi) hi.innerHTML = '<b>Sob medida · ' + prod + '</b><span>' + (vipLinhas[0] || '') + '</span>';
+    if (cnt) cnt.textContent = soDif && soDif.checked
+      ? LINHAS.length - LINHAS.filter(function (l) { return l.mes; }).length + ' diferenças'
+      : LINHAS.length + ' recursos';
     if (!body) return;
     var lista = LINHAS.filter(function (l, idx) { return todos || idx < 5; });
     body.innerHTML = lista.map(function (l, idx) {
-      var c = cells(l), detalhe = l.nota || ((VIP[prod] && VIP[prod].vip) || []).slice(0, 4).join(' · ');
+      var c = cells(l), detalhe = l.nota || vipLinhas.slice(0, 4).join(' · ');
+      var ic = window.NZICONE ? window.NZICONE(IC_LINHA[l.k] || 'box', 14) : '';
       return '<tr class="' + (l.mes ? 'mes' : '') + '">' +
         '<td><button type="button" class="cmp-feat" data-row="' + idx + '" aria-expanded="false">' +
-        '<span>' + l.nome + '</span>' + chev + '</button></td>' + c[0] + c[1] + '</tr>' +
+        '<span class="cmp-ic" aria-hidden="true">' + ic + '</span><span>' + l.nome + '</span>' + chev + '</button></td>' + c[0] + c[1] + '</tr>' +
         '<tr class="cmp-detalhe" data-det="' + idx + '" hidden><td colspan="3">' + detalhe + '</td></tr>';
     }).join('');
     if (mais) mais.textContent = todos ? 'Mostrar menos ∧' : 'Ver todos os ' + LINHAS.length + ' recursos ∨';
@@ -216,6 +245,7 @@
   });
   if (soDif) soDif.addEventListener('change', function () {
     if (table) table.classList.toggle('dif', soDif.checked);
+    renderCompare();
   });
   if (mais) mais.addEventListener('click', function () { todos = !todos; renderCompare(); });
   renderCompare();

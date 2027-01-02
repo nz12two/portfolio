@@ -18,9 +18,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Pixel+Square:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/studio.css?v=22">
-<link rel="stylesheet" href="../css/catalogo.css?v=22">
-<link rel="stylesheet" href="../css/blob-eventos.css?v=22">
+<link rel="stylesheet" href="../css/studio.css?v=26">
+<link rel="stylesheet" href="../css/catalogo.css?v=26">
+<link rel="stylesheet" href="../css/blob-eventos.css?v=26">
 </head>
 <body>
 
@@ -47,26 +47,39 @@
 <section class="cat-hero" id="topo">
   <div class="cat-hero__top">
     <div class="cat-hero__left">
-      <svg class="cat-flow" viewBox="0 0 260 86" fill="none" aria-hidden="true">
-        <g stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
-          <path d="M32 43 C56 43, 62 14, 96 14"/>
-          <path d="M32 43 C56 43, 62 43, 96 43"/>
-          <path d="M32 43 C56 43, 62 72, 96 72"/>
-          <path d="M148 14 C176 14, 180 43, 212 43"/>
-          <path d="M148 43 L212 43"/>
-          <path d="M148 72 C176 72, 180 43, 212 43"/>
-        </g>
-        <rect x="14" y="31" width="24" height="24" rx="7" fill="rgba(165,191,251,.10)" stroke="currentColor" stroke-width="1.2"/>
-        <path d="M20 43h12M26 37v12" stroke="currentColor" stroke-width="1.2"/>
-        <g fill="rgba(165,191,251,.10)" stroke="currentColor" stroke-width="1.2">
-          <rect x="98" y="6" width="18" height="16" rx="4"/>
-          <rect x="98" y="35" width="18" height="16" rx="4"/>
-          <rect x="98" y="64" width="18" height="16" rx="4"/>
-        </g>
-        <g fill="currentColor"><circle cx="107" cy="14" r="2"/><circle cx="107" cy="43" r="2"/><circle cx="107" cy="72" r="2"/></g>
-        <rect x="212" y="30" width="36" height="26" rx="6" fill="rgba(165,191,251,.10)" stroke="currentColor" stroke-width="1.2"/>
-        <path d="M219 43h22M235 38l6 5-6 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+      <div class="cat-flow-wrap">
+        <svg class="cat-flow" viewBox="0 0 268 88" fill="none" aria-hidden="true">
+          <g class="cat-flow__wire" stroke="currentColor" stroke-width="1">
+            <path class="cat-flow__path" data-flow="plugin" d="M44 44 C68 44, 74 16, 104 16"/>
+            <path class="cat-flow__path" data-flow="biblioteca" d="M44 44 C68 44, 74 44, 104 44"/>
+            <path class="cat-flow__path" data-flow="ferramenta" d="M44 44 C68 44, 74 72, 104 72"/>
+            <path class="cat-flow__path" data-flow="plugin" d="M142 16 C170 16, 176 44, 208 44"/>
+            <path class="cat-flow__path" data-flow="biblioteca" d="M142 44 L208 44"/>
+            <path class="cat-flow__path" data-flow="ferramenta" d="M142 72 C170 72, 176 44, 208 44"/>
+          </g>
+          <image href="../assets/nzstudios/blob-hero.png" x="14" y="34" width="30" height="20" style="image-rendering:pixelated"/>
+          <g class="cat-flow__node" data-flow="plugin">
+            <rect x="104" y="7" width="38" height="18" rx="5" class="cat-flow__box"/>
+            <path d="M113 16h5m-2.5-2.5v5M123 13h10m-10 6h7" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+          </g>
+          <g class="cat-flow__node" data-flow="biblioteca">
+            <rect x="104" y="35" width="38" height="18" rx="5" class="cat-flow__box"/>
+            <path d="M113 42l4 2-4 2m7-4h10m-10 4h7" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g class="cat-flow__node" data-flow="ferramenta">
+            <rect x="104" y="63" width="38" height="18" rx="5" class="cat-flow__box"/>
+            <path d="M113 69h4v4h-4zm6 0h4v4h-4zm6 0h4v4h-4z" stroke="currentColor" stroke-width="1"/>
+          </g>
+          <g class="cat-flow__card">
+            <rect x="208" y="29" width="56" height="30" rx="6" class="cat-flow__box"/>
+            <text class="cat-flow__val" id="flowValor" x="236" y="42" text-anchor="middle">6</text>
+            <text class="cat-flow__lbl" id="flowRotulo" x="236" y="52" text-anchor="middle">produtos</text>
+          </g>
+        </svg>
+        <button type="button" class="cat-flow__hit" data-flow="plugin" style="left:38.8%;top:8%;width:14.2%;height:20.5%" aria-label="Filtrar trilha plugin" title="trilha plugin"></button>
+        <button type="button" class="cat-flow__hit" data-flow="biblioteca" style="left:38.8%;top:39.8%;width:14.2%;height:20.5%" aria-label="Filtrar trilha biblioteca" title="trilha biblioteca"></button>
+        <button type="button" class="cat-flow__hit" data-flow="ferramenta" style="left:38.8%;top:71.6%;width:14.2%;height:20.5%" aria-label="Filtrar trilha ferramenta" title="trilha ferramenta"></button>
+      </div>
       <p class="eyebrow"><span class="dot"></span> inventário · nzstudios</p>
       <h1>Um comando.<br><em class="px-line">Uma medida.</em></h1>
       <p class="cat-hero__sub">Escolha um produto e veja o que ele mede, como roda e o que vem no nível aberto.</p>
@@ -101,16 +114,18 @@
   </div>
   <div class="inside">
     <div class="inside__frame" id="insideFrame">
-      <div class="inside__bar"><i></i><i></i><i></i><span>nzstudios / catalogo</span><span class="inside__bar-tag">medido</span></div>
+      <div class="inside__bar"><i></i><i></i><i></i><span>opencode — ~/nz12two/projeto</span><span class="inside__bar-tag">memory v0.9.5 · ativo</span></div>
       <div class="inside__body">
-        <div class="inside__rail" id="insideSide" role="group" aria-label="Prateleiras do painel"></div>
+        <div class="inside__rail" id="insideSide" role="group" aria-label="Cenários da sessão OpenCode"></div>
         <div class="inside__main">
-          <p class="inside__prompt">O que vamos medir hoje?</p>
-          <label class="inside__search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="insideQ" placeholder="produto, medida, stack…" autocomplete="off" aria-label="Buscar no painel"></label>
-          <div class="inside__lines" id="insideLines"></div>
+          <div class="inside__chat" id="insideChat" aria-live="polite"></div>
+          <div class="inside__composer">
+            <p class="inside__prompt">O que vamos fazer hoje?</p>
+            <div class="inside__cenarios" id="insideCenarios" role="group" aria-label="Simular conversa"></div>
+          </div>
           <div class="inside__footer">
             <button type="button" class="inside__chip" id="insideMedicao" aria-pressed="false">mostre só o que tem medição</button>
-            <span id="insideFooter">6 de 6 itens · 0 inventados</span>
+            <span id="insideFooter">sessão simulada · 0 inventados</span>
           </div>
         </div>
       </div>
@@ -119,22 +134,22 @@
     <div class="inside__features">
       <div class="inside__f">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M8 9l2 2-2 2M13 13h3"/></svg>
-        <div><b>Catálogo em ação</b><span>Clique em qualquer produto e abra a página com a fonte da medida.</span></div>
+        <div><b>Plugin em ação</b><span>@nz12two/opencode-agent-memory carrega blocos e journal dentro do OpenCode, sem serviço externo.</span></div>
       </div>
       <div class="inside__f">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-        <div><b>Área de trabalho</b><span>Prateleira, busca, tipo, domínio, status e preço no mesmo painel.</span></div>
+        <div><b>Blocos editáveis</b><span>profile, human e project entram sob demanda: você controla o que fica no contexto.</span></div>
       </div>
       <div class="inside__f">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6m0 6v6M3 12h6m6 0h6"/></svg>
-        <div><b>Fonte única</b><span>produtos.json e vip.json geram os dados. Um número muda, o site inteiro acompanha.</span></div>
+        <div><b>Journal append-only</b><span>Recibo do que foi feito, do que falhou e do que vale amanhã entre sessões.</span></div>
       </div>
       <div class="inside__f">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>
-        <div><b>Estado vazio</b><span>Quando não existe produto para o filtro, a tela diz isso — nunca inventa item.</span></div>
+        <div><b>Medido no npm</b><span>1.512 downloads semanais, v0.9.5, MIT — número com data e fonte, nunca inventado.</span></div>
       </div>
       <div class="inside__links">
-        <a class="cat-link" href="#resultado" id="insideAplicar">Aplicar ao inventário →</a>
+        <a class="cat-link" href="opencode-agent-memory.html" id="insideAplicar">Abrir página do plugin ↗</a>
         <a class="inside__tour" href="#por-dentro" id="verTour2">Ver o tour completo →</a>
       </div>
     </div>
@@ -146,12 +161,17 @@
   <div class="cat-sec__head">
     <div>
       <p class="mono">02 / inventário</p>
-      <h2>Todos os <em>produtos</em></h2>
+      <h2>O <em>inventário</em></h2>
     </div>
     <p>Seis itens publicados, todos com página própria. Busca por nome, medida, stack ou categoria.</p>
   </div>
 
-  <nav class="cats" id="cats" aria-label="Prateleiras do catálogo"></nav>
+  <div class="cats-wrap">
+    <nav class="cats" id="cats" aria-label="Prateleiras do catálogo"></nav>
+    <button type="button" class="cats__seta" id="catsSeta" aria-label="Próximas prateleiras" title="Próximas prateleiras">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </button>
+  </div>
 
   <div class="console">
     <div class="console__linha">
@@ -237,6 +257,8 @@
     <div class="segtoggle" id="compareProd" role="group" aria-label="Escopo sob medida"></div>
   </div>
 
+  <div class="compare__hi" id="compareHi"></div>
+
   <div class="compare-wrap">
     <table class="compare" id="compareTable">
       <thead>
@@ -272,7 +294,7 @@
       <p class="mono">05 / o mascote</p>
       <h2>O <em>Blob</em> de evento</h2>
     </div>
-    <p>21 variações temáticas em três trilhas — papéis, materiais e datas reais. A do dia aparece sozinha; clique em qualquer uma para trocar o mascote da página.</p>
+    <p>20 variações temáticas em três trilhas — papéis, materiais e datas reais. A do dia aparece sozinha; clique em qualquer uma para trocar o mascote da página.</p>
   </div>
   <div class="blob-ev" style="margin-top:0;padding-top:0;border-top:0">
     <div class="blob-ev__today" id="blobHoje">
@@ -298,12 +320,12 @@
   </span>
 </footer>
 
-<script src="dados/catalogo.js?v=22" defer></script>
+<script src="dados/catalogo.js?v=26" defer></script>
 <script src="../js/icones.js?v=8" defer></script>
-<script src="../js/halftone.js?v=22" defer></script>
-<script src="../js/catalogo.js?v=22" defer></script>
-<script src="../js/catalogo-acoes.js?v=22" defer></script>
+<script src="../js/halftone.js?v=26" defer></script>
+<script src="../js/catalogo.js?v=26" defer></script>
+<script src="../js/catalogo-acoes.js?v=26" defer></script>
 <script>window.BLOB_PREFIX="../";</script>
-<script src="../js/blob-eventos.js?v=22" defer></script>
+<script src="../js/blob-eventos.js?v=26" defer></script>
 </body>
 </html>
