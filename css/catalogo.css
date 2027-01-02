@@ -73,10 +73,11 @@
 .cat-cstep__n {
   flex: none; width: 28px; height: 28px; border-radius: 50%;
   border: 1px solid rgba(165,191,251,.48); color: var(--ink);
-  font-family: var(--mono); font-size: .94rem; font-weight: 700; display: grid; place-items: center;
+  font-family: var(--mono); font-size: .92rem; font-weight: 700;
+  display: grid; place-items: center; line-height: 1; margin: 0;
 }
 .cat-cstep b { display: block; font-size: .9rem; font-weight: 600; color: var(--ink); }
-.cat-cstep span { display: block; font-size: .79rem; color: var(--ink3); margin-top: 2px; }
+.cat-cstep div > span { display: block; font-size: .79rem; color: var(--ink3); margin-top: 2px; }
 .cat-console__foot { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding-top: 18px; margin-top: 2px; border-top: 1px solid rgba(165,191,251,.11); }
 .btn-light {
   background: #FCFCFC; color: #040B27; border: 1px solid #FCFCFC;
